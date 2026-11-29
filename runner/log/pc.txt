@@ -342,3 +342,4 @@
 2026-11-29 01:14 DONE 2026-11-27-14 after 64 min (approved commit 0d5c7699ac)
 2026-11-29 01:14 STARTED 2026-11-27-15: scripts/sprt.ps1 -Dev tb-on-test -Rounds 120 -TC 40/60 -TestId tb-on-4060 -NoUpdate (approved commit 0d5c7699ac)
 2026-11-29 02:15 DONE 2026-11-27-15 after 61 min (approved commit 0d5c7699ac)
+2026-11-29 02:16 SLEEP (the night's work is done; no queued job fits before 06:55)
