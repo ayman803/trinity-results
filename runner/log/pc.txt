@@ -327,3 +327,4 @@
 2026-11-28 16:03 STARTED 2026-11-27-08: scripts/sprt.ps1 -Dev tb-on-test -Rounds 120 -TC 40/60 -TestId tb-on-4060 -NoUpdate (approved commit 0d5c7699ac)
 2026-11-28 17:07 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-11-27-08 after 63 min (approved commit 0d5c7699ac)
 2026-11-28 18:13 STARTED 2026-11-27-08: scripts/sprt.ps1 -Dev tb-on-test -Rounds 120 -TC 40/60 -TestId tb-on-4060 -NoUpdate (approved commit 0d5c7699ac)
+2026-11-28 19:10 DONE 2026-11-27-08 after 57 min (approved commit 0d5c7699ac)

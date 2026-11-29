@@ -1,80 +1,81 @@
-Started game 139 of 240 (tb-on-test vs main)
-Finished game 122 (main vs tb-on-test): 1/2-1/2 {Draw by fifty moves rule}
-Started game 140 of 240 (main vs tb-on-test)
-Finished game 129 (tb-on-test vs main): 0-1 {Black wins by adjudication}
-Started game 141 of 240 (tb-on-test vs main)
-Finished game 115 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
-Started game 142 of 240 (main vs tb-on-test)
-Finished game 116 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
-Started game 143 of 240 (tb-on-test vs main)
-Finished game 136 (main vs tb-on-test): 1-0 {White wins by adjudication}
-Started game 144 of 240 (main vs tb-on-test)
-Finished game 131 (tb-on-test vs main): 0-1 {Black wins by adjudication}
-Started game 145 of 240 (tb-on-test vs main)
-Finished game 134 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
-Started game 146 of 240 (main vs tb-on-test)
-Finished game 139 (tb-on-test vs main): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 147 of 240 (tb-on-test vs main)
-Finished game 96 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
-Started game 148 of 240 (main vs tb-on-test)
-Finished game 145 (tb-on-test vs main): 1-0 {White wins by adjudication}
-Started game 149 of 240 (tb-on-test vs main)
-Finished game 132 (main vs tb-on-test): 0-1 {Black wins by adjudication}
-Started game 150 of 240 (main vs tb-on-test)
-Finished game 138 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
-Started game 151 of 240 (tb-on-test vs main)
-Finished game 143 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
-Started game 152 of 240 (main vs tb-on-test)
-Finished game 146 (main vs tb-on-test): 1-0 {White wins by adjudication}
-Started game 153 of 240 (tb-on-test vs main)
-Finished game 140 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
-Started game 154 of 240 (main vs tb-on-test)
-Finished game 144 (main vs tb-on-test): 0-1 {Black wins by adjudication}
-Started game 155 of 240 (tb-on-test vs main)
-Finished game 133 (tb-on-test vs main): 1-0 {White wins by adjudication}
-Started game 156 of 240 (main vs tb-on-test)
-Finished game 135 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
-Started game 157 of 240 (tb-on-test vs main)
-Finished game 142 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
-Started game 158 of 240 (main vs tb-on-test)
-Finished game 151 (tb-on-test vs main): 1-0 {White wins by adjudication}
-Started game 159 of 240 (tb-on-test vs main)
-Finished game 137 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
-Started game 160 of 240 (main vs tb-on-test)
-Finished game 159 (tb-on-test vs main): 1-0 {Black loses on time (1624949ms overrun)}
-Finished game 154 (main vs tb-on-test): 0-1 {White loses on time (1665095ms overrun)}
-Started game 161 of 240 (tb-on-test vs main)
-Started game 162 of 240 (main vs tb-on-test)
-Finished game 157 (tb-on-test vs main): 0-1 {White loses on time (1641348ms overrun)}
-Started game 163 of 240 (tb-on-test vs main)
-Finished game 160 (main vs tb-on-test): 0-1 {White loses on time (1625672ms overrun)}
+Finished game 204 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Started game 223 of 240 (tb-on-test vs main)
+Finished game 210 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Started game 224 of 240 (main vs tb-on-test)
+Finished game 207 (tb-on-test vs main): 1-0 {White wins by adjudication}
+Started game 225 of 240 (tb-on-test vs main)
+Finished game 215 (tb-on-test vs main): 1-0 {White wins by adjudication}
+Started game 226 of 240 (main vs tb-on-test)
+Finished game 214 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Started game 227 of 240 (tb-on-test vs main)
+Finished game 223 (tb-on-test vs main): 1-0 {White wins by adjudication}
+Started game 228 of 240 (main vs tb-on-test)
+Finished game 220 (main vs tb-on-test): 0-1 {Black wins by adjudication}
+Started game 229 of 240 (tb-on-test vs main)
+Finished game 222 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Started game 230 of 240 (main vs tb-on-test)
+Finished game 216 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Started game 231 of 240 (tb-on-test vs main)
+Finished game 217 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Started game 232 of 240 (main vs tb-on-test)
+Finished game 221 (tb-on-test vs main): 1-0 {White wins by adjudication}
+Started game 233 of 240 (tb-on-test vs main)
+Finished game 225 (tb-on-test vs main): 0-1 {Black wins by adjudication}
+Started game 234 of 240 (main vs tb-on-test)
+Finished game 219 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Started game 235 of 240 (tb-on-test vs main)
+Finished game 230 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Started game 236 of 240 (main vs tb-on-test)
+Finished game 212 (main vs tb-on-test): 1/2-1/2 {Draw by fifty moves rule}
+Started game 237 of 240 (tb-on-test vs main)
+Finished game 226 (main vs tb-on-test): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 238 of 240 (main vs tb-on-test)
+Finished game 229 (tb-on-test vs main): 1-0 {White wins by adjudication}
+Started game 239 of 240 (tb-on-test vs main)
+Finished game 218 (main vs tb-on-test): 0-1 {Black wins by adjudication}
+Started game 240 of 240 (main vs tb-on-test)
+Finished game 227 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Finished game 233 (tb-on-test vs main): 1/2-1/2 {Draw by stalemate}
+Finished game 228 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Finished game 224 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Finished game 235 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Finished game 211 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Finished game 232 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Finished game 237 (tb-on-test vs main): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 234 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Finished game 238 (main vs tb-on-test): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 240 (main vs tb-on-test): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 239 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
 --------------------------------------------------
 Results of tb-on-test vs main (40/60, 1t, 16MB, UHO_Lichess_4852_v1.epd):
-Elo: 14.29 +/- 26.27, nElo: 30.74 +/- 56.36
-LOS: 85.74 %, DrawRatio: 60.27 %, PairsRatio: 1.42
-Games: 146, Wins: 38, Losses: 32, Draws: 76, Points: 76.0 (52.05 %)
-Ptnml(0-2): [0, 12, 44, 16, 1], WL/DD Ratio: 0.83
+Elo: -7.36 +/- 19.77, nElo: -16.53 +/- 44.33
+LOS: 23.24 %, DrawRatio: 60.17 %, PairsRatio: 0.81
+Games: 236, Wins: 51, Losses: 56, Draws: 129, Points: 115.5 (48.94 %)
+Ptnml(0-2): [0, 26, 71, 21, 0], WL/DD Ratio: 0.73
 --------------------------------------------------
-Started game 164 of 240 (main vs tb-on-test)
-Finished game 152 (main vs tb-on-test): 1-0 {Black loses on time (1667270ms overrun)}
-Started game 165 of 240 (tb-on-test vs main)
-Finished game 156 (main vs tb-on-test): 1-0 {Black loses on time (1650585ms overrun)}
-Started game 166 of 240 (main vs tb-on-test)
-Finished game 147 (tb-on-test vs main): 0-1 {White loses on time (1639843ms overrun)}
-Started game 167 of 240 (tb-on-test vs main)
-Finished game 155 (tb-on-test vs main): 0-1 {White loses on time (1657544ms overrun)}
-Started game 168 of 240 (main vs tb-on-test)
-Finished game 153 (tb-on-test vs main): 0-1 {White loses on time (1660000ms overrun)}
-Started game 169 of 240 (tb-on-test vs main)
-Finished game 141 (tb-on-test vs main): 1-0 {Black loses on time (1656704ms overrun)}
-Started game 170 of 240 (main vs tb-on-test)
-Finished game 149 (tb-on-test vs main): 0-1 {White loses on time (1622590ms overrun)}
-Started game 171 of 240 (tb-on-test vs main)
-Finished game 158 (main vs tb-on-test): 0-1 {White loses on time (1638535ms overrun)}
-Started game 172 of 240 (main vs tb-on-test)
-Finished game 150 (main vs tb-on-test): 1-0 {Black loses on time (1672183ms overrun)}
-Started game 173 of 240 (tb-on-test vs main)
-Finished game 148 (main vs tb-on-test): 0-1 {White loses on time (1633010ms overrun)}
-Started game 174 of 240 (main vs tb-on-test)
-Game 161 stalled / disconnected and no recover option set for engine, stopping tournament.
-Finished game 161 (tb-on-test vs main): 0-1 {White disconnects}
+Finished game 236 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Finished game 231 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of tb-on-test vs main (40/60, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -8.69 +/- 19.63, nElo: -19.48 +/- 43.96
+LOS: 19.25 %, DrawRatio: 60.00 %, PairsRatio: 0.78
+Games: 240, Wins: 51, Losses: 57, Draws: 132, Points: 117.0 (48.75 %)
+Ptnml(0-2): [0, 27, 72, 21, 0], WL/DD Ratio: 0.71
+--------------------------------------------------
+Finished match
+Total Time: 00:56:46 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/tb-on-4060/2026-11-28_18-13.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: tb-on-test (bench 948275) vs main (bench 948275), tc 40/60, bounds [0, 5]
+Games: 240, Wins: 51, Losses: 57, Draws: 132, Points: 117.0 (48.75 %)
+Elo: -8.69 +/- 19.63, nElo: -19.48 +/- 43.96
+Duration: 0.9 hours. Full log: sprt\results\2026-11-28_18-13_tb-on-test_vs_main.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
