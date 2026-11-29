@@ -347,3 +347,4 @@
 2026-11-29 10:02 STARTED 2026-11-28-01: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 0d5c7699ac)
 2026-11-29 14:05 DONE 2026-11-28-01 after 243 min (approved commit 0d5c7699ac)
 2026-11-29 14:06 STARTED 2026-11-28-02: scripts/calibrate.ps1 -Ref release-1.0.0 -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 0d5c7699ac)
+2026-11-29 15:21 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-11-28-02 after 75 min (approved commit 0d5c7699ac)

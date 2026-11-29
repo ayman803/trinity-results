@@ -1,0 +1,80 @@
+Warning; akimbo doesn't have option SyzygyPath
+Finished game 17 (Trinity vs akimbo): 1-0 {White wins by adjudication}
+Started game 31 of 32 (Trinity vs akimbo)
+Warning; akimbo doesn't have option SyzygyPath
+Finished game 19 (Trinity vs akimbo): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 32 of 32 (akimbo vs Trinity)
+Warning; akimbo doesn't have option SyzygyPath
+Finished game 13 (Trinity vs akimbo): 1/2-1/2 {Draw by adjudication}
+Finished game 18 (akimbo vs Trinity): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 16 (akimbo vs Trinity): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 26 (akimbo vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 23 (Trinity vs akimbo): 1/2-1/2 {Draw by adjudication}
+Finished game 2 (akimbo vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 32 (akimbo vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 27 (Trinity vs akimbo): 1/2-1/2 {Draw by adjudication}
+Finished game 31 (Trinity vs akimbo): 1/2-1/2 {Draw by adjudication}
+Finished game 30 (akimbo vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 28 (akimbo vs Trinity): 0-1 {Black wins by adjudication}
+Finished game 29 (Trinity vs akimbo): 1/2-1/2 {Draw by adjudication}
+Finished game 22 (akimbo vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 24 (akimbo vs Trinity): 1/2-1/2 {Draw by stalemate}
+--------------------------------------------------
+Results of Trinity vs akimbo (40/300, 1t, 256MB, 8moves_v3.pgn):
+Elo: 65.92 +/- 69.90, nElo: 118.02 +/- 120.38
+LOS: 97.27 %, DrawRatio: 43.75 %, PairsRatio: 3.50
+Games: 32, Wins: 8, Losses: 2, Draws: 22, Points: 19.0 (59.38 %)
+Ptnml(0-2): [0, 2, 7, 6, 1], WL/DD Ratio: 0.00
+--------------------------------------------------
+Finished match
+Total Time: 00:50:01 (hours:minutes:seconds)
+
+
+==> Trinity vs Patricia 5.1 (CCRL 3488)
+Indexing opening suite...
+Started game 1 of 32 (Trinity vs Patricia)
+Started game 2 of 32 (Patricia vs Trinity)
+Started game 3 of 32 (Trinity vs Patricia)
+Started game 4 of 32 (Patricia vs Trinity)
+Started game 5 of 32 (Trinity vs Patricia)
+Started game 6 of 32 (Patricia vs Trinity)
+Started game 7 of 32 (Trinity vs Patricia)
+Started game 8 of 32 (Patricia vs Trinity)
+Started game 9 of 32 (Trinity vs Patricia)
+Started game 10 of 32 (Patricia vs Trinity)
+Started game 11 of 32 (Trinity vs Patricia)
+Started game 12 of 32 (Patricia vs Trinity)
+Started game 13 of 32 (Trinity vs Patricia)
+Started game 14 of 32 (Patricia vs Trinity)
+Finished game 14 (Patricia vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 15 of 32 (Trinity vs Patricia)
+Finished game 8 (Patricia vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 16 of 32 (Patricia vs Trinity)
+Finished game 7 (Trinity vs Patricia): 1/2-1/2 {Draw by adjudication}
+Started game 17 of 32 (Trinity vs Patricia)
+Finished game 6 (Patricia vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 18 of 32 (Patricia vs Trinity)
+Finished game 4 (Patricia vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 19 of 32 (Trinity vs Patricia)
+Finished game 10 (Patricia vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 20 of 32 (Patricia vs Trinity)
+Finished game 13 (Trinity vs Patricia): 1/2-1/2 {Draw by adjudication}
+Started game 21 of 32 (Trinity vs Patricia)
+Finished game 2 (Patricia vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 22 of 32 (Patricia vs Trinity)
+Finished game 11 (Trinity vs Patricia): 1/2-1/2 {Draw by insufficient mating material}
+Started game 23 of 32 (Trinity vs Patricia)
+Finished game 9 (Trinity vs Patricia): 1/2-1/2 {Draw by adjudication}
+Started game 24 of 32 (Patricia vs Trinity)
+Finished game 20 (Patricia vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 25 of 32 (Trinity vs Patricia)
+Finished game 22 (Patricia vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 26 of 32 (Patricia vs Trinity)
+Finished game 19 (Trinity vs Patricia): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 27 of 32 (Trinity vs Patricia)
+Finished game 16 (Patricia vs Trinity): 1-0 {White wins by adjudication}
+Started game 28 of 32 (Patricia vs Trinity)
+Finished game 26 (Patricia vs Trinity): 1-0 {White wins by adjudication}
+Started game 29 of 32 (Trinity vs Patricia)
+Game 28 stalled / disconnected and no recover option set for engine, stopping tournament.
+Finished game 28 (Patricia vs Trinity): 0-1 {White disconnects}
