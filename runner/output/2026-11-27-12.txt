@@ -1,0 +1,81 @@
+Started game 228 of 240 (main vs tb-on-test)
+Finished game 200 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of tb-on-test vs main (40/60, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 6.56 +/- 22.72, nElo: 13.52 +/- 46.77
+LOS: 71.45 %, DrawRatio: 52.83 %, PairsRatio: 1.17
+Games: 212, Wins: 50, Losses: 46, Draws: 116, Points: 108.0 (50.94 %)
+Ptnml(0-2): [0, 23, 56, 27, 0], WL/DD Ratio: 0.70
+--------------------------------------------------
+Started game 229 of 240 (tb-on-test vs main)
+Finished game 218 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Started game 230 of 240 (main vs tb-on-test)
+Finished game 220 (main vs tb-on-test): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 231 of 240 (tb-on-test vs main)
+Finished game 208 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Started game 232 of 240 (main vs tb-on-test)
+Finished game 226 (main vs tb-on-test): 0-1 {Black wins by adjudication}
+Started game 233 of 240 (tb-on-test vs main)
+Finished game 217 (tb-on-test vs main): 1/2-1/2 {Draw by insufficient mating material}
+Started game 234 of 240 (main vs tb-on-test)
+Finished game 215 (tb-on-test vs main): 1-0 {White wins by adjudication}
+Started game 235 of 240 (tb-on-test vs main)
+Finished game 224 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Started game 236 of 240 (main vs tb-on-test)
+Finished game 231 (tb-on-test vs main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 237 of 240 (tb-on-test vs main)
+Finished game 225 (tb-on-test vs main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 238 of 240 (main vs tb-on-test)
+Finished game 230 (main vs tb-on-test): 0-1 {Black wins by adjudication}
+Started game 239 of 240 (tb-on-test vs main)
+Finished game 228 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Started game 240 of 240 (main vs tb-on-test)
+Finished game 222 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Finished game 232 (main vs tb-on-test): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 233 (tb-on-test vs main): 0-1 {Black wins by adjudication}
+Finished game 223 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Finished game 234 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Finished game 238 (main vs tb-on-test): 0-1 {Black wins by adjudication}
+Finished game 240 (main vs tb-on-test): 1-0 {White wins by adjudication}
+Finished game 221 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Finished game 227 (tb-on-test vs main): 1-0 {White wins by adjudication}
+Finished game 239 (tb-on-test vs main): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of tb-on-test vs main (40/60, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 8.91 +/- 21.36, nElo: 18.60 +/- 44.52
+LOS: 79.36 %, DrawRatio: 53.85 %, PairsRatio: 1.25
+Games: 234, Wins: 56, Losses: 50, Draws: 128, Points: 120.0 (51.28 %)
+Ptnml(0-2): [0, 24, 63, 30, 0], WL/DD Ratio: 0.70
+--------------------------------------------------
+Finished game 237 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Finished game 236 (main vs tb-on-test): 1/2-1/2 {Draw by adjudication}
+Finished game 229 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+Warning; PV continues after fifty-move rule - move a3b3 from main
+Info; info depth 16 seldepth 29 score cp 21 nodes 399427 nps 2680718 hashfull 109 time 149 pv d3e3 b1e1 e3f4 e1f1 f4g3 f1f8 e4f3 f8g8 f3g4 g8f8 g4e6 g1f1 e6h3 f1e1 d2d6 f8b8 h3e6 b8a8 g3f3 a8a3 e6b3 a3b3 f3f4
+Position; fen r1bqkb1r/p3pppp/2pp1n2/2p5/8/N4NP1/PPPPPP1P/R1BQK2R w KQkq - 2 6
+Moves; a3c4 a7a5 d2d3 g7g6 b2b3 a5a4 e1g1 f8g7 c1b2 e8g8 f1e1 d6d5 c4d2 a4a3 b2e5 g7h6 a1b1 f8e8 d2f1 f6d7 e5c3 e7e5 e2e4 h6g7 c3d2 d7f8 h2h4 h7h5 d1c1 f8e6 d2h6 g7h8 c2c3 c8a6 c3c4 a6c8 h6e3 d5e4 d3e4 e6d4 f1h2 e8e7 g1g2 a8a7 c1c3 h8g7 b1d1 d8f8 d1d2 e7e8 c3d3 f7f6 e1d1 a7b7 d1e1 b7e7 g2h1 e8d8 d3c3 c8e6 h1g2 e7a7 e1d1 a7d7 c3c1 d8a8 c1b1 d7b7 b1c1 f8c8 d1e1 e6h3 g2h1 c8c7 f3g1 h3c8 g1f3 c7e7 h1g2 a8a7 c1d1 b7d7 f3g1 d7d8 g1f3 e7d7 f3g1 d7c7 d1c1 d8f8 g1f3 c8e6 c1b1 c7c8 b1c1 e6h3 g2h1 c8b7 f3g1 h3e6 g1f3 b7a8 h1g2 a8e8 g2g1 e6h3 g1h1 e8a8 c1b1 a7d7 b1d1 a8e8 f3g1 h3e6 g1f3 d7a7 h1g2 e6c8 d1c1 e8e6 g2h1 e6d6 h1g2 d6d7 g2h1 d7e7 h1g2 f8e8 d2d3 e7f8 c1d1 c8e6 d1b1 a7b7 b1d1 e8d8 d3d2 b7f7 d1c1 f7a7 c1a1 e6c8 a1b1 d8e8 b1d1 g7h6 d1c1 f8g7 c1d1 d4e6 g2h1 h6e3 f2e3 e6f8 e1g1 a7d7 d2d7 g7d7 d1d7 f8d7 g3g4 h5g4 h2g4 g8g7 g1d1 d7b8 g4f2 b8a6 h1g2 a6b4 d1d2 g7f7 g2g3 f7e7 f2d1 c8e6 d1c3 e6f7 g3f2 e8a8 c3a4 a8a5 a4c3 a5a7 f3e1 a7a8 c3b1 f7e6 f2g3 g6g5 h4g5 f6g5 g3g2 g5g4 e1d3 b4d3 d2d3 a8h8 b1a3 h8a8 a3b1 a8a2 g2g3 a2a1 b1c3 a1a3 g3f2 e7f7 c3a4 e6c4 d3d7 f7f6 a4c5 c4b3 f2g3 b3c2 g3g4 a3c3 d7d6 f6f7 c5d7 f7e7 d6d2 c2e4 d7e5 c3e3 g4f4 e3e1 e5c6 e4c6 d2a2 e7d6 a2b2 e1e4 f4g3 d6e5 b2b1 e4e2 b1a1 e2g2 g3h3 g2g7 a1a6 c6e4 a6b6 e5f4 b6f6 e4f5 h3h2 g7g5 f6a6 f5e4 a6f6 f4e3 f6f1 g5g2 h2h3 e4f3 f1b1 g2g5 b1b6 f3e4 b6e6 e3f4 e6f6 e4f5 h3h2 f4f3 f6a6 g5g2 h2h1 g2d2 a6a3 f5d3 a3a7 d3e4 a7a3 f3f2 h1h2 e4f5 a3a1 f5e6 a1d1 d2a2 d1a1 a2c2 a1c1 c2e2 c1d1 f2f3 h2g1 e6c4 d1c1 c4d3 c1d1 d3g6 d1a1 e2g2 g1h1 g2b2 a1f1 f3e3 f1e1 e3d3 e1a1 g6e4 h1g1 b2d2 a1b1
+Finished game 235 (tb-on-test vs main): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of tb-on-test vs main (40/60, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 11.59 +/- 21.18, nElo: 24.09 +/- 43.96
+LOS: 85.86 %, DrawRatio: 53.33 %, PairsRatio: 1.33
+Games: 240, Wins: 58, Losses: 50, Draws: 132, Points: 124.0 (51.67 %)
+Ptnml(0-2): [0, 24, 64, 32, 0], WL/DD Ratio: 0.68
+--------------------------------------------------
+Finished match
+Total Time: 00:59:54 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/tb-on-4060/2026-11-28_22-08.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: tb-on-test (bench 948275) vs main (bench 948275), tc 40/60, bounds [0, 5]
+Games: 240, Wins: 58, Losses: 50, Draws: 132, Points: 124.0 (51.67 %)
+Elo: 11.59 +/- 21.18, nElo: 24.09 +/- 43.96
+Duration: 1 hours. Full log: sprt\results\2026-11-28_22-08_tb-on-test_vs_main.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
