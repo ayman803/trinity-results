@@ -360,3 +360,4 @@
 2026-12-01 06:52 INTERRUPTED 2026-11-28-03 (the runner stopped while it ran)
 2026-12-01 06:52 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 21:00)
 2026-12-01 07:34 STARTED 2026-12-01-01: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 0d5c7699ac)
+2026-12-01 11:56 DONE 2026-12-01-01 after 262 min (approved commit 0d5c7699ac)
