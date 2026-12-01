@@ -356,3 +356,4 @@
 2026-11-30 12:00 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-11-28-03 after 19 min (approved commit 0d5c7699ac)
 2026-11-30 15:16 SLEEP (nothing queued can start now; wake timer set for 21:00)
 2026-11-30 16:23 SLEEP (nothing queued can start now; wake timer set for 21:00)
+2026-11-30 19:07 STARTED 2026-11-28-03: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 0d5c7699ac)
