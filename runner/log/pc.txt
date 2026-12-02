@@ -370,3 +370,4 @@
 2026-12-02 07:40 DONE 2026-12-02-01 after 9 min (approved commit 0d5c7699ac)
 2026-12-02 07:40 STARTED 2026-12-02-02: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 0d5c7699ac)
 2026-12-02 12:35 DONE 2026-12-02-02 after 295 min (approved commit 0d5c7699ac)
+2026-12-02 12:36 SLEEP (nothing queued can start now)
