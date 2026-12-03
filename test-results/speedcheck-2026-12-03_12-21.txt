@@ -1,0 +1,7 @@
+SPEED CHECK of 'main' (bench 948275) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+main, AVX2 file (x86-64-v3): 2,174,769 nps (2,020,366 to 2,342,435), 100% of the AVX2 file; median depth 26, hash used 234 per mille
+main, older processors (x86-64-v2): 1,457,880 nps (1,425,904 to 1,560,177), 67% of the AVX2 file; median depth 24, hash used 174 per mille
+main, this PC's own build: 2,199,064 nps (2,130,104 to 2,367,407), 101% of the AVX2 file; median depth 26, hash used 246 per mille
+release 1.2.0, published file (x86-64-v3): 2,165,184 nps (2,054,110 to 2,341,825), 100% of the AVX2 file; median depth 26, hash used 246 per mille
+release 1.2.0, published file (x86-64-v2): 1,450,958 nps (1,420,143 to 1,554,458), 67% of the AVX2 file; median depth 24, hash used 174 per mille
