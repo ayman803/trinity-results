@@ -373,3 +373,4 @@
 2026-12-02 12:36 SLEEP (nothing queued can start now)
 2026-12-02 23:07 SLEEP (the night's work is done; no queued job fits before 06:55)
 2026-12-03 06:01 SLEEP (the night's work is done; no queued job fits before 06:55)
+2026-12-03 07:32 STARTED 2026-12-03-02: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 0d5c7699ac)
