@@ -385,3 +385,4 @@
 2026-12-04 07:51 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-12-04-01 after 1 min (approved commit 0d5c7699ac)
 2026-12-04 07:58 STARTED 2026-12-04-01: scripts/calibrate.ps1 -Ref main -NoUpdate (approved commit 0d5c7699ac)
 2026-12-04 10:58 DONE 2026-12-04-01 after 180 min (approved commit 0d5c7699ac)
+2026-12-04 10:58 STARTED 2026-12-04-02: scripts/calibrate.ps1 -Ref release-1.0.0 -NoUpdate (approved commit 0d5c7699ac)
