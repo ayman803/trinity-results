@@ -380,3 +380,4 @@
 2026-12-03 12:21 STARTED 2026-12-03-03: runner/jobs/hello.ps1  (approved commit 0d5c7699ac)
 2026-12-03 12:22 DONE 2026-12-03-03 after 1 min (approved commit 0d5c7699ac)
 2026-12-03 12:23 SLEEP (nothing queued can start now)
+2026-12-03 23:05 SLEEP (the night's work is done; no queued job fits before 06:55)
