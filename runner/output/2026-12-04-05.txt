@@ -1,0 +1,83 @@
+Estimated time to end of superbatch: [36m20.1[0ms     [Fsuperbatch [36m372[0m [[35m69.2[0m% ([36m4224[0m/[36m6104[0m batches, [36m1633882[0m pos/sec)]
+Estimated time to end of superbatch: [36m18.9[0ms     [Fsuperbatch [36m372[0m [[35m71.3[0m% ([36m4352[0m/[36m6104[0m batches, [36m1633804[0m pos/sec)]
+Estimated time to end of superbatch: [36m17.6[0ms     [Fsuperbatch [36m372[0m [[35m73.4[0m% ([36m4480[0m/[36m6104[0m batches, [36m1633804[0m pos/sec)]
+Estimated time to end of superbatch: [36m16.3[0ms     [Fsuperbatch [36m372[0m [[35m75.5[0m% ([36m4608[0m/[36m6104[0m batches, [36m1633781[0m pos/sec)]
+Estimated time to end of superbatch: [36m15.0[0ms     [Fsuperbatch [36m372[0m [[35m77.6[0m% ([36m4736[0m/[36m6104[0m batches, [36m1633770[0m pos/sec)]
+Estimated time to end of superbatch: [36m13.7[0ms     [Fsuperbatch [36m372[0m [[35m79.7[0m% ([36m4864[0m/[36m6104[0m batches, [36m1633777[0m pos/sec)]
+Estimated time to end of superbatch: [36m12.4[0ms     [Fsuperbatch [36m372[0m [[35m81.8[0m% ([36m4992[0m/[36m6104[0m batches, [36m1633781[0m pos/sec)]
+Estimated time to end of superbatch: [36m11.2[0ms     [Fsuperbatch [36m372[0m [[35m83.9[0m% ([36m5120[0m/[36m6104[0m batches, [36m1633765[0m pos/sec)]
+Estimated time to end of superbatch: [36m9.9[0ms     [Fsuperbatch [36m372[0m [[35m86.0[0m% ([36m5248[0m/[36m6104[0m batches, [36m1633787[0m pos/sec)]
+Estimated time to end of superbatch: [36m8.6[0ms     [Fsuperbatch [36m372[0m [[35m88.1[0m% ([36m5376[0m/[36m6104[0m batches, [36m1633787[0m pos/sec)]
+Estimated time to end of superbatch: [36m7.3[0ms     [Fsuperbatch [36m372[0m [[35m90.2[0m% ([36m5504[0m/[36m6104[0m batches, [36m1633791[0m pos/sec)]
+Estimated time to end of superbatch: [36m6.0[0ms     [Fsuperbatch [36m372[0m [[35m92.3[0m% ([36m5632[0m/[36m6104[0m batches, [36m1633777[0m pos/sec)]
+Estimated time to end of superbatch: [36m4.7[0ms     [Fsuperbatch [36m372[0m [[35m94.4[0m% ([36m5760[0m/[36m6104[0m batches, [36m1633772[0m pos/sec)]
+Estimated time to end of superbatch: [36m3.5[0ms     [Fsuperbatch [36m372[0m [[35m96.5[0m% ([36m5888[0m/[36m6104[0m batches, [36m1633740[0m pos/sec)]
+Estimated time to end of superbatch: [36m2.2[0ms     [Fsuperbatch [36m372[0m [[35m98.6[0m% ([36m6016[0m/[36m6104[0m batches, [36m1633712[0m pos/sec)]
+Estimated time to end of superbatch: [36m0.9[0ms     [Fsuperbatch [36m372[0m | time [36m61.2[0ms | running loss [36m0.009719[0m | [36m1633696[0m pos/sec | total time [36m22158.4[0ms
+Estimated time remaining in training: [36m0[0mh [36m0[0mm [36m59[0ms
+LR dropped to [36m0.0006374265[0m
+superbatch [36m373[0m [[35m0.0[0m% ([36m0[0m/[36m6104[0m batches, [36m1634184[0m pos/sec)]
+Estimated time to end of superbatch: [36minf[0ms     [Fsuperbatch [36m373[0m [[35m2.1[0m% ([36m128[0m/[36m6104[0m batches, [36m1634644[0m pos/sec)]
+Estimated time to end of superbatch: [36m60.4[0ms     [Fsuperbatch [36m373[0m [[35m4.2[0m% ([36m256[0m/[36m6104[0m batches, [36m1635123[0m pos/sec)]
+Estimated time to end of superbatch: [36m58.8[0ms     [Fsuperbatch [36m373[0m [[35m6.3[0m% ([36m384[0m/[36m6104[0m batches, [36m1634803[0m pos/sec)]
+Estimated time to end of superbatch: [36m57.5[0ms     [Fsuperbatch [36m373[0m [[35m8.4[0m% ([36m512[0m/[36m6104[0m batches, [36m1634884[0m pos/sec)]
+Estimated time to end of superbatch: [36m56.1[0ms     [Fsuperbatch [36m373[0m [[35m10.5[0m% ([36m640[0m/[36m6104[0m batches, [36m1634782[0m pos/sec)]
+Estimated time to end of superbatch: [36m54.8[0ms     [Fsuperbatch [36m373[0m [[35m12.6[0m% ([36m768[0m/[36m6104[0m batches, [36m1634721[0m pos/sec)]
+Estimated time to end of superbatch: [36m53.5[0ms     [Fsuperbatch [36m373[0m [[35m14.7[0m% ([36m896[0m/[36m6104[0m batches, [36m1634689[0m pos/sec)]
+Estimated time to end of superbatch: [36m52.3[0ms     [Fsuperbatch [36m373[0m [[35m16.8[0m% ([36m1024[0m/[36m6104[0m batches, [36m1634782[0m pos/sec)]
+Estimated time to end of superbatch: [36m51.0[0ms     [Fsuperbatch [36m373[0m [[35m18.9[0m% ([36m1152[0m/[36m6104[0m batches, [36m1634870[0m pos/sec)]
+Estimated time to end of superbatch: [36m49.7[0ms     [Fsuperbatch [36m373[0m [[35m21.0[0m% ([36m1280[0m/[36m6104[0m batches, [36m1634873[0m pos/sec)]
+Estimated time to end of superbatch: [36m48.4[0ms     [Fsuperbatch [36m373[0m [[35m23.1[0m% ([36m1408[0m/[36m6104[0m batches, [36m1634832[0m pos/sec)]
+Estimated time to end of superbatch: [36m47.1[0ms     [Fsuperbatch [36m373[0m [[35m25.2[0m% ([36m1536[0m/[36m6104[0m batches, [36m1634758[0m pos/sec)]
+Estimated time to end of superbatch: [36m45.8[0ms     [Fsuperbatch [36m373[0m [[35m27.3[0m% ([36m1664[0m/[36m6104[0m batches, [36m1634723[0m pos/sec)]
+Estimated time to end of superbatch: [36m44.5[0ms     [Fsuperbatch [36m373[0m [[35m29.4[0m% ([36m1792[0m/[36m6104[0m batches, [36m1634807[0m pos/sec)]
+Estimated time to end of superbatch: [36m43.2[0ms     [Fsuperbatch [36m373[0m [[35m31.5[0m% ([36m1920[0m/[36m6104[0m batches, [36m1635038[0m pos/sec)]
+Estimated time to end of superbatch: [36m41.9[0ms     [Fsuperbatch [36m373[0m [[35m33.6[0m% ([36m2048[0m/[36m6104[0m batches, [36m1635218[0m pos/sec)]
+Estimated time to end of superbatch: [36m40.7[0ms     [Fsuperbatch [36m373[0m [[35m35.6[0m% ([36m2176[0m/[36m6104[0m batches, [36m1635344[0m pos/sec)]
+Estimated time to end of superbatch: [36m39.4[0ms     [Fsuperbatch [36m373[0m [[35m37.7[0m% ([36m2304[0m/[36m6104[0m batches, [36m1635361[0m pos/sec)]
+Estimated time to end of superbatch: [36m38.1[0ms     [Fsuperbatch [36m373[0m [[35m39.8[0m% ([36m2432[0m/[36m6104[0m batches, [36m1635486[0m pos/sec)]
+Estimated time to end of superbatch: [36m36.8[0ms     [Fsuperbatch [36m373[0m [[35m41.9[0m% ([36m2560[0m/[36m6104[0m batches, [36m1635600[0m pos/sec)]
+Estimated time to end of superbatch: [36m35.5[0ms     [Fsuperbatch [36m373[0m [[35m44.0[0m% ([36m2688[0m/[36m6104[0m batches, [36m1635693[0m pos/sec)]
+Estimated time to end of superbatch: [36m34.2[0ms     [Fsuperbatch [36m373[0m [[35m46.1[0m% ([36m2816[0m/[36m6104[0m batches, [36m1635827[0m pos/sec)]
+Estimated time to end of superbatch: [36m32.9[0ms     [Fsuperbatch [36m373[0m [[35m48.2[0m% ([36m2944[0m/[36m6104[0m batches, [36m1636041[0m pos/sec)]
+Estimated time to end of superbatch: [36m31.7[0ms     [Fsuperbatch [36m373[0m [[35m50.3[0m% ([36m3072[0m/[36m6104[0m batches, [36m1636136[0m pos/sec)]
+Estimated time to end of superbatch: [36m30.4[0ms     [Fsuperbatch [36m373[0m [[35m52.4[0m% ([36m3200[0m/[36m6104[0m batches, [36m1636282[0m pos/sec)]
+Estimated time to end of superbatch: [36m29.1[0ms     [Fsuperbatch [36m373[0m [[35m54.5[0m% ([36m3328[0m/[36m6104[0m batches, [36m1636261[0m pos/sec)]
+Estimated time to end of superbatch: [36m27.8[0ms     [Fsuperbatch [36m373[0m [[35m56.6[0m% ([36m3456[0m/[36m6104[0m batches, [36m1636188[0m pos/sec)]
+Estimated time to end of superbatch: [36m26.5[0ms     [Fsuperbatch [36m373[0m [[35m58.7[0m% ([36m3584[0m/[36m6104[0m batches, [36m1636201[0m pos/sec)]
+Estimated time to end of superbatch: [36m25.2[0ms     [Fsuperbatch [36m373[0m [[35m60.8[0m% ([36m3712[0m/[36m6104[0m batches, [36m1636115[0m pos/sec)]
+Estimated time to end of superbatch: [36m24.0[0ms     [Fsuperbatch [36m373[0m [[35m62.9[0m% ([36m3840[0m/[36m6104[0m batches, [36m1636045[0m pos/sec)]
+Estimated time to end of superbatch: [36m22.7[0ms     [Fsuperbatch [36m373[0m [[35m65.0[0m% ([36m3968[0m/[36m6104[0m batches, [36m1636029[0m pos/sec)]
+Estimated time to end of superbatch: [36m21.4[0ms     [Fsuperbatch [36m373[0m [[35m67.1[0m% ([36m4096[0m/[36m6104[0m batches, [36m1635965[0m pos/sec)]
+Estimated time to end of superbatch: [36m20.1[0ms     [Fsuperbatch [36m373[0m [[35m69.2[0m% ([36m4224[0m/[36m6104[0m batches, [36m1635878[0m pos/sec)]
+Estimated time to end of superbatch: [36m18.8[0ms     [Fsuperbatch [36m373[0m [[35m71.3[0m% ([36m4352[0m/[36m6104[0m batches, [36m1635787[0m pos/sec)]
+Estimated time to end of superbatch: [36m17.6[0ms     [Fsuperbatch [36m373[0m [[35m73.4[0m% ([36m4480[0m/[36m6104[0m batches, [36m1635838[0m pos/sec)]
+Estimated time to end of superbatch: [36m16.3[0ms     [Fsuperbatch [36m373[0m [[35m75.5[0m% ([36m4608[0m/[36m6104[0m batches, [36m1635821[0m pos/sec)]
+Estimated time to end of superbatch: [36m15.0[0ms     [Fsuperbatch [36m373[0m [[35m77.6[0m% ([36m4736[0m/[36m6104[0m batches, [36m1635799[0m pos/sec)]
+Estimated time to end of superbatch: [36m13.7[0ms     [Fsuperbatch [36m373[0m [[35m79.7[0m% ([36m4864[0m/[36m6104[0m batches, [36m1635799[0m pos/sec)]
+Estimated time to end of superbatch: [36m12.4[0ms     [Fsuperbatch [36m373[0m [[35m81.8[0m% ([36m4992[0m/[36m6104[0m batches, [36m1635773[0m pos/sec)]
+Estimated time to end of superbatch: [36m11.1[0ms     [Fsuperbatch [36m373[0m [[35m83.9[0m% ([36m5120[0m/[36m6104[0m batches, [36m1635754[0m pos/sec)]
+Estimated time to end of superbatch: [36m9.9[0ms     [Fsuperbatch [36m373[0m [[35m86.0[0m% ([36m5248[0m/[36m6104[0m batches, [36m1635735[0m pos/sec)]
+Estimated time to end of superbatch: [36m8.6[0ms     [Fsuperbatch [36m373[0m [[35m88.1[0m% ([36m5376[0m/[36m6104[0m batches, [36m1635703[0m pos/sec)]
+Estimated time to end of superbatch: [36m7.3[0ms     [Fsuperbatch [36m373[0m [[35m90.2[0m% ([36m5504[0m/[36m6104[0m batches, [36m1635694[0m pos/sec)]
+Estimated time to end of superbatch: [36m6.0[0ms     [Fsuperbatch [36m373[0m [[35m92.3[0m% ([36m5632[0m/[36m6104[0m batches, [36m1635670[0m pos/sec)]
+Estimated time to end of superbatch: [36m4.7[0ms     [Fsuperbatch [36m373[0m [[35m94.4[0m% ([36m5760[0m/[36m6104[0m batches, [36m1635687[0m pos/sec)]
+Estimated time to end of superbatch: [36m3.4[0ms     [Fsuperbatch [36m373[0m [[35m96.5[0m% ([36m5888[0m/[36m6104[0m batches, [36m1635655[0m pos/sec)]
+Estimated time to end of superbatch: [36m2.2[0ms     [Fsuperbatch [36m373[0m [[35m98.6[0m% ([36m6016[0m/[36m6104[0m batches, [36m1635624[0m pos/sec)]
+Estimated time to end of superbatch: [36m0.9[0ms     [Fsuperbatch [36m373[0m | time [36m61.2[0ms | running loss [36m0.009710[0m | [36m1635142[0m pos/sec | total time [36m22219.5[0ms
+Estimated time remaining in training: [36m0[0mh [36m0[0mm [36m0[0ms
+Saved [[31mtrinity-20261204-1819-teacher2048-373[0m]
+Total Training Time: [36m6[0mh [36m10[0mm [36m21[0ms
+Saved in trinity-results: nets/net-teacher2048-20261204-1819-part-373.txt
+TEACHER2048 PART DONE: trinity-20261204-1819-teacher2048 at superbatch 373 of 900 (started at 0)
+Started 2026-12-04 18:19; finished 2026-12-05 00:29 (6.2 hours)
+Last lines of the trainer's log:
+Estimated time to end of superbatch: [36m0.9[0ms     [Fsuperbatch [36m373[0m | time [36m61.2[0ms | running loss [36m0.009710[0m | [36m1635142[0m pos/sec | total time [36m22219.5[0ms
+Estimated time remaining in training: [36m0[0mh [36m0[0mm [36m0[0ms
+Saved [[31mtrinity-20261204-1819-teacher2048-373[0m]
+Total Training Time: [36m6[0mh [36m10[0mm [36m21[0ms
+Paused at superbatch 373; the next start continues from here.
+(Normal sleep settings are active again.)
+    Finished `release` profile [optimized] target(s) in 0.09s
+warning: in the working copy of 'nets/net-teacher2048-20261204-1819-part-373.txt', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
