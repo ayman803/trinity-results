@@ -392,3 +392,4 @@
 2026-12-04 18:10 DONE 2026-12-04-03 after 1 min (approved commit 4f5cc6678f)
 2026-12-04 18:16 STARTED 2026-12-04-04: tools/net/kb16.ps1 -Hidden 2048 -KingBuckets 8 -Branch net-teacher2048 -Tag teacher2048 -DryRun (approved commit 4f5cc6678f)
 2026-12-04 18:18 DONE 2026-12-04-04 after 2 min (approved commit 4f5cc6678f)
+2026-12-04 18:19 STARTED 2026-12-04-05: tools/net/kb16.ps1 -Hidden 2048 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Branch net-teacher2048 -Tag teacher2048 -Wdl 0.25 -Resume -Minutes 510 (approved commit 4f5cc6678f)
