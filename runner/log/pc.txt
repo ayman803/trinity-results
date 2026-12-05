@@ -398,3 +398,4 @@
 2026-12-05 05:04 PAUSED (part done before the deadline; continues later) 2026-12-04-05 after 274 min (approved commit 4f5cc6678f)
 2026-12-05 05:05 STARTED 2026-12-04-05: tools/net/kb16.ps1 -Hidden 2048 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Branch net-teacher2048 -Tag teacher2048 -Wdl 0.25 -Resume -Minutes 84 (approved commit 4f5cc6678f)
 2026-12-05 05:56 PAUSED (part done before the deadline; continues later) 2026-12-04-05 after 52 min (approved commit 4f5cc6678f)
+2026-12-05 05:57 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 07:30)
