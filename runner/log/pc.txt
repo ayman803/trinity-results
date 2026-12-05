@@ -388,3 +388,4 @@
 2026-12-04 10:58 STARTED 2026-12-04-02: scripts/calibrate.ps1 -Ref release-1.0.0 -NoUpdate (approved commit 0d5c7699ac)
 2026-12-04 13:53 DONE 2026-12-04-02 after 175 min (approved commit 0d5c7699ac)
 2026-12-04 13:54 SLEEP (nothing queued can start now)
+2026-12-04 18:10 STARTED 2026-12-04-03: runner/jobs/hello.ps1  (approved commit 4f5cc6678f)
