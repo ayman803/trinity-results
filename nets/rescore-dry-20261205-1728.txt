@@ -1,0 +1,5 @@
+RESCORE DRY RUN OK (teacher: branch net-rescore2 at 8c2288fb4d, the 2048 network; blend 50: new score = 50% teacher + 50% old)
+Started 2026-12-05 17:28; finished 2026-12-05 17:28 (0 minutes); 2000000 positions written in this run; 222 GB free afterwards
+Per part (mean_abs_diff: how far the teacher's score is from the old one on average, in the data's units; correlation: how alike they are, 1 = the same; opposite: positions where they disagree about who is better by more than 100):
+big-1.data: RESCORED positions 2000000 unreadable 0 blend 50 compared 1952055 mean_abs_diff 78.2 correlation 0.8397 opposite 5329 seconds 1
+The dry-run folder was removed again; nothing is left behind.
