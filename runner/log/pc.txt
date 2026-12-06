@@ -427,3 +427,4 @@
 2026-12-06 01:04 STARTED 2026-12-05-08: scripts/sprt.ps1 -Dev combo-1205 -Base base-1203 -Rounds 1000 -TestId combo-1205 -NoUpdate (approved commit c39f035aff)
 2026-12-06 02:01 DONE 2026-12-05-08 after 58 min (approved commit c39f035aff)
 2026-12-06 02:02 STARTED 2026-12-05-09: scripts/sprt.ps1 -Dev combo-1205 -Base base-1203 -Rounds 1000 -TestId combo-1205 -NoUpdate (approved commit c39f035aff)
+2026-12-06 03:00 DONE 2026-12-05-09 after 58 min (approved commit c39f035aff)
