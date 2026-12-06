@@ -1,0 +1,46 @@
+Free disk space on C:\: 223 GB
+
+==> DRY RUN: re-score the first 2000000 positions of big-1.data, check the result, leave nothing behind
+To write: 1 GB. Free now: 223 GB. Kept spare: 60 GB.
+
+==> Getting the source of branch net-rescore2 (8c2288fb4d)
+
+==> Building the engine of branch net-rescore2 (8c2288fb4d)
+(Sleep is blocked while this runs; normal sleep resumes automatically when finished.)
+
+==> Re-scoring big-1.data (1 billion positions, 18 threads, blend 50)
+RESCORED positions 2000000 unreadable 0 blend 50 compared 1952055 mean_abs_diff 78.2 correlation 0.8397 opposite 5329 seconds 1
+Saved in trinity-results: nets/rescore-dry-20261205-1728.txt
+
+---------------- copy from here ----------------
+RESCORE DRY RUN OK (teacher: branch net-rescore2 at 8c2288fb4d, the 2048 network; blend 50: new score = 50% teacher + 50% old)
+Started 2026-12-05 17:28; finished 2026-12-05 17:28 (0 minutes); 2000000 positions written in this run; 222 GB free afterwards
+Per part (mean_abs_diff: how far the teacher's score is from the old one on average, in the data's units; correlation: how alike they are, 1 = the same; opposite: positions where they disagree about who is better by more than 100):
+big-1.data: RESCORED positions 2000000 unreadable 0 blend 50 compared 1952055 mean_abs_diff 78.2 correlation 0.8397 opposite 5329 seconds 1
+The dry-run folder was removed again; nothing is left behind.
+---------------- to here ----------------
+Done. (Also saved in sprt\coder2\results\rescore-dry-20261205-1728.txt.)
+(Normal sleep settings are active again.)
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.26
+   Compiling quote v1.0.47
+   Compiling autocfg v1.5.1
+   Compiling once_cell v1.21.4
+   Compiling bitflags v2.13.2
+   Compiling arrayvec v0.7.8
+   Compiling pin-project-lite v0.2.17
+   Compiling trinity v1.0.0 (C:\TrinityRunner\repo\sprt\coder2\src\net-rescore2-8c2288fb4d)
+   Compiling rustc-hash v2.1.3
+   Compiling byteorder v1.5.0
+   Compiling bulletformat v1.8.0
+   Compiling tracing-core v0.1.36
+   Compiling num-traits v0.2.19
+   Compiling syn v2.0.119
+   Compiling btoi v0.5.0
+   Compiling shakmaty v0.30.0
+   Compiling tracing-attributes v0.1.31
+   Compiling tracing v0.1.44
+   Compiling shakmaty-syzygy v0.28.0
+    Finished `release` profile [optimized] target(s) in 9.96s
+warning: in the working copy of 'nets/rescore-dry-20261205-1728.txt', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
