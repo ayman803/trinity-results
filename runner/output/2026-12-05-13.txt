@@ -1,0 +1,82 @@
+re-scored 681574400 of 1000000000 positions (1510464 per second)
+re-scored 734003200 of 1000000000 positions (1514541 per second)
+re-scored 786432000 of 1000000000 positions (1459954 per second)
+re-scored 838860800 of 1000000000 positions (1467343 per second)
+re-scored 891289600 of 1000000000 positions (1473792 per second)
+re-scored 943718400 of 1000000000 positions (1478758 per second)
+re-scored 996147200 of 1000000000 positions (1483128 per second)
+RESCORED positions 1000000000 unreadable 0 blend 50 compared 976120599 mean_abs_diff 78.2 correlation 0.8397 opposite 2673664 seconds 674
+
+==> Re-scoring big-2.data (1 billion positions, 18 threads, blend 50)
+re-scored 52428800 of 1000000000 positions (1557817 per second)
+re-scored 104857600 of 1000000000 positions (1203639 per second)
+re-scored 157286400 of 1000000000 positions (1308207 per second)
+re-scored 209715200 of 1000000000 positions (1367770 per second)
+re-scored 262144000 of 1000000000 positions (1404549 per second)
+re-scored 314572800 of 1000000000 positions (1428023 per second)
+re-scored 367001600 of 1000000000 positions (1380363 per second)
+re-scored 419430400 of 1000000000 positions (1367550 per second)
+re-scored 471859200 of 1000000000 positions (1388384 per second)
+re-scored 524288000 of 1000000000 positions (1405470 per second)
+re-scored 576716800 of 1000000000 positions (1418748 per second)
+re-scored 629145600 of 1000000000 positions (1429386 per second)
+re-scored 681574400 of 1000000000 positions (1381827 per second)
+re-scored 734003200 of 1000000000 positions (1394025 per second)
+re-scored 786432000 of 1000000000 positions (1405055 per second)
+re-scored 838860800 of 1000000000 positions (1414775 per second)
+re-scored 891289600 of 1000000000 positions (1381090 per second)
+re-scored 943718400 of 1000000000 positions (1390261 per second)
+re-scored 996147200 of 1000000000 positions (1363288 per second)
+RESCORED positions 1000000000 unreadable 0 blend 50 compared 976492797 mean_abs_diff 77.7 correlation 0.8363 opposite 2661840 seconds 733
+
+==> Re-scoring big-3.data (1 billion positions, 18 threads, blend 50)
+re-scored 52428800 of 1000000000 positions (1588029 per second)
+re-scored 104857600 of 1000000000 positions (1585072 per second)
+re-scored 157286400 of 1000000000 positions (1579684 per second)
+re-scored 209715200 of 1000000000 positions (1574697 per second)
+re-scored 262144000 of 1000000000 positions (1400791 per second)
+re-scored 314572800 of 1000000000 positions (1426657 per second)
+re-scored 367001600 of 1000000000 positions (1446848 per second)
+re-scored 419430400 of 1000000000 positions (1462229 per second)
+re-scored 471859200 of 1000000000 positions (1387756 per second)
+re-scored 524288000 of 1000000000 positions (1397947 per second)
+re-scored 576716800 of 1000000000 positions (1354244 per second)
+re-scored 629145600 of 1000000000 positions (1370322 per second)
+re-scored 681574400 of 1000000000 positions (1384469 per second)
+re-scored 734003200 of 1000000000 positions (1397013 per second)
+re-scored 786432000 of 1000000000 positions (1360484 per second)
+re-scored 838860800 of 1000000000 positions (1325587 per second)
+re-scored 891289600 of 1000000000 positions (1301812 per second)
+re-scored 943718400 of 1000000000 positions (1315018 per second)
+re-scored 996147200 of 1000000000 positions (1327008 per second)
+RESCORED positions 1000000000 unreadable 0 blend 50 compared 976212319 mean_abs_diff 77.9 correlation 0.8389 opposite 2649452 seconds 753
+
+==> Re-scoring big-4.data (0.647 billion positions, 18 threads, blend 50)
+re-scored 52428800 of 647126156 positions (1582274 per second)
+re-scored 104857600 of 647126156 positions (1572191 per second)
+re-scored 157286400 of 647126156 positions (1231646 per second)
+re-scored 209715200 of 647126156 positions (1218768 per second)
+re-scored 262144000 of 647126156 positions (1277931 per second)
+re-scored 314572800 of 647126156 positions (1319732 per second)
+re-scored 367001600 of 647126156 positions (1217880 per second)
+re-scored 419430400 of 647126156 positions (1181975 per second)
+re-scored 471859200 of 647126156 positions (1161547 per second)
+re-scored 524288000 of 647126156 positions (1193510 per second)
+re-scored 576716800 of 647126156 positions (1220942 per second)
+re-scored 629145600 of 647126156 positions (1231129 per second)
+RESCORED positions 647126156 unreadable 0 blend 50 compared 631828304 mean_abs_diff 78.0 correlation 0.8372 opposite 1751316 seconds 537
+Saved in trinity-results: nets/rescore-20261205-1729.txt
+
+---------------- copy from here ----------------
+RESCORE DONE: all 4 parts are in sprt\coder2\rescored (teacher: branch net-rescore2 at 8c2288fb4d, the 2048 network; blend 50: new score = 50% teacher + 50% old)
+Started 2026-12-05 17:29; finished 2026-12-05 18:14 (45 minutes); 3647126156 positions written in this run; 114 GB free afterwards
+Per part (mean_abs_diff: how far the teacher's score is from the old one on average, in the data's units; correlation: how alike they are, 1 = the same; opposite: positions where they disagree about who is better by more than 100):
+big-1.data: RESCORED positions 1000000000 unreadable 0 blend 50 compared 976120599 mean_abs_diff 78.2 correlation 0.8397 opposite 2673664 seconds 674
+big-2.data: RESCORED positions 1000000000 unreadable 0 blend 50 compared 976492797 mean_abs_diff 77.7 correlation 0.8363 opposite 2661840 seconds 733
+big-3.data: RESCORED positions 1000000000 unreadable 0 blend 50 compared 976212319 mean_abs_diff 77.9 correlation 0.8389 opposite 2649452 seconds 753
+big-4.data: RESCORED positions 647126156 unreadable 0 blend 50 compared 631828304 mean_abs_diff 78.0 correlation 0.8372 opposite 1751316 seconds 537
+---------------- to here ----------------
+Done. (Also saved in sprt\coder2\results\rescore-20261205-1729.txt.)
+(Normal sleep settings are active again.)
+warning: in the working copy of 'nets/rescore-20261205-1729.txt', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
