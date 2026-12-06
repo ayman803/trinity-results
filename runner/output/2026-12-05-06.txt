@@ -1,0 +1,81 @@
+Finished game 1970 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Started game 1987 of 2000 (combo-1205 vs base-1203)
+Finished game 1974 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Started game 1988 of 2000 (base-1203 vs combo-1205)
+Finished game 1978 (base-1203 vs combo-1205): 0-1 {Black wins by adjudication}
+Started game 1989 of 2000 (combo-1205 vs base-1203)
+Finished game 1977 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Started game 1990 of 2000 (base-1203 vs combo-1205)
+Finished game 1976 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Started game 1991 of 2000 (combo-1205 vs base-1203)
+Finished game 1975 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1992 of 2000 (base-1203 vs combo-1205)
+Finished game 1980 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Started game 1993 of 2000 (combo-1205 vs base-1203)
+Finished game 1979 (combo-1205 vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1994 of 2000 (base-1203 vs combo-1205)
+Finished game 1987 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Started game 1995 of 2000 (combo-1205 vs base-1203)
+Finished game 1986 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Started game 1996 of 2000 (base-1203 vs combo-1205)
+Finished game 1984 (base-1203 vs combo-1205): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1997 of 2000 (combo-1205 vs base-1203)
+Finished game 1981 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1998 of 2000 (base-1203 vs combo-1205)
+Finished game 1985 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1999 of 2000 (combo-1205 vs base-1203)
+Finished game 1989 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
+Started game 2000 of 2000 (base-1203 vs combo-1205)
+Finished game 1990 (base-1203 vs combo-1205): 0-1 {Black wins by adjudication}
+Finished game 1988 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
+Finished game 1983 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1992 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Finished game 1991 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1997 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Finished game 1999 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Finished game 1982 (base-1203 vs combo-1205): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 1998 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
+Warning; PV continues after fifty-move rule - move c3e5 from base-1203
+Info; info depth 9 seldepth 14 score cp 125 nodes 4926 nps 2463000 hashfull 8 time 2 pv a4c4 b6a5 c4c1 e1d2 c1b1 a5c3 g4f4 e3h3 b1g1 h3h4 f4f3 c3e5
+Position; fen r1bqkb1r/1p2pppp/p1n5/3p4/B1pPnP2/2P2N2/PP4PP/RNBQK2R w KQkq - 0 9
+Moves; f3e5 d8c7 e1g1 g7g6 b1d2 e4d6 d1f3 b7b5 a4c2 e7e6 b2b3 c8b7 f3h3 c4b3 d2b3 d6e4 c2d3 a8c8 c1e3 h7h5 d3e4 d5e4 b3c5 f8c5 d4c5 c8d8 e5c6 c7c6 e3d4 e8g8 f1f2 f7f6 h3g3 g8f7 h2h3 d8d5 g3e3 f8d8 a1b1 d5c5 a2a4 c5f5 g2g4 f5d5 a4b5 a6b5 b1b2 d8a8 f2f1 c6d6 b2d2 a8d8 f1f2 b5b4 g4h5 b4c3 d4c3 d5d3 d2d3 d6d3 h5g6 f7g7 f2e2 d3e3 e2e3 g7g6 h3h4 g6f5 g1f2 b7a6 h4h5 f5f4 c3f6 d8d2 f2e1 d2h2 f6d4 a6d3 d4a7 h2h5 e1d2 h5h2 d2d1 h2a2 a7d4 a2a4 d4b6 a4a1 d1d2 a1a6 b6d4 a6a5 d4b6 a5a2 d2d1 a2b2 b6c5 b2b5 c5a7 b5d5 d1e1 d5a5 a7d4 a5a4 d4c5 a4a1 e1d2 e6e5 c5b6 a1a6 b6c5 a6c6 c5a7 c6d6 d2d1 d6d7 a7b6 d3c4 d1e1 d7b7 b6c5 b7b1 e1d2 b1b5 c5a7 b5b2 d2e1 c4d3 e1d1 b2a2 a7c5 a2c2 c5b6 c2c6 b6a7 c6c7 a7b6 c7c3 d1d2 c3b3 b6a7 b3b7 a7c5 b7d7 d2e1 d7c7 c5b6 c7b7 b6c5 b7b1 e1d2 b1b2 d2d1 b2b5 c5a7 b5a5 a7b6 a5a3 d1e1 a3a2 e1d1 a2a6 b6c5 a6a1 d1d2 a1a5 c5b6 a5d5 d2e1 d5b5 b6a7 b5a5 a7b6 a5a6 b6c5 a6c6 c5a7 c6c8 e1d2 c8c2 d2d1 f4g4 d1e1 c2b2 a7c5 b2b5 c5a7 b5b1 e1d2 b1b2 d2d1 b2a2 a7c5 a2a5 c5b6 a5a4 d1e1
+Warning; PV continues after fifty-move rule - move b6d4 from combo-1205
+Info; info depth 9 seldepth 13 score cp -18 nodes 1231 nps 1231000 hashfull 23 time 1 pv e3g3 f5f4 g3e3 a4c4 e1d2 c4d4 e3e1 d3b5 d2c3 f4f3 b6d4
+Position; fen r1bqkb1r/1p2pppp/p1n5/3p4/B1pPnP2/2P2N2/PP4PP/RNBQK2R w KQkq - 0 9
+Moves; f3e5 d8c7 e1g1 g7g6 b1d2 e4d6 d1f3 b7b5 a4c2 e7e6 b2b3 c8b7 f3h3 c4b3 d2b3 d6e4 c2d3 a8c8 c1e3 h7h5 d3e4 d5e4 b3c5 f8c5 d4c5 c8d8 e5c6 c7c6 e3d4 e8g8 f1f2 f7f6 h3g3 g8f7 h2h3 d8d5 g3e3 f8d8 a1b1 d5c5 a2a4 c5f5 g2g4 f5d5 a4b5 a6b5 b1b2 d8a8 f2f1 c6d6 b2d2 a8d8 f1f2 b5b4 g4h5 b4c3 d4c3 d5d3 d2d3 d6d3 h5g6 f7g7 f2e2 d3e3 e2e3 g7g6 h3h4 g6f5 g1f2 b7a6 h4h5 f5f4 c3f6 d8d2 f2e1 d2h2 f6d4 a6d3 d4a7 h2h5 e1d2 h5h2 d2d1 h2a2 a7d4 a2a4 d4b6 a4a1 d1d2 a1a6 b6d4 a6a5 d4b6 a5a2 d2d1 a2b2 b6c5 b2b5 c5a7 b5d5 d1e1 d5a5 a7d4 a5a4 d4c5 a4a1 e1d2 e6e5 c5b6 a1a6 b6c5 a6c6 c5a7 c6d6 d2d1 d6d7 a7b6 d3c4 d1e1 d7b7 b6c5 b7b1 e1d2 b1b5 c5a7 b5b2 d2e1 c4d3 e1d1 b2a2 a7c5 a2c2 c5b6 c2c6 b6a7 c6c7 a7b6 c7c3 d1d2 c3b3 b6a7 b3b7 a7c5 b7d7 d2e1 d7c7 c5b6 c7b7 b6c5 b7b1 e1d2 b1b2 d2d1 b2b5 c5a7 b5a5 a7b6 a5a3 d1e1 a3a2 e1d1 a2a6 b6c5 a6a1 d1d2 a1a5 c5b6 a5d5 d2e1 d5b5 b6a7 b5a5 a7b6 a5a6 b6c5 a6c6 c5a7 c6c8 e1d2 c8c2 d2d1 f4g4 d1e1 c2b2 a7c5 b2b5 c5a7 b5b1 e1d2 b1b2 d2d1 b2a2 a7c5 a2a5 c5b6 a5a4 d1e1 g4f5
+Finished game 1995 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1994 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Finished game 2000 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of combo-1205 vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 6.09 +/- 8.02, nElo: 11.59 +/- 15.24
+LOS: 93.19 %, DrawRatio: 49.70 %, PairsRatio: 1.15
+Games: 1996, Wins: 471, Losses: 436, Draws: 1089, Points: 1015.5 (50.88 %)
+Ptnml(0-2): [8, 226, 496, 259, 9], WL/DD Ratio: 0.64
+--------------------------------------------------
+Finished game 1993 (combo-1205 vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 1996 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of combo-1205 vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 6.08 +/- 8.00, nElo: 11.58 +/- 15.23
+LOS: 93.19 %, DrawRatio: 49.80 %, PairsRatio: 1.15
+Games: 2000, Wins: 471, Losses: 436, Draws: 1093, Points: 1017.5 (50.88 %)
+Ptnml(0-2): [8, 226, 498, 259, 9], WL/DD Ratio: 0.64
+--------------------------------------------------
+Finished match
+Total Time: 00:57:36 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/combo-1205/2026-12-05_23-06.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: combo-1205 (bench 860685) vs base-1203 (bench 948275), tc 8+0.08, bounds [0, 5]
+Games: 2000, Wins: 471, Losses: 436, Draws: 1093, Points: 1017.5 (50.88 %)
+Elo: 6.08 +/- 8.00, nElo: 11.58 +/- 15.23
+Duration: 1 hours. Full log: sprt\results\2026-12-05_23-06_combo-1205_vs_base-1203.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
