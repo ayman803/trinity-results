@@ -433,3 +433,4 @@
 2026-12-06 05:42 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 07:30)
 2026-12-06 06:04 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 07:30)
 2026-12-06 10:51 STARTED 2026-12-06-01: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Tag ts900 -Wdl 0.25 -Rescored -Resume -Minutes 510 (approved commit c39f035aff)
+2026-12-06 12:44 PAUSED (keyboard or mouse used; continues from its last checkpoint later) 2026-12-06-01 after 113 min (approved commit c39f035aff)
