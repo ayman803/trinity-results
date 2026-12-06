@@ -430,3 +430,4 @@
 2026-12-06 03:00 DONE 2026-12-05-09 after 58 min (approved commit c39f035aff)
 2026-12-06 03:00 STARTED 2026-12-06-01: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Tag ts900 -Wdl 0.25 -Rescored -Resume -Minutes 209 (approved commit c39f035aff)
 2026-12-06 05:42 PAUSED (part done before the deadline; continues later) 2026-12-06-01 after 162 min (approved commit c39f035aff)
+2026-12-06 05:42 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 07:30)
