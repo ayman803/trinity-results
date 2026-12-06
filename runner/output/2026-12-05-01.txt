@@ -1,86 +1,81 @@
-Finished game 10 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 15 of 2000 (combo-1205 vs base-1203)
-Finished game 11 (combo-1205 vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 16 of 2000 (base-1203 vs combo-1205)
-Finished game 13 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
-Started game 17 of 2000 (combo-1205 vs base-1203)
-Finished game 6 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
-Started game 18 of 2000 (base-1203 vs combo-1205)
-Finished game 8 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 19 of 2000 (combo-1205 vs base-1203)
-Finished game 7 (combo-1205 vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
-Started game 20 of 2000 (base-1203 vs combo-1205)
-Finished game 5 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
-Started game 21 of 2000 (combo-1205 vs base-1203)
-Finished game 14 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
-Started game 22 of 2000 (base-1203 vs combo-1205)
-Finished game 1 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
-Started game 23 of 2000 (combo-1205 vs base-1203)
-Finished game 3 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
-Started game 24 of 2000 (base-1203 vs combo-1205)
-Finished game 12 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
-Started game 25 of 2000 (combo-1205 vs base-1203)
-Finished game 9 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
-Started game 26 of 2000 (base-1203 vs combo-1205)
-Finished game 4 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
-Started game 27 of 2000 (combo-1205 vs base-1203)
-Finished game 2 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
-Started game 28 of 2000 (base-1203 vs combo-1205)
-Finished game 15 (combo-1205 vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 29 of 2000 (combo-1205 vs base-1203)
-Finished game 19 (combo-1205 vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 30 of 2000 (base-1203 vs combo-1205)
-Finished game 22 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 31 of 2000 (combo-1205 vs base-1203)
-Finished game 25 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
-Started game 32 of 2000 (base-1203 vs combo-1205)
-Finished game 17 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
-Started game 33 of 2000 (combo-1205 vs base-1203)
-Finished game 24 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 34 of 2000 (base-1203 vs combo-1205)
-Finished game 18 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
-Started game 35 of 2000 (combo-1205 vs base-1203)
-Warning; PV continues after fifty-move rule - move c5c4 from combo-1205
-Info; info depth 1 seldepth 4 score cp 32 nodes 22 nps 22000 hashfull 9 time 1 pv c8c5 g5h4 c5c4 h4h3
-Position; fen r2qkbnr/pbpn1p2/1p1pp2p/6p1/4P3/2NP2PP/PPP1NPB1/R1BQ1RK1 b kq - 0 8
-Moves; c7c5 f2f4 a7a6 c1e3 f8g7 f1f2 g5g4 h3g4 d8c7 f4f5 e6f5 f2f5 g8e7 f5f2 h8g8 d3d4 c5d4 e2d4 g7e5 d1f1 g8g7 f2f3 d7c5 f3f6 e5f6 f1f6 g7g6 f6h4 e8c8 a1f1 e7g8 g4g5 h6g5 e3g5 d8f8 c3d5 b7d5 e4d5 b6b5 b2b4 c5d7 d4c6 c7b6 g1h2 d7e5 g2h3 c8b7 a2a4 b5a4 c2c4 a6a5 c6e5 d6e5 c4c5 b6b4 c5c6 b7c7 g5d8 c7d6 c6c7 b4h4 g3h4 g8e7 d8e7 d6e7 c7c8q f8c8 h3c8 g6b6 h4h5 b6h6 c8g4 h6d6 h2g3 a4a3 g4f5 d6d5 h5h6 d5d8 g3g4 a3a2 f1a1 e7f6 h6h7 f6g7 a1a2 d8e8 a2a4 e5e4 f5e4 e8b8 a4a5 f7f5 e4f5 g7h8 a5a4 b8e8 a4a1 e8b8 a1a3 b8e8 g4f4 e8f8 f4g5 f8b8 a3a2 b8f8 f5g6 f8c8 a2a4 c8d8 a4a1 d8f8 a1a3 f8c8 g6e4 c8e8 g5f4 e8b8 a3a5 b8d8 f4g5 d8f8 e4d3 h8g7 a5a3 g7h8 a3a4 f8e8 d3e4 e8f8 g5h5 f8b8 e4f5 b8d8 a4a3 d8b8 f5g6 b8c8 h5g5 c8b8 a3a5 b8d8 g5h5 d8b8 h5g4 b8b4 g4g3 b4b8 g6d3 h8g7 d3f5 g7h8 a5a3 b8f8 f5g6 f8b8 g6d3 h8g7 d3e4 g7h8 g3g4 b8e8 e4g6 e8b8 g4h4 h8g7 g6f5 g7h8 f5e4 h8g7 e4d3 g7h8 h4h3 h8g7 h3g4 g7h8 a3a4 h8g7 g4g5 g7h8 a4a1 b8d8 d3f5 d8b8 f5e6 b8e8 e6c4 e8b8 a1a4 b8c8 a4a7
-Finished game 16 (base-1203 vs combo-1205): 1/2-1/2 {Draw by fifty moves rule}
-Started game 36 of 2000 (base-1203 vs combo-1205)
-Finished game 23 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
-Started game 37 of 2000 (combo-1205 vs base-1203)
-Finished game 27 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
-Started game 38 of 2000 (base-1203 vs combo-1205)
-Finished game 26 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
-Started game 39 of 2000 (combo-1205 vs base-1203)
-Finished game 28 (base-1203 vs combo-1205): 0-1 {Black wins by adjudication}
-Started game 40 of 2000 (base-1203 vs combo-1205)
-Finished game 21 (combo-1205 vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
-Started game 41 of 2000 (combo-1205 vs base-1203)
-Warning; PV continues after fifty-move rule - move c6h6 from base-1203
-Info; info depth 1 seldepth 4 score cp 32 nodes 18 nps 18000 hashfull 7 time 1 pv c5a7 a8c6 a6a5 c6h6
-Position; fen rnb2rk1/ppp1bppp/8/3q4/4n3/3P1NP1/PPP1QP1P/R1B1KB1R w KQ - 0 9
-Moves; d3e4 d5a5 c2c3 e7f6 e2c2 c8g4 f1g2 b8c6 c1e3 a8d8 h2h3 g4f3 g2f3 f6g5 e3g5 c6d4 c2d1 d4f3 d1f3 a5g5 e1g1 g5d2 a1b1 b7b6 g1g2 h7h6 a2a3 d2c2 f1c1 c2a4 c1d1 a4c2 b2b4 f8e8 e4e5 c2a4 d1d8 e8d8 c3c4 d8e8 b1d1 e8e5 d1d8 e5e8 f3d5 e8d8 d5d8 g8h7 d8c7 a4a3 b4b5 h7g8 c7b8 g8h7 b8e8 h7g6 e8e4 g6f6 e4d4 f6g6 g3g4 g6h7 d4d7 h7g8 d7c8 g8h7 c8b7 h7g6 b7d5 g6f6 d5d4 f6g6 d4e4 g6f6 e4f5 f6e7 f5e5 e7f8 h3h4 a3e7 e5b8 e7e8 b8e8 f8e8 g2f3 e8e7 f3e4 e7e6 f2f4 g7g6 e4d4 e6d6 h4h5 g6h5 g4h5 f7f5 d4d3 d6d7 d3c3 d7c7 c3b3 c7b7 b3b4 b7c8 c4c5 b6c5 b4c5 c8c7 c5d5 c7b6 d5e6 b6b5 e6f5 a7a5 f5g6 a5a4 f4f5 a4a3 f5f6 a3a2 f6f7 a2a1q f7f8q a1c1 f8f5 b5b4 f5f3 b4a4 g6h7 c1d2 f3a8 a4b3 a8b7 b3c2 b7c6 c2d1 c6a4 d1e1 a4e4 e1d1 e4b1 d1e2 b1f5 d2e3 f5d5 e3f4 h7g6 f4e3 g6f6 e3g1 d5f5 e2d2 f6f7 g1g3 f5c5 d2d1 f7f8 g3h4 f8g7 h4f4 c5g1 d1c2 g1g6 c2d1 g6f6 f4e3 g7h7 d1c2 f6h6 e3c5 h6g6 c2c1 h7g7 c5e5 g7h6 e5h2 g6g5 c1b1 h6h7 h2c7 g5g7 c7f4 h5h6 b1a2 g7a7 a2b2 a7b6 b2a3 b6a6 a3b2 h7g8 f4g4 g8f8 g4d7 a6f6 b2b1 f6g6 b1c1 g6b6 c1c2 f8g8 d7e8 g8g7 e8e7 g7g6 e7e8 g6f6 e8f8 f6g5 f8e7 g5f5 e7f7 b6f6 f7h5 f5e6 h5e8 e6d6 e8b8 d6c5 b8a7 c5b5 a7b7 f6b6 b7h7 b5a6 h7f7 b6d6 c2c1 d6c5 c1b2 c5d4 b2c1 d4e3 c1b2 e3d2 b2b1 d2d3 b1a1 d3d4 a1b1 d4e4 b1a1 e4a8 f7e6 a6b5 a1b2 a8c6 e6b3 b5a6 b3a3 a6b7 a3e7 b7b8 e7d8 b8a7 d8h4 c6a6 h4h5 a6f6 b2a2 f6e6 a2a1 a7b6 h5h2 e6f6 a1a2 f6f7 a2a1 f7g7 a1a2 g7g8 a2a1 g8a8 a1b2 a8c6 b2a1 c6c5 h2b8 b6a6 b8a8
-Finished game 20 (base-1203 vs combo-1205): 1/2-1/2 {Draw by fifty moves rule}
-Started game 42 of 2000 (base-1203 vs combo-1205)
-Finished game 30 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 43 of 2000 (combo-1205 vs base-1203)
-Finished game 33 (combo-1205 vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 44 of 2000 (base-1203 vs combo-1205)
-Finished game 31 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
-Started game 45 of 2000 (combo-1205 vs base-1203)
-Finished game 32 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 46 of 2000 (base-1203 vs combo-1205)
-Finished game 36 (base-1203 vs combo-1205): 0-1 {Black wins by adjudication}
-Started game 47 of 2000 (combo-1205 vs base-1203)
-Finished game 29 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
-Started game 48 of 2000 (base-1203 vs combo-1205)
-Finished game 38 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 49 of 2000 (combo-1205 vs base-1203)
-Game 40 stalled / disconnected and no recover option set for engine, stopping tournament.
-Finished game 40 (base-1203 vs combo-1205): 0-1 {White disconnects}
-Preparing worktree (detached HEAD 1b2a069)
-   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-combo-1205)
-    Finished `release` profile [optimized] target(s) in 5.14s
-Preparing worktree (detached HEAD e60f48b)
-   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-base-1203)
-    Finished `release` profile [optimized] target(s) in 4.07s
+Started game 1981 of 2000 (combo-1205 vs base-1203)
+Finished game 1971 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Started game 1982 of 2000 (base-1203 vs combo-1205)
+Warning; PV continues after fifty-move rule - move b2b4 from base-1203
+Info; info depth 7 seldepth 11 score cp 10 nodes 1384 nps 1384000 hashfull 5 time 1 pv e5d4 c1d1 d4c5 d1c1 d5c4 c1c2 b6b4 c2b2 c5b6 b2b4 c4b5
+Position; fen r2qkbnr/pppb1ppp/3p2n1/3Pp3/2P1P3/2NB1N2/PP3PPP/R1BQK2R b KQkq - 2 7
+Moves; f8e7 g2g3 g8f6 h2h4 h7h6 c1d2 c7c6 f3h2 d8b8 d1e2 c6d5 c4d5 a7a6 f2f4 h6h5 f4f5 g6f8 a2a4 f8h7 e1g1 g7g6 g1g2 h8g8 d2e3 e7d8 b2b4 g6g5 h4g5 h7g5 a4a5 b7b5 e2d2 g5h7 f1g1 b8b7 c3d1 h5h4 g2h3 f6h5 g3g4 h5f4 e3f4 e5f4 h2f3 h7g5 f3g5 d8g5 d2f2 e8c8 f2d4 c8b8 d1f2 b7a7 d4a7 b8a7 e4e5 d6e5 f2e4 d7c6 e4g5 g8g5 d3e4 c6b7 f5f6 a7b8 a1c1 g5g8 c1d1 d8c8 d1c1 c8d8 c1d1 b7c8 d1c1 d8d6 c1c6 d6c6 d5c6 c8e6 c6c7 b8c7 h3h4 c7b8 h4h5 g8h8 h5g5 h8d8 g5h5 d8d4 g1e1 d4b4 g4g5 b4b3 g5g6 f7g6 e4g6 b3e3 e1f1 b8c7 f6f7 e6f7 g6f7 c7d6 h5g4 d6c5 f7e6 b5b4 g4f5 f4f3 f5g4 b4b3 f1f3 b3b2 e6a2 e3e4 g4f5 e4a4 a2b1 a4a1 b1e4 a1a5 f3f2 a5b5 f5e5 a6a5 e4b1 c5c4 e5d6 c4d4 f2f4 d4c3 f4f3 c3d2 f3f2 d2e3 f2h2 e3d4 h2h4 d4c3 d6c6 b5b8 c6c5 c3d2 h4h2 d2e3 c5c4 a5a4 c4c3 a4a3 c3c2 b8a8 c2b3 a3a2 b1a2 b2b1q a2b1 a8b8 b3c2 b8f8 h2h5 e3d4 c2b2 f8b8 b2c1 b8g8 b1a2 g8g2 a2b3 d4c3 h5h3 c3b4 b3c2 g2f2 c2d3 f2f6 c1d2 b4c5 d2e3 c5d6 e3d4 f6e6 d3e4 e6e5 h3a3 e5e6 a3a6 d6e7 a6a8 e7f6 e4d5 e6e7 a8f8 f6g5 d5e4 e7g7 f8f5 g5h4 d4e3 h4g4 f5a5 g7f7 a5a6 f7g7 a6a8 g4g5 a8a5 g5f6 e3f4 g7e7 e4d5 e7e1 a5a6 f6e7 d5e4 e7d7 f4e5 d7c7 a6c6 c7b8 c6c4 b8a7 e5d6 a7b6 c4b4 b6a5 b4d4 a5b6 e4c6 e1b1 d4d5 b1b3 d5d2 b6a5 d2d4 a5b6 c6d5 b3b1 d4c4 b6b5 c4c8 b1e1 c8b8 b5a4 b8b6 e1c1 d6e5 a4a3
+Finished game 1958 (base-1203 vs combo-1205): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1983 of 2000 (combo-1205 vs base-1203)
+Finished game 1970 (base-1203 vs combo-1205): 0-1 {Black wins by adjudication}
+Started game 1984 of 2000 (base-1203 vs combo-1205)
+Finished game 1969 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1985 of 2000 (combo-1205 vs base-1203)
+Finished game 1972 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
+Started game 1986 of 2000 (base-1203 vs combo-1205)
+Finished game 1978 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1987 of 2000 (combo-1205 vs base-1203)
+Finished game 1975 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Started game 1988 of 2000 (base-1203 vs combo-1205)
+Finished game 1977 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
+Started game 1989 of 2000 (combo-1205 vs base-1203)
+Finished game 1974 (base-1203 vs combo-1205): 0-1 {Black wins by adjudication}
+Started game 1990 of 2000 (base-1203 vs combo-1205)
+Finished game 1981 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Started game 1991 of 2000 (combo-1205 vs base-1203)
+Finished game 1973 (combo-1205 vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1992 of 2000 (base-1203 vs combo-1205)
+Finished game 1982 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
+Started game 1993 of 2000 (combo-1205 vs base-1203)
+Finished game 1980 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
+Started game 1994 of 2000 (base-1203 vs combo-1205)
+Finished game 1976 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+Started game 1995 of 2000 (combo-1205 vs base-1203)
+Finished game 1983 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Started game 1996 of 2000 (base-1203 vs combo-1205)
+Finished game 1984 (base-1203 vs combo-1205): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1997 of 2000 (combo-1205 vs base-1203)
+Finished game 1979 (combo-1205 vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1998 of 2000 (base-1203 vs combo-1205)
+Finished game 1985 (combo-1205 vs base-1203): 1-0 {White wins by adjudication}
+Started game 1999 of 2000 (combo-1205 vs base-1203)
+Finished game 1986 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
+Started game 2000 of 2000 (base-1203 vs combo-1205)
+Finished game 1987 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
+Finished game 1991 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
+Finished game 1989 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
+Finished game 1995 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
+Finished game 1994 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
+Finished game 1993 (combo-1205 vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1996 (base-1203 vs combo-1205): 0-1 {Black wins by adjudication}
+Finished game 1998 (base-1203 vs combo-1205): 1-0 {White wins by adjudication}
+Finished game 1988 (base-1203 vs combo-1205): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 1992 (base-1203 vs combo-1205): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 1999 (combo-1205 vs base-1203): 0-1 {Black wins by adjudication}
+Finished game 1997 (combo-1205 vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 1990 (base-1203 vs combo-1205): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 2000 (base-1203 vs combo-1205): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of combo-1205 vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 3.82 +/- 7.81, nElo: 7.46 +/- 15.23
+LOS: 83.14 %, DrawRatio: 54.30 %, PairsRatio: 1.12
+Games: 2000, Wins: 466, Losses: 444, Draws: 1090, Points: 1011.0 (50.55 %)
+Ptnml(0-2): [13, 203, 543, 231, 10], WL/DD Ratio: 0.66
+--------------------------------------------------
+Finished match
+Total Time: 00:57:27 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/combo-1205/2026-12-05_18-15.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: combo-1205 (bench 860685) vs base-1203 (bench 948275), tc 8+0.08, bounds [0, 5]
+Games: 2000, Wins: 466, Losses: 444, Draws: 1090, Points: 1011.0 (50.55 %)
+Elo: 3.82 +/- 7.81, nElo: 7.46 +/- 15.23
+Duration: 1 hours. Full log: sprt\results\2026-12-05_18-15_combo-1205_vs_base-1203.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
