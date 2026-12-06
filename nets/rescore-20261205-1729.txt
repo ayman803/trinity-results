@@ -1,0 +1,7 @@
+RESCORE DONE: all 4 parts are in sprt\coder2\rescored (teacher: branch net-rescore2 at 8c2288fb4d, the 2048 network; blend 50: new score = 50% teacher + 50% old)
+Started 2026-12-05 17:29; finished 2026-12-05 18:14 (45 minutes); 3647126156 positions written in this run; 114 GB free afterwards
+Per part (mean_abs_diff: how far the teacher's score is from the old one on average, in the data's units; correlation: how alike they are, 1 = the same; opposite: positions where they disagree about who is better by more than 100):
+big-1.data: RESCORED positions 1000000000 unreadable 0 blend 50 compared 976120599 mean_abs_diff 78.2 correlation 0.8397 opposite 2673664 seconds 674
+big-2.data: RESCORED positions 1000000000 unreadable 0 blend 50 compared 976492797 mean_abs_diff 77.7 correlation 0.8363 opposite 2661840 seconds 733
+big-3.data: RESCORED positions 1000000000 unreadable 0 blend 50 compared 976212319 mean_abs_diff 77.9 correlation 0.8389 opposite 2649452 seconds 753
+big-4.data: RESCORED positions 647126156 unreadable 0 blend 50 compared 631828304 mean_abs_diff 78.0 correlation 0.8372 opposite 1751316 seconds 537
