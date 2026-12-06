@@ -405,3 +405,4 @@
 2026-12-05 16:04 STARTED 2026-12-05-01: scripts/sprt.ps1 -Dev combo-1205 -Base base-1203 -Rounds 1000 -TestId combo-1205 -NoUpdate (approved commit 4f5cc6678f)
 2026-12-05 16:05 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-12-05-01 after 2 min (approved commit 4f5cc6678f)
 2026-12-05 16:41 STARTED 2026-12-05-11: runner/jobs/hello.ps1  (approved commit c39f035aff)
+2026-12-05 16:42 DONE 2026-12-05-11 after 1 min (approved commit c39f035aff)
