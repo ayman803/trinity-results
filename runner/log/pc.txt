@@ -437,3 +437,4 @@
 2026-12-06 16:52 STARTED 2026-12-06-01: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Tag ts900 -Wdl 0.25 -Rescored -Resume -Minutes 510 (approved commit c39f035aff)
 2026-12-06 19:54 DONE 2026-12-06-01 after 182 min (approved commit c39f035aff)
 2026-12-06 19:54 SLEEP (nothing queued can start now)
+2026-12-07 07:33 STARTED 2026-12-07-01: scripts/sprt.ps1 -Dev net-ts900-main -Base base-1203 -Rounds 1000 -TestId ts900 -NoUpdate (approved commit c39f035aff)
