@@ -467,3 +467,4 @@
 2026-12-08 04:44 DONE 2026-12-07-13 after 454 min (approved commit c39f035aff)
 2026-12-08 04:44 SLEEP (the night's work is done; no queued job fits before 06:55)
 2026-12-08 06:05 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 21:00)
+2026-12-08 07:33 STARTED 2026-12-08-01: scripts/calibrate.ps1 -Ref ending-pawns -NoUpdate (approved commit c39f035aff)
