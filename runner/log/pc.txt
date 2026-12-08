@@ -471,3 +471,4 @@
 2026-12-08 10:30 DONE 2026-12-08-01 after 177 min (approved commit c39f035aff)
 2026-12-08 10:30 STARTED 2026-12-08-02: scripts/calibrate.ps1 -Ref main -NoUpdate (approved commit c39f035aff)
 2026-12-08 13:29 DONE 2026-12-08-02 after 179 min (approved commit c39f035aff)
+2026-12-08 13:30 STARTED 2026-12-08-03: scripts/calibrate.ps1 -Ref release-1.0.0 -NoUpdate (approved commit c39f035aff)
