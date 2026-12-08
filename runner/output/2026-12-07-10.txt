@@ -1,0 +1,80 @@
+Started game 835 of 2000 (net-ts900-main vs base-1203)
+Finished game 819 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 836 of 2000 (base-1203 vs net-ts900-main)
+Finished game 824 (base-1203 vs net-ts900-main): 0-1 {Black wins by adjudication}
+Started game 837 of 2000 (net-ts900-main vs base-1203)
+Finished game 823 (net-ts900-main vs base-1203): 1-0 {White wins by adjudication}
+Started game 838 of 2000 (base-1203 vs net-ts900-main)
+Finished game 825 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 839 of 2000 (net-ts900-main vs base-1203)
+Finished game 829 (net-ts900-main vs base-1203): 1-0 {White wins by adjudication}
+Started game 840 of 2000 (base-1203 vs net-ts900-main)
+Finished game 830 (base-1203 vs net-ts900-main): 0-1 {Black wins by adjudication}
+Started game 841 of 2000 (net-ts900-main vs base-1203)
+Finished game 828 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by adjudication}
+Started game 842 of 2000 (base-1203 vs net-ts900-main)
+Finished game 833 (net-ts900-main vs base-1203): 0-1 {Black wins by adjudication}
+Started game 843 of 2000 (net-ts900-main vs base-1203)
+Finished game 826 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by adjudication}
+Started game 844 of 2000 (base-1203 vs net-ts900-main)
+Finished game 837 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 845 of 2000 (net-ts900-main vs base-1203)
+Finished game 831 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 846 of 2000 (base-1203 vs net-ts900-main)
+Finished game 834 (base-1203 vs net-ts900-main): 0-1 {Black wins by adjudication}
+Started game 847 of 2000 (net-ts900-main vs base-1203)
+Finished game 832 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by adjudication}
+Started game 848 of 2000 (base-1203 vs net-ts900-main)
+Finished game 835 (net-ts900-main vs base-1203): 0-1 {Black wins by adjudication}
+Started game 849 of 2000 (net-ts900-main vs base-1203)
+Finished game 836 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 850 of 2000 (base-1203 vs net-ts900-main)
+Finished game 827 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Started game 851 of 2000 (net-ts900-main vs base-1203)
+Finished game 839 (net-ts900-main vs base-1203): 0-1 {Black wins by adjudication}
+Started game 852 of 2000 (base-1203 vs net-ts900-main)
+Finished game 838 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by adjudication}
+Started game 853 of 2000 (net-ts900-main vs base-1203)
+Finished game 845 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 854 of 2000 (base-1203 vs net-ts900-main)
+Finished game 841 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 855 of 2000 (net-ts900-main vs base-1203)
+Finished game 842 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by adjudication}
+Started game 856 of 2000 (base-1203 vs net-ts900-main)
+Finished game 846 (base-1203 vs net-ts900-main): 0-1 {Black wins by adjudication}
+Started game 857 of 2000 (net-ts900-main vs base-1203)
+Finished game 840 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of net-ts900-main vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 7.00 +/- 13.08, nElo: 12.55 +/- 23.44
+LOS: 85.31 %, DrawRatio: 46.92 %, PairsRatio: 1.13
+Games: 844, Wins: 227, Losses: 210, Draws: 407, Points: 430.5 (51.01 %)
+Ptnml(0-2): [5, 100, 198, 111, 8], WL/DD Ratio: 1.02
+--------------------------------------------------
+Started game 858 of 2000 (base-1203 vs net-ts900-main)
+Finished game 844 (base-1203 vs net-ts900-main): 0-1 {Black wins by adjudication}
+Started game 859 of 2000 (net-ts900-main vs base-1203)
+Finished game 847 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 860 of 2000 (base-1203 vs net-ts900-main)
+Finished game 848 (base-1203 vs net-ts900-main): 1-0 {White wins by adjudication}
+Started game 861 of 2000 (net-ts900-main vs base-1203)
+Finished game 850 (base-1203 vs net-ts900-main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 862 of 2000 (base-1203 vs net-ts900-main)
+Finished game 852 (base-1203 vs net-ts900-main): 1-0 {White wins by adjudication}
+Started game 863 of 2000 (net-ts900-main vs base-1203)
+Finished game 843 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 864 of 2000 (base-1203 vs net-ts900-main)
+Finished game 851 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 865 of 2000 (net-ts900-main vs base-1203)
+Finished game 853 (net-ts900-main vs base-1203): 0-1 {Black wins by adjudication}
+Started game 866 of 2000 (base-1203 vs net-ts900-main)
+Finished game 859 (net-ts900-main vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 867 of 2000 (net-ts900-main vs base-1203)
+Finished game 857 (net-ts900-main vs base-1203): 1-0 {White wins by adjudication}
+Started game 868 of 2000 (base-1203 vs net-ts900-main)
+Finished game 856 (base-1203 vs net-ts900-main): 1-0 {White wins by adjudication}
+Started game 869 of 2000 (net-ts900-main vs base-1203)
+Finished game 854 (base-1203 vs net-ts900-main): 0-1 {Black wins by adjudication}
+Started game 870 of 2000 (base-1203 vs net-ts900-main)
+Game 862 stalled / disconnected and no recover option set for engine, stopping tournament.
+Finished game 862 (base-1203 vs net-ts900-main): 0-1 {White disconnects}
