@@ -464,3 +464,4 @@
 2026-12-07 20:12 STARTED 2026-12-07-12: scripts/sprt.ps1 -Dev net-ts900-main -Base base-1203 -Rounds 1000 -TestId ts900 -NoUpdate (approved commit c39f035aff)
 2026-12-07 21:09 DONE 2026-12-07-12 after 57 min (approved commit c39f035aff)
 2026-12-07 21:10 STARTED 2026-12-07-13: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Tag tsw14 -Wdl 0.14 -Rescored -Resume -Minutes 510 (approved commit c39f035aff)
+2026-12-08 04:44 DONE 2026-12-07-13 after 454 min (approved commit c39f035aff)
