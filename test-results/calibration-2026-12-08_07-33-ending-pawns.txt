@@ -1,0 +1,19 @@
+CALIBRATION RESULT for 'ending-pawns' (bench 957252)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time), tc 10+0.1, 1 thread each
+vs akimbo 1.0.0 (CCRL 3474): Elo difference +98 +/- 13 -> Trinity about 3572
+   Games: 1000, Wins: 328, Losses: 54, Draws: 618, Points: 637.0 (63.70 %)
+   Games lost on time (either side): 2
+   ...of which Trinity lost on time: 2
+vs Patricia 5.1 (CCRL 3488): Elo difference +91 +/- 14 -> Trinity about 3579
+   Games: 1000, Wins: 334, Losses: 78, Draws: 588, Points: 628.0 (62.80 %)
+vs Bread 4.0.0 (CCRL 3522): Elo difference +94 +/- 12 -> Trinity about 3616
+   Games: 1000, Wins: 325, Losses: 60, Draws: 615, Points: 632.5 (63.25 %)
+vs Prune 4.0.1 (CCRL 3543): Elo difference +15 +/- 11 -> Trinity about 3558
+   Games: 1000, Wins: 176, Losses: 132, Draws: 692, Points: 522.0 (52.20 %)
+vs Hobbes 4.0 (CCRL 3612): Elo difference -128 +/- 12 -> Trinity about 3484
+   Games: 1000, Wins: 19, Losses: 372, Draws: 609, Points: 323.5 (32.35 %)
+   Games lost on time (either side): 2
+   ...of which Trinity lost on time: 2
+ESTIMATED CCRL RATING (1 CPU): about 3559 (statistical +/- 5; real uncertainty about +/- 50-100)
+Top-100 line: 3455 (#100 on the CCRL 40/15 list of 9 October 2026). Difference: +104 Elo
+Duration: 2.9 hours. Logs: sprt\results\2026-12-08_07-33_calibration_*
