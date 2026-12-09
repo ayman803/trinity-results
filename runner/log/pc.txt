@@ -500,3 +500,4 @@
 2026-12-09 09:28 STARTED 2026-12-09-03: scripts/sprt.ps1 -Dev print-endings -Base base-1203 -Rounds 1000 -TestId printend -NoUpdate (approved commit c39f035aff)
 2026-12-09 10:26 DONE 2026-12-09-03 after 59 min (approved commit c39f035aff)
 2026-12-09 10:27 STARTED 2026-12-09-04: scripts/sprt.ps1 -Dev print-endings -Base base-1203 -Rounds 1000 -TestId printend -NoUpdate (approved commit c39f035aff)
+2026-12-09 11:24 DONE 2026-12-09-04 after 58 min (approved commit c39f035aff)
