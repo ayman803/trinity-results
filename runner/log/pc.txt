@@ -488,3 +488,4 @@
 2026-12-08 22:42 STARTED 2026-12-08-15: scripts/sprt.ps1 -Dev ending-draws -Base base-1203 -Rounds 1000 -TestId enddraws -NoUpdate (approved commit c39f035aff)
 2026-12-08 23:40 DONE 2026-12-08-15 after 58 min (approved commit c39f035aff)
 2026-12-08 23:41 STARTED 2026-12-08-16: scripts/sprt.ps1 -Dev ending-draws -Base base-1203 -Rounds 1000 -TestId enddraws -NoUpdate (approved commit c39f035aff)
+2026-12-09 00:39 DONE 2026-12-08-16 after 58 min (approved commit c39f035aff)
