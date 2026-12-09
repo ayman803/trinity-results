@@ -474,3 +474,4 @@
 2026-12-08 13:30 STARTED 2026-12-08-03: scripts/calibrate.ps1 -Ref release-1.0.0 -NoUpdate (approved commit c39f035aff)
 2026-12-08 16:25 DONE 2026-12-08-03 after 175 min (approved commit c39f035aff)
 2026-12-08 16:25 STARTED 2026-12-08-10: scripts/sprt.ps1 -Dev ending-draws -Base base-1203 -Rounds 1000 -TestId enddraws -NoUpdate (approved commit c39f035aff)
+2026-12-08 17:02 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-12-08-10 after 37 min (approved commit c39f035aff)

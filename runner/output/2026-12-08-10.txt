@@ -1,0 +1,83 @@
+Started game 1260 of 2000 (base-1203 vs ending-draws)
+Finished game 1248 (base-1203 vs ending-draws): 0-1 {Black wins by adjudication}
+Started game 1261 of 2000 (ending-draws vs base-1203)
+Finished game 1249 (ending-draws vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1262 of 2000 (base-1203 vs ending-draws)
+Finished game 1257 (ending-draws vs base-1203): 1-0 {White wins by adjudication}
+Started game 1263 of 2000 (ending-draws vs base-1203)
+Finished game 1252 (base-1203 vs ending-draws): 0-1 {Black wins by adjudication}
+Started game 1264 of 2000 (base-1203 vs ending-draws)
+Finished game 1256 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+Started game 1265 of 2000 (ending-draws vs base-1203)
+Finished game 1255 (ending-draws vs base-1203): 1-0 {White wins by adjudication}
+Started game 1266 of 2000 (base-1203 vs ending-draws)
+Finished game 1250 (base-1203 vs ending-draws): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1267 of 2000 (ending-draws vs base-1203)
+Finished game 1258 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+Started game 1268 of 2000 (base-1203 vs ending-draws)
+Finished game 1242 (base-1203 vs ending-draws): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1269 of 2000 (ending-draws vs base-1203)
+Finished game 1253 (ending-draws vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1270 of 2000 (base-1203 vs ending-draws)
+Finished game 1259 (ending-draws vs base-1203): 0-1 {Black wins by adjudication}
+Started game 1271 of 2000 (ending-draws vs base-1203)
+Finished game 1254 (base-1203 vs ending-draws): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1272 of 2000 (base-1203 vs ending-draws)
+Finished game 1251 (ending-draws vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1273 of 2000 (ending-draws vs base-1203)
+Finished game 1266 (base-1203 vs ending-draws): 0-1 {Black wins by adjudication}
+Started game 1274 of 2000 (base-1203 vs ending-draws)
+Finished game 1264 (base-1203 vs ending-draws): 0-1 {Black wins by adjudication}
+Started game 1275 of 2000 (ending-draws vs base-1203)
+Finished game 1265 (ending-draws vs base-1203): 0-1 {Black wins by adjudication}
+Started game 1276 of 2000 (base-1203 vs ending-draws)
+Finished game 1263 (ending-draws vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1277 of 2000 (ending-draws vs base-1203)
+Finished game 1262 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+Started game 1278 of 2000 (base-1203 vs ending-draws)
+Finished game 1270 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+Started game 1279 of 2000 (ending-draws vs base-1203)
+Finished game 1273 (ending-draws vs base-1203): 1-0 {White wins by adjudication}
+Started game 1280 of 2000 (base-1203 vs ending-draws)
+Finished game 1260 (base-1203 vs ending-draws): 1/2-1/2 {Draw by adjudication}
+Started game 1281 of 2000 (ending-draws vs base-1203)
+Finished game 1267 (ending-draws vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1282 of 2000 (base-1203 vs ending-draws)
+Finished game 1261 (ending-draws vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1283 of 2000 (ending-draws vs base-1203)
+Finished game 1279 (ending-draws vs base-1203): 1-0 {White wins by adjudication}
+Started game 1284 of 2000 (base-1203 vs ending-draws)
+Finished game 1280 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of ending-draws vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -2.19 +/- 10.11, nElo: -4.15 +/- 19.12
+LOS: 33.53 %, DrawRatio: 50.79 %, PairsRatio: 0.95
+Games: 1268, Wins: 304, Losses: 312, Draws: 652, Points: 630.0 (49.68 %)
+Ptnml(0-2): [7, 153, 322, 145, 7], WL/DD Ratio: 0.82
+--------------------------------------------------
+Started game 1285 of 2000 (ending-draws vs base-1203)
+Finished game 1269 (ending-draws vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1286 of 2000 (base-1203 vs ending-draws)
+Finished game 1271 (ending-draws vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1287 of 2000 (ending-draws vs base-1203)
+Finished game 1276 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+Started game 1288 of 2000 (base-1203 vs ending-draws)
+Finished game 1275 (ending-draws vs base-1203): 1-0 {White wins by adjudication}
+Started game 1289 of 2000 (ending-draws vs base-1203)
+Finished game 1272 (base-1203 vs ending-draws): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1290 of 2000 (base-1203 vs ending-draws)
+Finished game 1268 (base-1203 vs ending-draws): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1291 of 2000 (ending-draws vs base-1203)
+Finished game 1282 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+Started game 1292 of 2000 (base-1203 vs ending-draws)
+Finished game 1274 (base-1203 vs ending-draws): 1-0 {White wins by adjudication}
+Started game 1293 of 2000 (ending-draws vs base-1203)
+Finished game 1277 (ending-draws vs base-1203): 1-0 {White wins by adjudication}
+Started game 1294 of 2000 (base-1203 vs ending-draws)
+Finished game 1281 (ending-draws vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1295 of 2000 (ending-draws vs base-1203)
+Game 1287 stalled / disconnected and no recover option set for engine, stopping tournament.
+Finished game 1287 (ending-draws vs base-1203): 1-0 {Black disconnects}
+Preparing worktree (detached HEAD 1e010fa)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-ending-draws)
+    Finished `release` profile [optimized] target(s) in 4.35s
