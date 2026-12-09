@@ -1,0 +1,84 @@
+Ptnml(0-2): [8, 226, 506, 237, 5], WL/DD Ratio: 0.64
+--------------------------------------------------
+Started game 1980 of 2000 (base-1203 vs print-endings)
+Finished game 1962 (base-1203 vs print-endings): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1981 of 2000 (print-endings vs base-1203)
+Finished game 1968 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Started game 1982 of 2000 (base-1203 vs print-endings)
+Finished game 1969 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Started game 1983 of 2000 (print-endings vs base-1203)
+Finished game 1970 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Started game 1984 of 2000 (base-1203 vs print-endings)
+Finished game 1974 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Started game 1985 of 2000 (print-endings vs base-1203)
+Finished game 1971 (print-endings vs base-1203): 1/2-1/2 {Draw by stalemate}
+Started game 1986 of 2000 (base-1203 vs print-endings)
+Finished game 1975 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1987 of 2000 (print-endings vs base-1203)
+Finished game 1972 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Started game 1988 of 2000 (base-1203 vs print-endings)
+Finished game 1976 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Started game 1989 of 2000 (print-endings vs base-1203)
+Finished game 1977 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Started game 1990 of 2000 (base-1203 vs print-endings)
+Finished game 1979 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1991 of 2000 (print-endings vs base-1203)
+Finished game 1983 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Started game 1992 of 2000 (base-1203 vs print-endings)
+Finished game 1978 (base-1203 vs print-endings): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1993 of 2000 (print-endings vs base-1203)
+Finished game 1982 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Started game 1994 of 2000 (base-1203 vs print-endings)
+Finished game 1981 (print-endings vs base-1203): 0-1 {Black wins by adjudication}
+Started game 1995 of 2000 (print-endings vs base-1203)
+Finished game 1973 (print-endings vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1996 of 2000 (base-1203 vs print-endings)
+Finished game 1980 (base-1203 vs print-endings): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1997 of 2000 (print-endings vs base-1203)
+Finished game 1990 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Started game 1998 of 2000 (base-1203 vs print-endings)
+Finished game 1989 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Started game 1999 of 2000 (print-endings vs base-1203)
+Finished game 1986 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Started game 2000 of 2000 (base-1203 vs print-endings)
+Finished game 1987 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1988 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Finished game 1991 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1984 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Finished game 1994 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Finished game 1985 (print-endings vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 1999 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Finished game 1993 (print-endings vs base-1203): 0-1 {Black wins by adjudication}
+Finished game 1995 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Finished game 1997 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Finished game 1996 (base-1203 vs print-endings): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1998 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Finished game 1992 (base-1203 vs print-endings): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 2000 (base-1203 vs print-endings): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of print-endings vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 0.52 +/- 7.83, nElo: 1.01 +/- 15.23
+LOS: 55.19 %, DrawRatio: 51.30 %, PairsRatio: 1.03
+Games: 2000, Wins: 452, Losses: 449, Draws: 1099, Points: 1001.5 (50.08 %)
+Ptnml(0-2): [9, 231, 513, 242, 5], WL/DD Ratio: 0.64
+--------------------------------------------------
+Finished match
+Total Time: 00:57:50 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/printend/2026-12-09_07-30.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: print-endings (bench 948275) vs base-1203 (bench 948275), tc 8+0.08, bounds [0, 5]
+Games: 2000, Wins: 452, Losses: 449, Draws: 1099, Points: 1001.5 (50.08 %)
+Elo: 0.52 +/- 7.83, nElo: 1.01 +/- 15.23
+Duration: 1 hours. Full log: sprt\results\2026-12-09_07-30_print-endings_vs_base-1203.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD 09fdcc6)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-print-endings)
+    Finished `release` profile [optimized] target(s) in 7.18s
+fatal: unable to get credential storage lock in 1000 ms: Permission denied

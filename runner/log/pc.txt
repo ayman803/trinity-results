@@ -494,3 +494,4 @@
 2026-12-09 01:39 SLEEP (the night's work is done; no queued job fits before 06:55)
 2026-12-09 02:55 SLEEP (the night's work is done; no queued job fits before 06:55)
 2026-12-09 07:30 STARTED 2026-12-09-01: scripts/sprt.ps1 -Dev print-endings -Base base-1203 -Rounds 1000 -TestId printend -NoUpdate (approved commit c39f035aff)
+2026-12-09 08:28 DONE 2026-12-09-01 after 59 min (approved commit c39f035aff)
