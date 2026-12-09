@@ -1,0 +1,10 @@
+Games: 2000, Wins: 467, Losses: 463, Draws: 1070, Points: 1002.0 (50.10 %)
+Ptnml(0-2): [6, 220, 545, 222, 7], WL/DD Ratio: 0.74
+tc=8+0.08
+dev_bench=927032
+base_bench=948275
+time_losses=0
+illegal_moves=0
+crashes=0
+machine=Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+bounds=0 5
