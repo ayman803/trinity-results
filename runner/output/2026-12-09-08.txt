@@ -1,0 +1,81 @@
+Finished game 1970 (base-1203 vs print-endings): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1985 of 2000 (print-endings vs base-1203)
+Finished game 1974 (base-1203 vs print-endings): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1986 of 2000 (base-1203 vs print-endings)
+Finished game 1969 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1987 of 2000 (print-endings vs base-1203)
+Finished game 1983 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Started game 1988 of 2000 (base-1203 vs print-endings)
+Finished game 1973 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1989 of 2000 (print-endings vs base-1203)
+Finished game 1981 (print-endings vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1990 of 2000 (base-1203 vs print-endings)
+Finished game 1977 (print-endings vs base-1203): 0-1 {Black wins by adjudication}
+Started game 1991 of 2000 (print-endings vs base-1203)
+Finished game 1978 (base-1203 vs print-endings): 0-1 {Black wins by adjudication}
+Started game 1992 of 2000 (base-1203 vs print-endings)
+Finished game 1979 (print-endings vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1993 of 2000 (print-endings vs base-1203)
+Finished game 1980 (base-1203 vs print-endings): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1994 of 2000 (base-1203 vs print-endings)
+Finished game 1975 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1995 of 2000 (print-endings vs base-1203)
+Finished game 1984 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Started game 1996 of 2000 (base-1203 vs print-endings)
+Finished game 1985 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Started game 1997 of 2000 (print-endings vs base-1203)
+Finished game 1976 (base-1203 vs print-endings): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1998 of 2000 (base-1203 vs print-endings)
+Finished game 1982 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Started game 1999 of 2000 (print-endings vs base-1203)
+Finished game 1987 (print-endings vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 2000 of 2000 (base-1203 vs print-endings)
+Finished game 1989 (print-endings vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1988 (base-1203 vs print-endings): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1994 (base-1203 vs print-endings): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1993 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Warning; PV continues after fifty-move rule - move h3d3 from print-endings
+Info; info depth 5 seldepth 8 score cp 2 nodes 824 nps 824000 hashfull 3 time 1 pv g7b7 b6a6 b7b4 h8h3 e4d3 a6a7 d4c5 h3d3
+Position; fen rnb1kbnr/pp1q1ppp/2p1p3/3p4/8/4PNP1/PPPP1PBP/RNBQ1RK1 w kq - 1 6
+Moves; f1e1 g8f6 d2d4 d7d8 b1d2 f8e7 e3e4 a7a5 h2h4 e8g8 e4e5 f6d7 c2c4 a5a4 f3g5 b8a6 c4d5 c6d5 d2f3 h7h6 g5h3 a6b4 g3g4 d7b6 a2a3 b4c6 d1d3 d8e8 h3f4 g7g6 g1h1 b6c4 e1g1 g8g7 g2f1 f8h8 g1g3 c8d7 c1d2 c4d2 d3d2 e8d8 f1d3 e7h4 f3h4 d8h4 g3h3 h4e7 d2e3 c6a5 a1g1 a5c4 e3g3 a8g8 d3e2 d7c6 f4d3 c4d2 g3e3 d2c4 e3g3 f7f6 f2f4 f6e5 f4f5 g6f5 d3e5 g7f8 g3h2 c4e5 h2e5 h8h7 g1f1 g8g5 h3e3 c6e8 g4f5 e6f5 f1f5 g5f5 e5f5 h7f7 e3e7 f7f5 e7b7 f5f2 e2a6 f2d2 b7b4 e8g6 h1g1 g6e4 b4a4 d2b2 a6f1 f8g7 a4a7 g7f6 a3a4 b2d2 a7a8 d2d4 g1f2 h6h5 f2e3 d4b4 a4a5 b4a4 a5a6 e4g6 a6a7 d5d4 e3f4 g6f7 a8d8 a4a7 d8d6 f6g7 d6d4 a7e7 f1g2 e7e6 g2f3 e6f6 f4g3 f6f5 d4f4 f5c5 f4a4 f7g6 a4a6 c5f5 a6c6 f5a5 c6c7 g6f7 f3h5 a5h5 g3f2 h5f5 f2e3 f5f6 c7c3 f6a6 e3f2 f7g6 f2e3 g7f6 e3d4 f6g5 c3c1 g5f4 c1f1 f4g4 d4e3 a6e6 e3d4 g4g3 f1f8 e6e4 d4d5 g6h7 f8f1 e4e8 f1f6 h7e4 d5d4 e8e7 d4c5 e7d7 f6f8 d7a7 f8f6 e4f3 c5d4 a7d7 d4e3 d7e7 e3d4 e7e4 d4d3 g3f2 f6b6 e4e5 b6d6 e5e7 d3d4 e7e4 d4d3 e4b4 d6e6 b4h4 e6e7 h4h5 e7d7 h5g5 d7e7 g5d5 d3c4 d5d8 c4c5 f2g3 e7f7 f3e4 f7f6 d8d5 c5c4 d5d7 c4c5 g3g4 f6f8 e4f5 c5b6 d7h7 b6c5 g4f4 c5d4 h7c7 f8f6 c7d7 d4c4 f4e5 f6h6 d7c7 c4b5 f5e4 b5b6 c7g7 h6h5 e5d4 h5h8
+Finished game 1998 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Finished game 1990 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Finished game 1986 (base-1203 vs print-endings): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 1995 (print-endings vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1991 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1997 (print-endings vs base-1203): 1-0 {White wins by adjudication}
+Finished game 2000 (base-1203 vs print-endings): 1-0 {White wins by adjudication}
+Finished game 1992 (base-1203 vs print-endings): 1/2-1/2 {Draw by adjudication}
+Finished game 1999 (print-endings vs base-1203): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of print-endings vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -4.70 +/- 7.75, nElo: -9.24 +/- 15.23
+LOS: 11.74 %, DrawRatio: 53.05 %, PairsRatio: 0.89
+Games: 1998, Wins: 448, Losses: 475, Draws: 1075, Points: 985.5 (49.32 %)
+Ptnml(0-2): [8, 240, 530, 213, 8], WL/DD Ratio: 0.70
+--------------------------------------------------
+Finished game 1996 (base-1203 vs print-endings): 1/2-1/2 {Draw by insufficient mating material}
+--------------------------------------------------
+Results of print-endings vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -4.69 +/- 7.74, nElo: -9.23 +/- 15.23
+LOS: 11.74 %, DrawRatio: 53.10 %, PairsRatio: 0.89
+Games: 2000, Wins: 448, Losses: 475, Draws: 1077, Points: 986.5 (49.33 %)
+Ptnml(0-2): [8, 240, 531, 213, 8], WL/DD Ratio: 0.70
+--------------------------------------------------
+Finished match
+Total Time: 00:57:51 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/printend/2026-12-09_14-21.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: print-endings (bench 948275) vs base-1203 (bench 948275), tc 8+0.08, bounds [0, 5]
+Games: 2000, Wins: 448, Losses: 475, Draws: 1077, Points: 986.5 (49.33 %)
+Elo: -4.69 +/- 7.74, nElo: -9.23 +/- 15.23
+Duration: 1 hours. Full log: sprt\results\2026-12-09_14-21_print-endings_vs_base-1203.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
