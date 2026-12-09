@@ -491,3 +491,4 @@
 2026-12-09 00:39 DONE 2026-12-08-16 after 58 min (approved commit c39f035aff)
 2026-12-09 00:39 STARTED 2026-12-08-17: scripts/sprt.ps1 -Dev ending-draws -Base base-1203 -Rounds 1000 -TestId enddraws -NoUpdate (approved commit c39f035aff)
 2026-12-09 01:38 DONE 2026-12-08-17 after 59 min (approved commit c39f035aff)
+2026-12-09 01:39 SLEEP (the night's work is done; no queued job fits before 06:55)
