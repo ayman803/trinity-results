@@ -1,0 +1,81 @@
+Started game 1983 of 2000 (tm-front vs base-1203)
+Finished game 1972 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Started game 1984 of 2000 (base-1203 vs tm-front)
+Finished game 1969 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 1985 of 2000 (tm-front vs base-1203)
+Finished game 1970 (base-1203 vs tm-front): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1986 of 2000 (base-1203 vs tm-front)
+Finished game 1976 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Started game 1987 of 2000 (tm-front vs base-1203)
+Finished game 1968 (base-1203 vs tm-front): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1988 of 2000 (base-1203 vs tm-front)
+Finished game 1978 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Started game 1989 of 2000 (tm-front vs base-1203)
+Warning; PV continues after fifty-move rule - move h8h6 from base-1203
+Info; info depth 12 seldepth 19 score cp 41 nodes 15946 nps 1139000 hashfull 15 time 14 pv f6d6 g3f2 e5d7 c7c4 b4b5 c4c8 b5a5 c8h8 a5b6 f2f3 b6c5 f3e3 d6e6 e3d2 d7f6 h8h6
+Position; fen r1bq1rk1/ppp2ppp/2np4/3np3/1b2P3/3P1P2/PPPBN1PP/R2QKB1R w KQ - 0 8
+Moves; e4d5 b4d2 d1d2 c6e7 e2c3 c7c6 d5c6 b7c6 e1c1 e7f5 f3f4 f5d4 d1e1 d8a5 f4e5 d6e5 b2b3 a5a3 c1b1 a7a5 c3a4 c8e6 d2c1 a3d6 f1e2 f7f6 e2d1 e6d7 a4b6 a5a4 b6a8 f8a8 h1f1 d7e6 c1b2 d4b5 b1c1 a4b3 a2b3 d6c5 c1d2 e6d5 g2g4 d5g2 f1f5 b5d4 b2c3 c5b6 f5f1 a8a2 b3b4 h7h6 f1g1 g2d5 h2h4 g7g5 h4h5 g8g7 g1f1 d5g2 c3c4 b6a7 c4c3 g2f1 e1f1 a7b6 f1e1 b6b7 d2e3 b7a7 e3d2 a2a4 c3c5 a7c5 b4c5 a4a2 e1e4 g7f7 e4e1 f7e7 e1f1 d4b3 d2c3 b3c5 d1e2 a2a4 f1b1 c5d7 c3d2 e5e4 d2e3 e4d3 c2d3 c6c5 e2f3 a4f4 f3e2 f6f5 g4f5 f4f5 b1b7 f5e5 e3f2 e5d5 b7a7 d5d6 a7a5 d6b6 f2e3 b6e6 e3f2 e6f6 f2g3 f6c6 e2f3 c6d6 f3e4 e7e6 g3f3 d6b6 f3e3 e6d6 e4g6 d7f6 a5a8 b6c6 e3f2 d6e5 f2f3 c6e6 a8c8 e5d4 c8d8 d4c3 d8c8 c3d2 f3f2 e6e2 f2g3 e2e3 g3g2 e3e5 c8c6 f6d5 g2f3 d5b4 c6b6 b4c2 b6b2 e5e3 f3g4 d2c3 b2b8 e3e1 g4g3 c2d4 b8c8 c3d2 c8c5 e1f1 c5a5 f1f4 g6h7 d4e2 g3g2 f4f6 h7f5 d2c3 f5e4 c3d4 e4f3 e2f4 g2g3 f6d6 a5a4 d4d3 a4a3 d3d4 a3a4 d4e5 a4a5 e5f6 a5a7 d6b6 a7h7 f6e5 h7e7 b6e6 e7a7 e5d4 a7d7 d4e3 d7g7 e6d6 g7a7 f4e6 f3g4 e6d4 a7g7 e3e4 g7e7 e4d5 e7f7 d6b6 f7d7 d5e4 d7e7 e4d3 e7f7 b6c6 g4f5 d3e3 f5g4 c6a6 f7e7 e3d3 e7f7 a6b6 g4f5 d3c3 f5g4 b6d6 f7c7 c3b4 c7g7 d4c6 g7g6 b4c5 g4e6 c6d4 e6g4 c5d5 g6g8 d6b6 g8d8 d5e4 d8e8 e4d3 e8h8 b6c6 h8e8 c6a6 e8h8 d3e4 h8e8 e4d5 g4f3 d5d6 e8d8 d6c5 d8c8 c5b4 f3g4 a6b6 g3f2 b6f6 f2g3 d4c6 g4e2 c6e5 c8c7
+Finished game 1974 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 1990 of 2000 (base-1203 vs tm-front)
+Finished game 1977 (tm-front vs base-1203): 1-0 {White wins by adjudication}
+Started game 1991 of 2000 (tm-front vs base-1203)
+Finished game 1967 (tm-front vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1992 of 2000 (base-1203 vs tm-front)
+Warning; PV continues after threefold repetition - move f5e4 from tm-front
+Info; info depth 1 seldepth 7 score cp 25 nodes 59 nps 59000 hashfull 0 time 1 pv c3b3 f5e4 f3e4
+Position; fen r2qkbnr/1b1npppp/pppp4/8/2PP4/2N2NB1/PP2PPPP/R2QKB1R w KQkq - 2 7
+Moves; e2e4 e7e6 f1e2 c6c5 d4d5 e6e5 h2h3 b7c8 d1c2 f8e7 e1c1 g8f6 c1b1 e8g8 f3d2 a8b8 h3h4 b8b7 b1a1 f8e8 c2a4 d7b8 f2f3 b6b5 c4b5 c8d7 d2b1 f6h5 g3h2 e7h4 e2c4 h5g3 h1e1 e8f8 b1a3 h7h6 a4c2 d8a5 c2d3 a6b5 c3b5 a5b6 d3c2 f7f5 c2b3 b6a5 b3c3 a5b6 c3b3 b6a5 b3c3 a5b6
+Finished game 1983 (tm-front vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1993 of 2000 (tm-front vs base-1203)
+Finished game 1980 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 1994 of 2000 (base-1203 vs tm-front)
+Finished game 1982 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 1995 of 2000 (tm-front vs base-1203)
+Finished game 1984 (base-1203 vs tm-front): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1996 of 2000 (base-1203 vs tm-front)
+Finished game 1985 (tm-front vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1997 of 2000 (tm-front vs base-1203)
+Finished game 1986 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Started game 1998 of 2000 (base-1203 vs tm-front)
+Finished game 1979 (tm-front vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1999 of 2000 (tm-front vs base-1203)
+Finished game 1981 (tm-front vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+Started game 2000 of 2000 (base-1203 vs tm-front)
+Finished game 1987 (tm-front vs base-1203): 0-1 {Black wins by adjudication}
+Finished game 1989 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1990 (base-1203 vs tm-front): 0-1 {Black wins by adjudication}
+Finished game 1988 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Finished game 1992 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Finished game 1991 (tm-front vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1994 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Finished game 1998 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Finished game 2000 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Finished game 1993 (tm-front vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 1995 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1996 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Finished game 1997 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Finished game 1999 (tm-front vs base-1203): 1/2-1/2 {Draw by insufficient mating material}
+--------------------------------------------------
+Results of tm-front vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 2.61 +/- 7.82, nElo: 5.08 +/- 15.23
+LOS: 74.33 %, DrawRatio: 51.50 %, PairsRatio: 1.06
+Games: 2000, Wins: 491, Losses: 476, Draws: 1033, Points: 1007.5 (50.38 %)
+Ptnml(0-2): [7, 228, 515, 243, 7], WL/DD Ratio: 0.83
+--------------------------------------------------
+Finished match
+Total Time: 00:58:04 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/tmfront/2026-12-10_01-00.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: tm-front (bench 948275) vs base-1203 (bench 948275), tc 8+0.08, bounds [0, 5]
+Games: 2000, Wins: 491, Losses: 476, Draws: 1033, Points: 1007.5 (50.38 %)
+Elo: 2.61 +/- 7.82, nElo: 5.08 +/- 15.23
+Duration: 1 hours. Full log: sprt\results\2026-12-10_01-00_tm-front_vs_base-1203.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
