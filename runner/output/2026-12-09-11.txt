@@ -1,0 +1,80 @@
+--------------------------------------------------
+Results of tm-front vs base-1203 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -0.00 +/- 54.04, nElo: -0.00 +/- 102.66
+LOS: 50.00 %, DrawRatio: 45.45 %, PairsRatio: 1.00
+Games: 44, Wins: 9, Losses: 9, Draws: 26, Points: 22.0 (50.00 %)
+Ptnml(0-2): [0, 6, 10, 6, 0], WL/DD Ratio: 0.43
+--------------------------------------------------
+Started game 59 of 2000 (tm-front vs base-1203)
+Finished game 41 (tm-front vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Started game 60 of 2000 (base-1203 vs tm-front)
+Finished game 47 (tm-front vs base-1203): 1-0 {White wins by adjudication}
+Started game 61 of 2000 (tm-front vs base-1203)
+Finished game 49 (tm-front vs base-1203): 0-1 {Black wins by adjudication}
+Started game 62 of 2000 (base-1203 vs tm-front)
+Finished game 51 (tm-front vs base-1203): 1-0 {White wins by adjudication}
+Started game 63 of 2000 (tm-front vs base-1203)
+Finished game 50 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 64 of 2000 (base-1203 vs tm-front)
+Finished game 52 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Started game 65 of 2000 (tm-front vs base-1203)
+Finished game 56 (base-1203 vs tm-front): 0-1 {Black wins by adjudication}
+Started game 66 of 2000 (base-1203 vs tm-front)
+Finished game 57 (tm-front vs base-1203): 1-0 {White wins by adjudication}
+Started game 67 of 2000 (tm-front vs base-1203)
+Finished game 58 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Started game 68 of 2000 (base-1203 vs tm-front)
+Finished game 48 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 69 of 2000 (tm-front vs base-1203)
+Finished game 59 (tm-front vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 70 of 2000 (base-1203 vs tm-front)
+Finished game 53 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 71 of 2000 (tm-front vs base-1203)
+Finished game 55 (tm-front vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Started game 72 of 2000 (base-1203 vs tm-front)
+Finished game 54 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 73 of 2000 (tm-front vs base-1203)
+Finished game 60 (base-1203 vs tm-front): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 74 of 2000 (base-1203 vs tm-front)
+Finished game 62 (base-1203 vs tm-front): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 75 of 2000 (tm-front vs base-1203)
+Finished game 63 (tm-front vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 76 of 2000 (base-1203 vs tm-front)
+Finished game 66 (base-1203 vs tm-front): 0-1 {Black wins by adjudication}
+Started game 77 of 2000 (tm-front vs base-1203)
+Finished game 68 (base-1203 vs tm-front): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 78 of 2000 (base-1203 vs tm-front)
+Finished game 67 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 79 of 2000 (tm-front vs base-1203)
+Finished game 69 (tm-front vs base-1203): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 80 of 2000 (base-1203 vs tm-front)
+Finished game 70 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 81 of 2000 (tm-front vs base-1203)
+Finished game 61 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 82 of 2000 (base-1203 vs tm-front)
+Finished game 65 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 83 of 2000 (tm-front vs base-1203)
+Finished game 72 (base-1203 vs tm-front): 1-0 {White wins by adjudication}
+Started game 84 of 2000 (base-1203 vs tm-front)
+Finished game 74 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 85 of 2000 (tm-front vs base-1203)
+Finished game 64 (base-1203 vs tm-front): 1/2-1/2 {Draw by adjudication}
+Started game 86 of 2000 (base-1203 vs tm-front)
+Finished game 78 (base-1203 vs tm-front): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 87 of 2000 (tm-front vs base-1203)
+Finished game 75 (tm-front vs base-1203): 1/2-1/2 {Draw by adjudication}
+Started game 88 of 2000 (base-1203 vs tm-front)
+Finished game 71 (tm-front vs base-1203): 1-0 {White wins by adjudication}
+Started game 89 of 2000 (tm-front vs base-1203)
+Warning; PV continues after fifty-move rule - move b4c4 from base-1203
+Info; info depth 7 seldepth 10 score cp -11 nodes 1965 nps 982500 hashfull 6 time 2 pv f6e5 h7h5 e5d6 e3d2 e1b1 d2c2 b1b4 e2c4 b4c4 c2d3
+Position; fen r1bqk2r/ppp2ppp/3b1n2/3PpnN1/1PB5/2PP4/P4PPP/RNBQK2R w KQkq - 1 9
+Moves; b1d2 e8g8 g5e4 f6e4 d2e4 d6e7 e1g1 a7a5 b4b5 f5d6 e4d6 e7d6 a2a4 f7f5 f1e1 b7b6 c1a3 c8b7 d1f3 a8c8 c4b3 d8h4 c3c4 c8e8 a3d6 c7d6 f3e3 h4d8 f2f4 b7c8 f4e5 f5f4 e3f2 d6e5 a1c1 f4f3 g2f3 d8g5 f2g3 g5d2 g1h1 f8f6 g3g2 d2d3 b3d1 d3a3 g2d2 c8h3 d2e3 a3b2 e1e2 b2b4 d1c2 e8f8 c2e4 b4a4 e2e1 h3d7 e3d3 g8h8 d5d6 a4b4 e1d1 a5a4 d3d2 b4c5 d2d5 c5d5 d1d5 g7g5 d5d2 g5g4 f3g4 d7g4 c4c5 b6c5 h2h3 g4h3 b5b6 f6f4 e4c6 f4b4 b6b7 e5e4 d2a2 f8b8 a2a3 h3e6 h1h2 b8g8 c1e1 e6b3 e1e4 b4b6 a3a4 b3a4 e4a4 b6b2 h2h3 b2b3 h3h4 b3b2 a4g4 g8d8 d6d7 b2b7 c6b7 d8d7 b7e4 c5c4 e4c2 d7c7 g4g2 c4c3 h4h3 c7c5 h3g4 h8g7 g4f3 g7f6 c2h7 c3c2 h7c2 f6e5 f3e3 c5c3 c2d3 c3a3 g2g6 a3a2 g6h6 a2a3 h6h3 a3a4 h3h5 e5f6 d3e4 a4a1 e3f4 a1f1 e4f3 f6e6 h5h6 e6f7 h6a6 f7e7 f4e3 e7f7 f3g2 f1f6 g2d5 f7e7 a6a7 e7d6 e3d4 f6f4 d5e4 f4h4 a7a4 d6e6 a4a6 e6d7 a6g6 d7c7 g6c6 c7d7 c6a6 d7c7 a6g6 c7d7 d4e3 d7c7 e4d5 c7d7 d5c6 d7c7 c6f3 h4b4 f3e4 b4b8 e3d4 b8b6 g6g7 c7d6 g7a7 b6b4 d4e3 b4b2 a7a6 d6e5 a6a5 e5d6 a5d5 d6e6 d5h5 e6d6 e3f4 b2f2 e4f3 f2f1 h5d5 d6e7 d5c5 e7d7 c5c3 d7e6 c3c6 e6f7 f4e3 f7g7 c6c7 g7f6 f3e2 f1e1 c7h7
+Warning; PV continues after fifty-move rule - move e1e4 from base-1203
+Info; info depth 3 seldepth 7 score cp -20 nodes 164 nps 164000 hashfull 30 time 1 pv a1d1 d3e4 d1e1 e3d2 e1e4
+Position; fen r1bqk2r/ppp2ppp/3b1n2/3PpnN1/1PB5/2PP4/P4PPP/RNBQK2R w KQkq - 1 9
+Moves; b1d2 e8g8 g5e4 f6e4 d2e4 d6e7 e1g1 a7a5 b4b5 f5d6 e4d6 e7d6 a2a4 f7f5 f1e1 b7b6 c1a3 c8b7 d1f3 a8c8 c4b3 d8h4 c3c4 c8e8 a3d6 c7d6 f3e3 h4d8 f2f4 b7c8 f4e5 f5f4 e3f2 d6e5 a1c1 f4f3 g2f3 d8g5 f2g3 g5d2 g1h1 f8f6 g3g2 d2d3 b3d1 d3a3 g2d2 c8h3 d2e3 a3b2 e1e2 b2b4 d1c2 e8f8 c2e4 b4a4 e2e1 h3d7 e3d3 g8h8 d5d6 a4b4 e1d1 a5a4 d3d2 b4c5 d2d5 c5d5 d1d5 g7g5 d5d2 g5g4 f3g4 d7g4 c4c5 b6c5 h2h3 g4h3 b5b6 f6f4 e4c6 f4b4 b6b7 e5e4 d2a2 f8b8 a2a3 h3e6 h1h2 b8g8 c1e1 e6b3 e1e4 b4b6 a3a4 b3a4 e4a4 b6b2 h2h3 b2b3 h3h4 b3b2 a4g4 g8d8 d6d7 b2b7 c6b7 d8d7 b7e4 c5c4 e4c2 d7c7 g4g2 c4c3 h4h3 c7c5 h3g4 h8g7 g4f3 g7f6 c2h7 c3c2 h7c2 f6e5 f3e3 c5c3 c2d3 c3a3 g2g6 a3a2 g6h6 a2a3 h6h3 a3a4 h3h5 e5f6 d3e4 a4a1 e3f4 a1f1 e4f3 f6e6 h5h6 e6f7 h6a6 f7e7 f4e3 e7f7 f3g2 f1f6 g2d5 f7e7 a6a7 e7d6 e3d4 f6f4 d5e4 f4h4 a7a4 d6e6 a4a6 e6d7 a6g6 d7c7 g6c6 c7d7 c6a6 d7c7 a6g6 c7d7 d4e3 d7c7 e4d5 c7d7 d5c6 d7c7 c6f3 h4b4 f3e4 b4b8 e3d4 b8b6 g6g7 c7d6 g7a7 b6b4 d4e3 b4b2 a7a6 d6e5 a6a5 e5d6 a5d5 d6e6 d5h5 e6d6 e3f4 b2f2 e4f3 f2f1 h5d5 d6e7 d5c5 e7d7 c5c3 d7e6 c3c6 e6f7 f4e3 f7g7 c6c7 g7f6 f3e2 f1e1 c7h7 f6e5 h7h4 e1a1 e2d3
+Finished game 73 (tm-front vs base-1203): 1/2-1/2 {Draw by fifty moves rule}
+Started game 90 of 2000 (base-1203 vs tm-front)
+Game 87 stalled / disconnected and no recover option set for engine, stopping tournament.
+Finished game 87 (tm-front vs base-1203): 0-1 {White disconnects}
