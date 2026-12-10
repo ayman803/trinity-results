@@ -1,0 +1,87 @@
+Started game 1981 of 2000 (tm-pieces vs base-1210)
+Finished game 1965 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 1982 of 2000 (base-1210 vs tm-pieces)
+Finished game 1972 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1983 of 2000 (tm-pieces vs base-1210)
+Finished game 1971 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 1984 of 2000 (base-1210 vs tm-pieces)
+Finished game 1975 (tm-pieces vs base-1210): 0-1 {Black wins by adjudication}
+Started game 1985 of 2000 (tm-pieces vs base-1210)
+Warning; PV continues after threefold repetition - move c7c8q from base-1210
+Info; info depth 1 seldepth 4 score cp -1 nodes 22 nps 22000 hashfull 9 time 1 pv g4f5 c7c8q f5c8 b8c8
+Position; fen r1b1k1nr/pppp1ppp/2n1pq2/8/2BPP3/2P2N2/P1P2PPP/R1BQK2R b KQkq - 0 6
+Moves; d7d6 e1g1 h7h6 f3e1 f6e7 c1a3 g8f6 e4e5 f6d5 c4d3 e7d7 d1d2 d6e5 e1f3 d5f4 d3b5 f4g6 f1d1 a7a6 b5d3 f7f5 d4e5 b7b6 a1b1 e8f7 d2e1 d7e8 h2h4 f7g8 e1e3 g8h7 d3e2 h8g8 h4h5 g6e7 f3h4 c8b7 f2f4 a8d8 d1d8 c6d8 a3e7 e8e7 h4g6 e7e8 b1d1 d8f7 e3d4 f7h8 g6h8 h7h8 d4d7 b7d5 d7e8 g8e8 g1f2 e8g8 g2g4 f5g4 c3c4 d5e4 e2g4 g7g5 g4e6 g8f8 c2c3 f8f4 f2e3 c7c6 d1d4 e4b1 a2a3 a6a5 d4f4 g5f4 e3f4 h8g7 e6f5 b1a2 f5e4 g7f7 e4c6 a2c4 c6f3 c4e6 f3g4 e6d5 f4e3 f7e7 e3d4 d5c6 c3c4 e7d8 d4c3 d8e7 c3d3 c6g2 c4c5 b6b5 d3c3 g2c6 g4d1 e7e6 c3d4 e6d7 d1g4 d7d8 g4e2 d8e7 e2d3 b5b4 a3b4 a5b4 d4c4 e7e6 c4b4 c6f3 b4a5 e6e5 a5b6 e5f4 d3b5 f4g5 b5d7 g5f6 d7e8 f6e7 e8b5 e7f6 b5d7 f6g5 d7e8 g5f6 b6a7 f6f5 e8g6 f5f6 a7b6 f6e5 b6a6 e5e6 g6e8 e6e7 e8a4 f3h5 c5c6 h5g4 c6c7 h6h5 a4d1 g4c8 a6a7 h5h4 a7b8 c8f5 d1c2 f5g4 c2d1 g4f5 d1c2 f5g4 c2d1
+Finished game 1969 (tm-pieces vs base-1210): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1986 of 2000 (base-1210 vs tm-pieces)
+Finished game 1973 (tm-pieces vs base-1210): 0-1 {Black wins by adjudication}
+Started game 1987 of 2000 (tm-pieces vs base-1210)
+Finished game 1977 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Started game 1988 of 2000 (base-1210 vs tm-pieces)
+Finished game 1974 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Started game 1989 of 2000 (tm-pieces vs base-1210)
+Finished game 1976 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Started game 1990 of 2000 (base-1210 vs tm-pieces)
+Finished game 1981 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Started game 1991 of 2000 (tm-pieces vs base-1210)
+Finished game 1980 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Started game 1992 of 2000 (base-1210 vs tm-pieces)
+Finished game 1979 (tm-pieces vs base-1210): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1993 of 2000 (tm-pieces vs base-1210)
+Finished game 1978 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1994 of 2000 (base-1210 vs tm-pieces)
+Finished game 1982 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Started game 1995 of 2000 (tm-pieces vs base-1210)
+Finished game 1983 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 1996 of 2000 (base-1210 vs tm-pieces)
+Finished game 1985 (tm-pieces vs base-1210): 0-1 {Black wins by adjudication}
+Started game 1997 of 2000 (tm-pieces vs base-1210)
+Finished game 1987 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 1998 of 2000 (base-1210 vs tm-pieces)
+Finished game 1989 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Started game 1999 of 2000 (tm-pieces vs base-1210)
+Finished game 1984 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by insufficient mating material}
+Started game 2000 of 2000 (base-1210 vs tm-pieces)
+Finished game 1986 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 1990 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 1994 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Finished game 1970 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Finished game 1988 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Finished game 1992 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Finished game 1991 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Finished game 1993 (tm-pieces vs base-1210): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 1997 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Finished game 1995 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Finished game 1996 (base-1210 vs tm-pieces): 0-1 {Black wins by adjudication}
+Finished game 1999 (tm-pieces vs base-1210): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 1998 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 2000 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of tm-pieces vs base-1210 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -1.22 +/- 7.94, nElo: -2.33 +/- 15.23
+LOS: 38.19 %, DrawRatio: 50.50 %, PairsRatio: 1.00
+Games: 2000, Wins: 482, Losses: 489, Draws: 1029, Points: 996.5 (49.83 %)
+Ptnml(0-2): [11, 237, 505, 242, 5], WL/DD Ratio: 0.84
+--------------------------------------------------
+Finished match
+Total Time: 00:57:58 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/tmpieces/2026-12-10_07-53.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: tm-pieces (bench 948275) vs base-1210 (bench 948275), tc 8+0.08, bounds [0, 5]
+Games: 2000, Wins: 482, Losses: 489, Draws: 1029, Points: 996.5 (49.83 %)
+Elo: -1.22 +/- 7.94, nElo: -2.33 +/- 15.23
+Duration: 1 hours. Full log: sprt\results\2026-12-10_07-53_tm-pieces_vs_base-1210.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD ee7fd35)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-tm-pieces)
+    Finished `release` profile [optimized] target(s) in 7.20s
+Preparing worktree (detached HEAD d3603df)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-base-1210)
+    Finished `release` profile [optimized] target(s) in 4.06s
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
