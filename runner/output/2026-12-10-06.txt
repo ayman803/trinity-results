@@ -1,0 +1,81 @@
+Finished game 1973 (tm-pieces vs base-1210): 0-1 {Black wins by adjudication}
+Started game 1985 of 2000 (tm-pieces vs base-1210)
+Finished game 1972 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Started game 1986 of 2000 (base-1210 vs tm-pieces)
+Finished game 1974 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Started game 1987 of 2000 (tm-pieces vs base-1210)
+Finished game 1976 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Started game 1988 of 2000 (base-1210 vs tm-pieces)
+Finished game 1978 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Started game 1989 of 2000 (tm-pieces vs base-1210)
+Warning; PV continues after fifty-move rule - move g6g5 from base-1210
+Info; info depth 9 seldepth 21 score cp 12 nodes 11502 nps 1045636 hashfull 5 time 11 pv h4g3 d7c7 g3g2 c7d7 e4e5 h8h7 e5f4 d7c6 g2g3 h7g6 f4e5 c6d7 e5b8 g6g5
+Position; fen r1b1qrk1/ppppb1pp/2n1pn2/8/2PPN3/3B1N2/PP3PPP/R1BQK2R w KQ - 1 9
+Moves; e1g1 d7d6 f1e1 e6e5 h2h3 c6d4 f3d4 e5d4 e4f6 f8f6 d3e4 c7c6 d1d4 f6e6 c1f4 e8f7 f4g3 e7f8 e1e2 c8d7 a1e1 g7g6 a2a4 f7f6 d4e3 e6e7 g3f4 f6f7 e3d2 e7e6 f4g3 a8e8 f2f3 a7a6 a4a5 h7h6 g3f4 g8h7 h3h4 h6h5 g2g3 f7g7 g1g2 g7f7 e2e3 e6f6 f4g5 f6e6 b2b4 f8e7 g5e7 f7e7 e3d3 e7f7 d3d6 e6d6 d2d6 d7f5 d6d4 e8e7 d4c3 f7e8 c3d3 f5e4 e1e4 e7e4 d3e4 e8d7 e4e2 d7d4 g3g4 h5g4 f3g4 d4c3 e2e7 h7h6 e7f8 h6h7 f8f7 h7h6 f7f4 h6h7 c4c5 c3b2 g2g3 b2c3 f4f3 c3e1 g3h3 e1b4 f3f7 h7h8 f7g6 b4c3 h3g2 c3c5 g6f6 h8g8 f6d8 g8g7 d8d7 g7g6 h4h5 g6f6 d7d8 f6g7 d8d2 b7b5 a5b6 c5b6 d2d7 g7g8 d7e8 g8h7 e8f7 h7h8 f7f6 h8h7 f6e7 h7h6 e7f8 h6h7 f8f5 h7h8 f5e5 h8h7 e5e4 h7g8 h5h6 b6b2 g2g3 b2f6 e4e3 c6c5 g4g5 f6d6 g3f3 d6d7 e3b3 g8h7 b3c2 h7g8 c2c4 g8h7 c4e4 h7g8 f3e2 d7b5 e2e3 b5b3 e3f4 b3f7 e4f5 f7c7 f5e5 c7f7 e5f6 f7d7 f4e5 d7d4 e5e6 d4e4 e6d6 e4d3 d6c6 d3e4 c6c7 e4h7 c7b6 h7b1 b6a7 b1h7 a7a6 h7d3 a6a7 d3d7 a7b6 g8h7 b6c5 d7a7 c5b5 a7b7 b5c4 b7d7 c4c3 d7c7 c3d4 c7a7 d4e4 a7a8 e4f4 a8a4 f4g3 a4d7 g3h4 d7a4 h4h3 a4b3 h3h2 b3b8 h2g2 b8b7 f6f3 b7d7 f3e4 h7g8 g2g3 g8h8 e4g4 d7c7 g4f4 c7c3 g3g4 c3c8 g4h4 c8d7 f4g4 d7f7 g4c8 h8h7 c8c2 h7g8 c2d3 g8h8 h4g4 f7e6 g4f4 e6f7 d3f5 f7c4 f5e4 c4c1 e4e3 c1c4 f4e5 c4g8 e5d4 g8d8 d4c4 d8c8 e3c5 c8e6 c4d4 e6g4 d4d3 g4h3 c5e3 h3f5 d3d4 f5d7 d4e5 d7e7 e5f4 e7f7 f4g3 f7c7 g3g2 c7c2 g2f3 c2c6 e3e4 c6c3 f3g4 c3c8 g4h4 c8d7
+Finished game 1979 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Started game 1990 of 2000 (base-1210 vs tm-pieces)
+Finished game 1970 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by stalemate}
+Started game 1991 of 2000 (tm-pieces vs base-1210)
+Finished game 1980 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1992 of 2000 (base-1210 vs tm-pieces)
+Finished game 1977 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 1993 of 2000 (tm-pieces vs base-1210)
+Finished game 1981 (tm-pieces vs base-1210): 0-1 {Black wins by adjudication}
+Started game 1994 of 2000 (base-1210 vs tm-pieces)
+Finished game 1975 (tm-pieces vs base-1210): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1995 of 2000 (tm-pieces vs base-1210)
+Finished game 1982 (base-1210 vs tm-pieces): 0-1 {Black wins by adjudication}
+Started game 1996 of 2000 (base-1210 vs tm-pieces)
+Finished game 1983 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Started game 1997 of 2000 (tm-pieces vs base-1210)
+Finished game 1984 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1998 of 2000 (base-1210 vs tm-pieces)
+Finished game 1986 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Started game 1999 of 2000 (tm-pieces vs base-1210)
+Finished game 1989 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Started game 2000 of 2000 (base-1210 vs tm-pieces)
+Finished game 1988 (base-1210 vs tm-pieces): 0-1 {Black wins by adjudication}
+Finished game 1990 (base-1210 vs tm-pieces): 0-1 {Black wins by adjudication}
+Finished game 1987 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Finished game 1991 (tm-pieces vs base-1210): 0-1 {Black wins by adjudication}
+Finished game 1994 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Finished game 1985 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+Finished game 1996 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Finished game 1992 (base-1210 vs tm-pieces): 0-1 {Black wins by adjudication}
+Finished game 1997 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Finished game 1993 (tm-pieces vs base-1210): 1-0 {White wins by adjudication}
+Finished game 1998 (base-1210 vs tm-pieces): 1-0 {White wins by adjudication}
+Finished game 2000 (base-1210 vs tm-pieces): 1/2-1/2 {Draw by adjudication}
+Finished game 1999 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of tm-pieces vs base-1210 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -5.57 +/- 7.60, nElo: -11.16 +/- 15.23
+LOS: 7.56 %, DrawRatio: 53.75 %, PairsRatio: 0.86
+Games: 1998, Wins: 449, Losses: 481, Draws: 1068, Points: 983.0 (49.20 %)
+Ptnml(0-2): [5, 243, 537, 207, 7], WL/DD Ratio: 0.74
+--------------------------------------------------
+Finished game 1995 (tm-pieces vs base-1210): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of tm-pieces vs base-1210 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -5.73 +/- 7.60, nElo: -11.49 +/- 15.23
+LOS: 6.96 %, DrawRatio: 53.70 %, PairsRatio: 0.86
+Games: 2000, Wins: 449, Losses: 482, Draws: 1069, Points: 983.5 (49.18 %)
+Ptnml(0-2): [5, 244, 537, 207, 7], WL/DD Ratio: 0.74
+--------------------------------------------------
+Finished match
+Total Time: 00:57:41 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/tmpieces/2026-12-10_12-47.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: tm-pieces (bench 948275) vs base-1210 (bench 948275), tc 8+0.08, bounds [0, 5]
+Games: 2000, Wins: 449, Losses: 482, Draws: 1069, Points: 983.5 (49.18 %)
+Elo: -5.73 +/- 7.60, nElo: -11.49 +/- 15.23
+Duration: 1 hours. Full log: sprt\results\2026-12-10_12-47_tm-pieces_vs_base-1210.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
