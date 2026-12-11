@@ -1,0 +1,83 @@
+Started game 745 of 2000 (rep-history vs base-1210)
+Finished game 735 (rep-history vs base-1210): 1-0 {White wins by adjudication}
+Started game 746 of 2000 (base-1210 vs rep-history)
+Finished game 733 (rep-history vs base-1210): 1/2-1/2 {Draw by insufficient mating material}
+Started game 747 of 2000 (rep-history vs base-1210)
+Finished game 736 (base-1210 vs rep-history): 0-1 {Black wins by adjudication}
+Started game 748 of 2000 (base-1210 vs rep-history)
+Finished game 731 (rep-history vs base-1210): 1/2-1/2 {Draw by fifty moves rule}
+Started game 749 of 2000 (rep-history vs base-1210)
+Finished game 730 (base-1210 vs rep-history): 1-0 {White wins by adjudication}
+Started game 750 of 2000 (base-1210 vs rep-history)
+Finished game 737 (rep-history vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 751 of 2000 (rep-history vs base-1210)
+Finished game 728 (base-1210 vs rep-history): 1/2-1/2 {Draw by adjudication}
+Started game 752 of 2000 (base-1210 vs rep-history)
+Finished game 738 (base-1210 vs rep-history): 1/2-1/2 {Draw by adjudication}
+Started game 753 of 2000 (rep-history vs base-1210)
+Finished game 739 (rep-history vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 754 of 2000 (base-1210 vs rep-history)
+Finished game 743 (rep-history vs base-1210): 1-0 {White wins by adjudication}
+Started game 755 of 2000 (rep-history vs base-1210)
+Finished game 742 (base-1210 vs rep-history): 0-1 {Black wins by adjudication}
+Started game 756 of 2000 (base-1210 vs rep-history)
+Finished game 748 (base-1210 vs rep-history): 1-0 {White wins by adjudication}
+Started game 757 of 2000 (rep-history vs base-1210)
+Finished game 745 (rep-history vs base-1210): 0-1 {Black wins by adjudication}
+Started game 758 of 2000 (base-1210 vs rep-history)
+Finished game 741 (rep-history vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 759 of 2000 (rep-history vs base-1210)
+Finished game 746 (base-1210 vs rep-history): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 760 of 2000 (base-1210 vs rep-history)
+Finished game 744 (base-1210 vs rep-history): 1/2-1/2 {Draw by adjudication}
+Started game 761 of 2000 (rep-history vs base-1210)
+Finished game 751 (rep-history vs base-1210): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 762 of 2000 (base-1210 vs rep-history)
+Finished game 749 (rep-history vs base-1210): 1/2-1/2 {Draw by adjudication}
+Started game 763 of 2000 (rep-history vs base-1210)
+Finished game 750 (base-1210 vs rep-history): 0-1 {Black wins by adjudication}
+Started game 764 of 2000 (base-1210 vs rep-history)
+Finished game 752 (base-1210 vs rep-history): 1-0 {White wins by adjudication}
+Started game 765 of 2000 (rep-history vs base-1210)
+Finished game 747 (rep-history vs base-1210): 1/2-1/2 {Draw by fifty moves rule}
+Started game 766 of 2000 (base-1210 vs rep-history)
+Finished game 754 (base-1210 vs rep-history): 1-0 {White wins by adjudication}
+Started game 767 of 2000 (rep-history vs base-1210)
+Finished game 756 (base-1210 vs rep-history): 0-1 {Black wins by adjudication}
+Started game 768 of 2000 (base-1210 vs rep-history)
+Finished game 758 (base-1210 vs rep-history): 1-0 {White wins by adjudication}
+Started game 769 of 2000 (rep-history vs base-1210)
+Finished game 755 (rep-history vs base-1210): 0-1 {Black wins by adjudication}
+Started game 770 of 2000 (base-1210 vs rep-history)
+Finished game 762 (base-1210 vs rep-history): 0-1 {Black wins by adjudication}
+Started game 771 of 2000 (rep-history vs base-1210)
+Finished game 757 (rep-history vs base-1210): 1-0 {White wins by adjudication}
+Started game 772 of 2000 (base-1210 vs rep-history)
+Finished game 759 (rep-history vs base-1210): 0-1 {Black wins by adjudication}
+Started game 773 of 2000 (rep-history vs base-1210)
+Finished game 764 (base-1210 vs rep-history): 0-1 {Black wins by adjudication}
+Started game 774 of 2000 (base-1210 vs rep-history)
+Finished game 760 (base-1210 vs rep-history): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of rep-history vs base-1210 (8+0.08, 1t, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 3.21 +/- 13.30, nElo: 5.97 +/- 24.73
+LOS: 68.19 %, DrawRatio: 50.92 %, PairsRatio: 1.04
+Games: 758, Wins: 192, Losses: 185, Draws: 381, Points: 382.5 (50.46 %)
+Ptnml(0-2): [4, 87, 193, 88, 7], WL/DD Ratio: 0.87
+--------------------------------------------------
+Started game 775 of 2000 (rep-history vs base-1210)
+Finished game 761 (rep-history vs base-1210): 0-1 {Black wins by adjudication}
+Started game 776 of 2000 (base-1210 vs rep-history)
+Finished game 765 (rep-history vs base-1210): 0-1 {Black wins by adjudication}
+Started game 777 of 2000 (rep-history vs base-1210)
+Finished game 766 (base-1210 vs rep-history): 0-1 {Black wins by adjudication}
+Started game 778 of 2000 (base-1210 vs rep-history)
+Finished game 767 (rep-history vs base-1210): 1-0 {White wins by adjudication}
+Started game 779 of 2000 (rep-history vs base-1210)
+Finished game 753 (rep-history vs base-1210): 1/2-1/2 {Draw by fifty moves rule}
+Started game 780 of 2000 (base-1210 vs rep-history)
+Game 771 stalled / disconnected and no recover option set for engine, stopping tournament.
+Finished game 771 (rep-history vs base-1210): 0-1 {White disconnects}
+Preparing worktree (detached HEAD 325c9d4)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-rep-history)
+    Finished `release` profile [optimized] target(s) in 6.72s
