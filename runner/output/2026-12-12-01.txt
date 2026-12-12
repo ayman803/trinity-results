@@ -1,83 +1,84 @@
-  median seconds per move by move number: 1-10: 0.88s, 11-20: 0.90s, 21-30: 1.00s, 31-40: 1.09s, 41-60: 1.15s, 61+: 1.06s
-  by phase: opening 23% of moves, 1.20s each; middlegame 43% of moves, 1.40s each; endgame 34% of moves, 1.29s each
+  ...by pieces on the board: 25-32 pieces: 48 (80%: 70), 17-24: 35 (80%: 57), 9-16: 23 (80%: 49), 8 or fewer: 14 (80%: 39)
+Opponents: 5000 games, 306593 moves
+  time left unused at the end of the game: median 6% of the time available
+  moves stopped very early (under 35% of the soft limit): 1%; near the hard limit: 12%
+  moves started with under 0.3 s on the clock: 38275 (12.48%); under 1 s: 85636 (27.93%)
+  move time as a share of the soft limit: mean 1.35, median 1.01 (the budget rule plans for about 1.0)
+  time ratio (move time / this game's average): median 0.76 over all moves, 22% of moves below 0.5
+  ...for the 2730 moves after which the mover's own eval fell by 100+ cp: median 0.75
+  median seconds per move by move number: 1-10: 0.50s, 11-20: 0.40s, 21-30: 0.28s, 31-40: 0.21s, 41-60: 0.14s, 61+: 0.10s
+  by phase: opening 23% of moves, 0.44s each; middlegame 42% of moves, 0.23s each; endgame 35% of moves, 0.13s each
   moves played after a quiet opponent move: 78%
-  own moves still to come, median (and 80th percentile) by move number: 1-10: 56 (80%: 79), 11-20: 50 (80%: 73), 21-30: 40 (80%: 64), 31-40: 32 (80%: 55), 41-60: 23 (80%: 47), 61+: 20 (80%: 50)
-  ...by pieces on the board: 25-32 pieces: 50 (80%: 74), 17-24: 35 (80%: 58), 9-16: 25 (80%: 56), 8 or fewer: 14 (80%: 37)
-Opponents: 480 games, 30558 moves
-  time left unused at the end of the game: median 29% of the time available
-  time carried over at the end of a period: median 7.9 s
+  own moves still to come, median (and 80th percentile) by move number: 1-10: 55 (80%: 76), 11-20: 49 (80%: 70), 21-30: 39 (80%: 61), 31-40: 31 (80%: 52), 41-60: 21 (80%: 44), 61+: 18 (80%: 47)
+  ...by pieces on the board: 25-32 pieces: 48 (80%: 70), 17-24: 35 (80%: 57), 9-16: 23 (80%: 49), 8 or fewer: 14 (80%: 39)
+Trinity's score in these games: 39.1%
+
+
+==> Calibration of 2026-12-11_16-57 (5 opponents)
+TIME USE: 160 games of Trinity, time control 40/300
+Trinity: 160 games, 9442 moves
+  time left unused at the end of the game: median 32% of the time available
+  time carried over at the end of a period: median 13.7 s
+  moves stopped very early (under 35% of the soft limit): 4%; near the hard limit: 3%
+  moves started with under 0.3 s on the clock: 0 (0.00%); under 1 s: 0 (0.00%)
+  move time as a share of the soft limit: mean 0.86, median 0.72 (the budget rule plans for about 1.0)
+  time ratio (move time / this game's average): median 0.85 over all moves, 8% of moves below 0.5
+  ...for the 44 moves after which the mover's own eval fell by 100+ cp: median 0.86
+  median seconds per move by move number: 1-10: 5.62s, 11-20: 5.54s, 21-30: 5.58s, 31-40: 6.03s, 41-60: 6.21s, 61+: 5.94s
+  by phase: opening 23% of moves, 6.75s each; middlegame 49% of moves, 7.18s each; endgame 28% of moves, 6.76s each
+  moves played after a quiet opponent move: 79%
+  own moves still to come, median (and 80th percentile) by move number: 1-10: 53 (80%: 78), 11-20: 47 (80%: 73), 21-30: 38 (80%: 63), 31-40: 29 (80%: 55), 41-60: 22 (80%: 46), 61+: 16 (80%: 35)
+  ...by pieces on the board: 25-32 pieces: 47 (80%: 71), 17-24: 33 (80%: 56), 9-16: 21 (80%: 44), 8 or fewer: 10 (80%: 25)
+Opponents: 160 games, 9445 moves
+  time left unused at the end of the game: median 25% of the time available
+  time carried over at the end of a period: median 35.9 s
+  moves stopped very early (under 35% of the soft limit): 8%; near the hard limit: 5%
+  moves started with under 0.3 s on the clock: 2 (0.02%); under 1 s: 2 (0.02%)
+  move time as a share of the soft limit: mean 1.11, median 0.88 (the budget rule plans for about 1.0)
+  time ratio (move time / this game's average): median 0.90 over all moves, 19% of moves below 0.5
+  ...for the 75 moves after which the mover's own eval fell by 100+ cp: median 0.98
+  median seconds per move by move number: 1-10: 7.81s, 11-20: 6.91s, 21-30: 6.10s, 31-40: 5.03s, 41-60: 7.29s, 61+: 6.03s
+  by phase: opening 23% of moves, 8.45s each; middlegame 49% of moves, 6.65s each; endgame 28% of moves, 8.27s each
+  moves played after a quiet opponent move: 79%
+  own moves still to come, median (and 80th percentile) by move number: 1-10: 53 (80%: 78), 11-20: 47 (80%: 73), 21-30: 38 (80%: 63), 31-40: 29 (80%: 55), 41-60: 22 (80%: 46), 61+: 16 (80%: 35)
+  ...by pieces on the board: 25-32 pieces: 48 (80%: 71), 17-24: 33 (80%: 56), 9-16: 21 (80%: 44), 8 or fewer: 10 (80%: 26)
+Trinity's score in these games: 57.5%
+
+
+==> Calibration of 2026-12-11_20-46 (5 opponents)
+TIME USE: 160 games of Trinity, time control 40/300
+Trinity: 160 games, 9386 moves
+  time left unused at the end of the game: median 35% of the time available
+  time carried over at the end of a period: median 28.3 s
+  moves stopped very early (under 35% of the soft limit): 11%; near the hard limit: 2%
+  moves started with under 0.3 s on the clock: 0 (0.00%); under 1 s: 0 (0.00%)
+  move time as a share of the soft limit: mean 0.70, median 0.54 (the budget rule plans for about 1.0)
+  time ratio (move time / this game's average): median 0.77 over all moves, 18% of moves below 0.5
+  ...for the 140 moves after which the mover's own eval fell by 100+ cp: median 0.68
+  median seconds per move by move number: 1-10: 4.17s, 11-20: 4.23s, 21-30: 4.86s, 31-40: 5.61s, 41-60: 5.92s, 61+: 5.41s
+  by phase: opening 24% of moves, 5.71s each; middlegame 49% of moves, 7.10s each; endgame 26% of moves, 6.57s each
+  moves played after a quiet opponent move: 78%
+  own moves still to come, median (and 80th percentile) by move number: 1-10: 53 (80%: 73), 11-20: 47 (80%: 67), 21-30: 37 (80%: 57), 31-40: 29 (80%: 48), 41-60: 20 (80%: 37), 61+: 15 (80%: 43)
+  ...by pieces on the board: 25-32 pieces: 46 (80%: 66), 17-24: 32 (80%: 52), 9-16: 20 (80%: 39), 8 or fewer: 12 (80%: 34)
+Opponents: 160 games, 9367 moves
+  time left unused at the end of the game: median 26% of the time available
+  time carried over at the end of a period: median 39.5 s
   moves stopped very early (under 35% of the soft limit): 9%; near the hard limit: 3%
-  moves started with under 0.3 s on the clock: 15 (0.05%); under 1 s: 46 (0.15%)
-  move time as a share of the soft limit: mean 0.97, median 0.83 (the budget rule plans for about 1.0)
-  time ratio (move time / this game's average): median 0.93 over all moves, 15% of moves below 0.5
-  ...for the 309 moves after which the mover's own eval fell by 100+ cp: median 1.02
-  median seconds per move by move number: 1-10: 1.51s, 11-20: 1.35s, 21-30: 1.22s, 31-40: 1.06s, 41-60: 1.41s, 61+: 1.28s
-  by phase: opening 23% of moves, 1.62s each; middlegame 43% of moves, 1.30s each; endgame 34% of moves, 1.50s each
+  moves started with under 0.3 s on the clock: 1 (0.01%); under 1 s: 1 (0.01%)
+  move time as a share of the soft limit: mean 1.01, median 0.85 (the budget rule plans for about 1.0)
+  time ratio (move time / this game's average): median 0.91 over all moves, 16% of moves below 0.5
+  ...for the 52 moves after which the mover's own eval fell by 100+ cp: median 0.81
+  median seconds per move by move number: 1-10: 7.85s, 11-20: 6.84s, 21-30: 5.91s, 31-40: 4.94s, 41-60: 7.30s, 61+: 6.17s
+  by phase: opening 24% of moves, 8.28s each; middlegame 49% of moves, 6.68s each; endgame 26% of moves, 7.54s each
   moves played after a quiet opponent move: 78%
-  own moves still to come, median (and 80th percentile) by move number: 1-10: 56 (80%: 79), 11-20: 50 (80%: 73), 21-30: 41 (80%: 64), 31-40: 32 (80%: 55), 41-60: 23 (80%: 47), 61+: 20 (80%: 50)
-  ...by pieces on the board: 25-32 pieces: 50 (80%: 74), 17-24: 35 (80%: 58), 9-16: 25 (80%: 56), 8 or fewer: 14 (80%: 37)
-Trinity's score in these games: 49.2%
+  own moves still to come, median (and 80th percentile) by move number: 1-10: 52 (80%: 72), 11-20: 47 (80%: 66), 21-30: 37 (80%: 57), 31-40: 29 (80%: 47), 41-60: 20 (80%: 37), 61+: 15 (80%: 42)
+  ...by pieces on the board: 25-32 pieces: 46 (80%: 66), 17-24: 32 (80%: 51), 9-16: 20 (80%: 39), 8 or fewer: 12 (80%: 34)
+Trinity's score in these games: 45.0%
 
+Saved in trinity-results: test-results/timeuse-2026-10-22_20-21.txt, test-results/timeuse-2026-11-20_23-25.txt, test-results/timeuse-2026-10-19_01-19.txt, test-results/timeuse-2026-11-17_18-49.txt, test-results/timeuse-2026-12-11_16-57.txt, test-results/timeuse-2026-11-29_16-52.txt, test-results/timeuse-2026-10-22_07-46.txt, test-results/timeuse-2026-11-20_21-02.txt, test-results/timeuse-2026-10-18_23-15.txt, test-results/timeuse-2026-12-01_11-57.txt, test-results/timeuse-2026-10-24_22-39.txt, test-results/timeuse-2026-11-30_07-34.txt, test-results/timeuse-2026-11-15_00-29.txt, test-results/timeuse-2026-11-06_07-54.txt, test-results/timeuse-2026-12-02_07-40.txt, test-results/timeuse-2026-11-15_02-47.txt, test-results/timeuse-2026-10-24_20-29.txt, test-results/timeuse-2026-10-20_00-28.txt, test-results/timeuse-2026-12-08_10-30.txt, test-results/timeuse-2026-12-01_07-34.txt, test-results/timeuse-2026-11-01_02-00.txt, test-results/timeuse-2026-10-22_01-06.txt, test-results/timeuse-2026-11-27_22-04.txt, test-results/timeuse-2026-11-17_01-52.txt, test-results/timeuse-2026-12-04_07-58.txt, test-results/timeuse-2026-10-23_17-05.txt, test-results/timeuse-2026-12-11_20-46.txt, test-results/timeuse-2026-10-22_17-58.txt, test-results/timeuse-2026-10-18_03-29.txt, test-results/timeuse-2026-10-21_00-23.txt, test-results/timeuse-2026-10-18_00-57.txt, test-results/timeuse-2026-10-30_07-53.txt, test-results/timeuse-2026-10-20_08-11.txt, test-results/timeuse-2026-10-23_08-11.txt, test-results/timeuse-2026-10-18_01-07.txt, test-results/timeuse-2026-10-20_10-14.txt, test-results/timeuse-2026-10-23_10-34.txt, test-results/timeuse-2026-11-04_10-39.txt, test-results/timeuse-2026-12-08_07-33.txt, test-results/timeuse-2026-12-11_07-32.txt, test-results/timeuse-2026-11-04_08-20.txt, test-results/timeuse-2026-11-23_23-01.txt, test-results/timeuse-2026-12-03_07-32.txt, test-results/timeuse-2026-10-22_10-03.txt, test-results/timeuse-2026-11-14_22-06.txt, test-results/timeuse-2026-12-08_13-30.txt, test-results/timeuse-2026-11-30_19-07.txt, test-results/timeuse-2026-11-29_10-02.txt, test-results/timeuse-2026-12-11_10-33.txt, test-results/timeuse-2026-10-24_10-30.txt, test-results/timeuse-2026-10-21_20-21.txt, test-results/timeuse-2026-10-23_19-12.txt, test-results/timeuse-2026-10-22_03-05.txt, test-results/timeuse-2026-10-24_18-09.txt, test-results/timeuse-2026-11-24_01-27.txt, test-results/timeuse-2026-11-17_20-38.txt, test-results/timeuse-2026-11-28_01-04.txt, test-results/timeuse-2026-10-22_22-42.txt, test-results/timeuse-2026-10-20_02-34.txt, test-results/timeuse-2026-11-06_10-13.txt, test-results/timeuse-2026-10-31_23-41.txt, test-results/timeuse-2026-10-21_12-46.txt, test-results/timeuse-2026-12-04_10-58.txt, test-results/timeuse-2026-10-21_22-43.txt, test-results/timeuse-2026-10-20_21-59.txt
 
-==> Calibration of 2026-11-20_21-02 (4 opponents)
-TIME USE: 4000 games of Trinity, time control 10+0.1
-Trinity: 4000 games, 251853 moves
-  time left unused at the end of the game: median 10% of the time available
-  moves stopped very early (under 35% of the soft limit): 8%; near the hard limit: 1%
-  moves started with under 0.3 s on the clock: 1564 (0.62%); under 1 s: 33936 (13.47%)
-  move time as a share of the soft limit: mean 0.87, median 0.72 (the budget rule plans for about 1.0)
-  time ratio (move time / this game's average): median 0.77 over all moves, 27% of moves below 0.5
-  ...for the 3363 moves after which the mover's own eval fell by 100+ cp: median 0.65
-  median seconds per move by move number: 1-10: 0.40s, 11-20: 0.33s, 21-30: 0.25s, 31-40: 0.19s, 41-60: 0.14s, 61+: 0.08s
-  by phase: opening 22% of moves, 0.39s each; middlegame 40% of moves, 0.24s each; endgame 38% of moves, 0.12s each
-  moves played after a quiet opponent move: 77%
-  own moves still to come, median (and 80th percentile) by move number: 1-10: 56 (80%: 79), 11-20: 50 (80%: 74), 21-30: 41 (80%: 64), 31-40: 33 (80%: 56), 41-60: 24 (80%: 48), 61+: 20 (80%: 51)
-  ...by pieces on the board: 25-32 pieces: 49 (80%: 73), 17-24: 37 (80%: 60), 9-16: 26 (80%: 55), 8 or fewer: 15 (80%: 43)
-Opponents: 4000 games, 252262 moves
-  time left unused at the end of the game: median 7% of the time available
-  moves stopped very early (under 35% of the soft limit): 1%; near the hard limit: 8%
-  moves started with under 0.3 s on the clock: 20938 (8.30%); under 1 s: 60763 (24.09%)
-  move time as a share of the soft limit: mean 1.54, median 0.98 (the budget rule plans for about 1.0)
-  time ratio (move time / this game's average): median 0.78 over all moves, 19% of moves below 0.5
-  ...for the 3772 moves after which the mover's own eval fell by 100+ cp: median 0.71
-  median seconds per move by move number: 1-10: 0.51s, 11-20: 0.41s, 21-30: 0.29s, 31-40: 0.21s, 41-60: 0.15s, 61+: 0.10s
-  by phase: opening 22% of moves, 0.43s each; middlegame 40% of moves, 0.23s each; endgame 38% of moves, 0.13s each
-  moves played after a quiet opponent move: 78%
-  own moves still to come, median (and 80th percentile) by move number: 1-10: 56 (80%: 79), 11-20: 50 (80%: 74), 21-30: 41 (80%: 64), 31-40: 33 (80%: 56), 41-60: 24 (80%: 48), 61+: 20 (80%: 51)
-  ...by pieces on the board: 25-32 pieces: 49 (80%: 73), 17-24: 37 (80%: 60), 9-16: 26 (80%: 55), 8 or fewer: 15 (80%: 43)
-Trinity's score in these games: 61.0%
-
-
-==> Calibration of 2026-11-20_23-25 (4 opponents)
-TIME USE: 4000 games of Trinity, time control 10+0.1
-Trinity: 4000 games, 244881 moves
-  time left unused at the end of the game: median 14% of the time available
-  moves stopped very early (under 35% of the soft limit): 17%; near the hard limit: 2%
-  moves started with under 0.3 s on the clock: 3145 (1.28%); under 1 s: 14468 (5.91%)
-  move time as a share of the soft limit: mean 0.78, median 0.58 (the budget rule plans for about 1.0)
-  time ratio (move time / this game's average): median 0.75 over all moves, 28% of moves below 0.5
-  ...for the 8034 moves after which the mover's own eval fell by 100+ cp: median 0.63
-  median seconds per move by move number: 1-10: 0.32s, 11-20: 0.27s, 21-30: 0.22s, 31-40: 0.18s, 41-60: 0.14s, 61+: 0.09s
-  by phase: opening 23% of moves, 0.35s each; middlegame 42% of moves, 0.23s each; endgame 35% of moves, 0.13s each
-  moves played after a quiet opponent move: 77%
-  own moves still to come, median (and 80th percentile) by move number: 1-10: 54 (80%: 76), 11-20: 48 (80%: 71), 21-30: 38 (80%: 61), 31-40: 30 (80%: 53), 41-60: 22 (80%: 46), 61+: 20 (80%: 51)
-  ...by pieces on the board: 25-32 pieces: 47 (80%: 70), 17-24: 34 (80%: 58), 9-16: 24 (80%: 53), 8 or fewer: 15 (80%: 41)
-Opponents: 4000 games, 244670 moves
-  time left unused at the end of the game: median 8% of the time available
-  moves stopped very early (under 35% of the soft limit): 1%; near the hard limit: 6%
-  moves started with under 0.3 s on the clock: 15980 (6.53%); under 1 s: 53494 (21.86%)
-  move time as a share of the soft limit: mean 1.23, median 0.96 (the budget rule plans for about 1.0)
-  time ratio (move time / this game's average): median 0.79 over all moves, 18% of moves below 0.5
-  ...for the 2803 moves after which the mover's own eval fell by 100+ cp: median 0.74
-  median seconds per move by move number: 1-10: 0.51s, 11-20: 0.40s, 21-30: 0.28s, 31-40: 0.21s, 41-60: 0.15s, 61+: 0.11s
-  by phase: opening 23% of moves, 0.42s each; middlegame 42% of moves, 0.23s each; endgame 35% of moves, 0.13s each
-  moves played after a quiet opponent move: 78%
-  own moves still to come, median (and 80th percentile) by move number: 1-10: 54 (80%: 76), 11-20: 48 (80%: 71), 21-30: 38 (80%: 61), 31-40: 30 (80%: 53), 41-60: 22 (80%: 46), 61+: 20 (80%: 51)
-  ...by pieces on the board: 25-32 pieces: 47 (80%: 70), 17-24: 34 (80%: 58), 9-16: 24 (80%: 53), 8 or fewer: 15 (80%: 42)
-Trinity's score in these games: 44.7%
-
-
-==> Calibration of 2026-11-23_23-01 (5 opponents)
-Preparing worktree (detached HEAD 7b2a79d)
+Done. The TIME USE blocks above are saved in sprt\results\LATEST-TIMEUSE.txt; paste them to Claude (or just say 'time use done' if they were saved on GitHub).
+Preparing worktree (detached HEAD b5f0828)
    Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-main)
-    Finished `release` profile [optimized] target(s) in 7.25s
+    Finished `release` profile [optimized] target(s) in 6.72s
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
