@@ -576,3 +576,4 @@
 2026-12-11 16:57 STARTED 2026-12-11-11: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 6f25f3e9d5)
 2026-12-11 20:46 DONE 2026-12-11-11 after 229 min (approved commit 6f25f3e9d5)
 2026-12-11 20:46 STARTED 2026-12-11-12: scripts/calibrate.ps1 -Ref release-1.0.0 -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 6f25f3e9d5)
+2026-12-12 00:37 DONE 2026-12-11-12 after 231 min (approved commit 6f25f3e9d5)
