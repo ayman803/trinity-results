@@ -1,0 +1,27 @@
+Calibration games of 2026-12-04_10-58
+TIME USE: 5000 games of Trinity, time control 10+0.1
+Trinity: 5000 games, 309628 moves
+  time left unused at the end of the game: median 13% of the time available
+  moves stopped very early (under 35% of the soft limit): 16%; near the hard limit: 3%
+  moves started with under 0.3 s on the clock: 5820 (1.88%); under 1 s: 21472 (6.93%)
+  move time as a share of the soft limit: mean 0.81, median 0.59 (the budget rule plans for about 1.0)
+  time ratio (move time / this game's average): median 0.75 over all moves, 28% of moves below 0.5
+  ...for the 11543 moves after which the mover's own eval fell by 100+ cp: median 0.63
+  median seconds per move by move number: 1-10: 0.32s, 11-20: 0.27s, 21-30: 0.22s, 31-40: 0.18s, 41-60: 0.14s, 61+: 0.09s
+  by phase: opening 22% of moves, 0.35s each; middlegame 42% of moves, 0.23s each; endgame 36% of moves, 0.13s each
+  moves played after a quiet opponent move: 76%
+  own moves still to come, median (and 80th percentile) by move number: 1-10: 55 (80%: 76), 11-20: 49 (80%: 71), 21-30: 40 (80%: 61), 31-40: 31 (80%: 52), 41-60: 21 (80%: 44), 61+: 18 (80%: 47)
+  ...by pieces on the board: 25-32 pieces: 49 (80%: 70), 17-24: 35 (80%: 57), 9-16: 24 (80%: 50), 8 or fewer: 14 (80%: 38)
+Opponents: 5000 games, 309143 moves
+  time left unused at the end of the game: median 6% of the time available
+  moves stopped very early (under 35% of the soft limit): 1%; near the hard limit: 12%
+  moves started with under 0.3 s on the clock: 38015 (12.30%); under 1 s: 84708 (27.40%)
+  move time as a share of the soft limit: mean 1.37, median 1.01 (the budget rule plans for about 1.0)
+  time ratio (move time / this game's average): median 0.76 over all moves, 22% of moves below 0.5
+  ...for the 2802 moves after which the mover's own eval fell by 100+ cp: median 0.75
+  median seconds per move by move number: 1-10: 0.50s, 11-20: 0.40s, 21-30: 0.28s, 31-40: 0.21s, 41-60: 0.14s, 61+: 0.10s
+  by phase: opening 22% of moves, 0.44s each; middlegame 42% of moves, 0.23s each; endgame 36% of moves, 0.13s each
+  moves played after a quiet opponent move: 77%
+  own moves still to come, median (and 80th percentile) by move number: 1-10: 55 (80%: 76), 11-20: 49 (80%: 71), 21-30: 40 (80%: 61), 31-40: 31 (80%: 52), 41-60: 21 (80%: 44), 61+: 18 (80%: 47)
+  ...by pieces on the board: 25-32 pieces: 49 (80%: 70), 17-24: 35 (80%: 57), 9-16: 24 (80%: 50), 8 or fewer: 14 (80%: 38)
+Trinity's score in these games: 39.5%
