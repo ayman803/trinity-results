@@ -1,0 +1,85 @@
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 984 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 996 of 1000 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 988 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 997 of 1000 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 980 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 998 of 1000 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 986 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 999 of 1000 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 982 (Hobbes vs Trinity): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1000 of 1000 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 987 (Trinity vs Hobbes): 0-1 {Black wins by adjudication}
+Finished game 985 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 989 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 990 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 991 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 992 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 993 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 999 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 995 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 996 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Finished game 997 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 1000 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Trinity vs Hobbes (10+0.1, 1t, 16MB, 8moves_v3.pgn):
+Elo: -124.75 +/- 11.94, nElo: -245.41 +/- 21.58
+LOS: 0.00 %, DrawRatio: 35.74 %, PairsRatio: 0.04
+Games: 996, Wins: 23, Losses: 366, Draws: 607, Points: 326.5 (32.78 %)
+Ptnml(0-2): [50, 257, 178, 12, 1], WL/DD Ratio: 0.05
+--------------------------------------------------
+Finished game 998 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Finished game 994 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Trinity vs Hobbes (10+0.1, 1t, 16MB, 8moves_v3.pgn):
+Elo: -124.99 +/- 11.90, nElo: -246.24 +/- 21.53
+LOS: 0.00 %, DrawRatio: 35.60 %, PairsRatio: 0.04
+Games: 1000, Wins: 23, Losses: 368, Draws: 609, Points: 327.5 (32.75 %)
+Ptnml(0-2): [50, 259, 178, 12, 1], WL/DD Ratio: 0.05
+--------------------------------------------------
+
+Player: Trinity
+  Timeouts: 2
+  Crashed: 0
+
+Finished match
+Total Time: 00:38:04 (hours:minutes:seconds)
+
+Saved in trinity-results: games/calibration-2026-12-14_17-30-main-losses.pgn, test-results/calibration-2026-12-14_17-30-main.txt
+
+==================================================================
+CALIBRATION RESULT for 'main' (bench 948275)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time), tc 10+0.1, 1 thread each
+vs akimbo 1.0.0 (CCRL 3474): Elo difference +103 +/- 13 -> Trinity about 3577
+   Games: 1000, Wins: 348, Losses: 60, Draws: 592, Points: 644.0 (64.40 %)
+vs Patricia 5.1 (CCRL 3488): Elo difference +88 +/- 13 -> Trinity about 3576
+   Games: 1000, Wins: 320, Losses: 72, Draws: 608, Points: 624.0 (62.40 %)
+   Games lost on time (either side): 1
+   ...of which Trinity lost on time: 1
+vs Bread 4.0.0 (CCRL 3522): Elo difference +94 +/- 12 -> Trinity about 3616
+   Games: 1000, Wins: 316, Losses: 52, Draws: 632, Points: 632.0 (63.20 %)
+   Games lost on time (either side): 1
+   ...of which Trinity lost on time: 1
+vs Prune 4.0.1 (CCRL 3543): Elo difference +30 +/- 11 -> Trinity about 3573
+   Games: 1000, Wins: 201, Losses: 116, Draws: 683, Points: 542.5 (54.25 %)
+vs Hobbes 4.0 (CCRL 3612): Elo difference -125 +/- 12 -> Trinity about 3487
+   Games: 1000, Wins: 23, Losses: 368, Draws: 609, Points: 327.5 (32.75 %)
+   Games lost on time (either side): 2
+   ...of which Trinity lost on time: 2
+ESTIMATED CCRL RATING (1 CPU): about 3566 (statistical +/- 5; real uncertainty about +/- 50-100)
+Top-100 line: 3455 (#100 on the CCRL 40/15 list of 9 October 2026). Difference: +111 Elo
+Duration: 3 hours. Logs: sprt\results\2026-12-14_17-30_calibration_*
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-CALIBRATION.txt)
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD f780184)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-main)
+    Finished `release` profile [optimized] target(s) in 6.67s
+warning: in the working copy of 'games/calibration-2026-12-14_17-30-main-losses.pgn', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
