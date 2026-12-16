@@ -1,0 +1,81 @@
+Finished game 14 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 27 of 40 (net-wide-main vs base-1211)
+Finished game 17 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 28 of 40 (base-1211 vs net-wide-main)
+Finished game 19 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 29 of 40 (net-wide-main vs base-1211)
+Finished game 22 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 30 of 40 (base-1211 vs net-wide-main)
+Finished game 26 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 31 of 40 (net-wide-main vs base-1211)
+Finished game 23 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 32 of 40 (base-1211 vs net-wide-main)
+Finished game 20 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 33 of 40 (net-wide-main vs base-1211)
+Finished game 30 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Started game 34 of 40 (base-1211 vs net-wide-main)
+Finished game 15 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 35 of 40 (net-wide-main vs base-1211)
+Finished game 25 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 36 of 40 (base-1211 vs net-wide-main)
+Finished game 2 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 37 of 40 (net-wide-main vs base-1211)
+Finished game 27 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 38 of 40 (base-1211 vs net-wide-main)
+Finished game 28 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 39 of 40 (net-wide-main vs base-1211)
+Finished game 24 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 40 of 40 (base-1211 vs net-wide-main)
+Finished game 32 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Finished game 31 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Finished game 36 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Finished game 21 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Finished game 38 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Finished game 40 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Warning; PV continues after fifty-move rule - move g6h6 from base-1211
+Info; info depth 34 seldepth 37 score cp 75 nodes 675350 nps 1968950 hashfull 7 time 343 pv c1f4 d7f5 f2e3 f5b1 e3d2 g6f7 f4e3 f7g6 d2e2 b1f5 e2d1 g6f7 d1d2 f7g6 d2e2 f5b1 e2e1 g6h5 e3f4 b1h7 e1f2 h5g6 f2g3 g6h5 g3h2 h7g8 h2h3 h5g6 f4e3 g8h7 h3g4 h7g8 g4f4 g6h6
+Position; fen r1b1k2r/ppppnppp/2nb1q2/4p3/8/PP4P1/1BPPPPBP/RN1QK1NR w KQkq - 1 6
+Moves; b1c3 f6g6 e2e3 d6c5 g1e2 d7d6 d2d4 c5b6 d1d2 c8f5 e1c1 e8c8 c3a4 e5d4 e3d4 d6d5 h2h4 c8b8 d1e1 g6f6 a4b6 a7b6 d2g5 f6d6 g5f4 d6d7 f4d2 h8e8 e2c3 f7f6 c1b1 c6a5 b1a2 a5c6 b2c1 f5e6 a2b2 e7f5 c3b5 f5d6 b5d6 d7d6 d2c3 e6f5 c1f4 d6d7 e1c1 e8e6 g2f1 d8g8 f4d2 c6a7 f2f3 h7h5 a3a4 g8e8 a4a5 e6c6 c3b4 b6b5 h1h2 c6e6 d2f4 d7e7 c2c3 b8c8 b4c5 e7c5 d4c5 e6e1 h2d2 e1c1 b2c1 e8e1 d2d1 e1d1 c1d1 c8d8 b3b4 c7c6 f1e2 a7c8 g3g4 f5e6 g4h5 c8e7 f4d6 e7f5 d6f8 f5g3 f8g7 g3h5 g7h6 h5g3 h6f4 g3e2 d1e2 d8e7 f4d6 e7f7 e2e3 f7g6 e3f4 g6f7 d6e5 e6h3 h4h5 f7e6 e5d4 h3f5 d4e3 f5b1 f4g4 e6f7 e3f4 f7g7 g4h4 g7h7 h4g3 h7g7 f4c1 b1h7 g3f4 h7b1 c1e3 g7f7 e3d4 b1a2 d4e5 a2b1 e5b8 b1h7 b8c7 f7e6 f4g4 h7f5 g4h4 e6f7 c7b8 f7g7 b8f4 f5c8 h4g3 g7f7 f4b8 c8f5 g3f4 f5d3 b8e5 d3b1 e5d4 f7g7 d4e3 g7f7 e3g1 f7e6 g1d4 e6f7 f4e3 b1f5 e3f2 f5e6 f2g3 e6f5 g3f4 f7e6 d4e3 f5b1 e3g1 e6e7 f4g4 e7e6 g1f2 e6e7 f2d4 e7f7 g4g3 b1c2 d4g1 c2b1 g1e3 b1f5 g3h2 f7g7 e3d4 g7f7 h2g2 f7e6 g2g1 f5h7 g1f2 h7f5 f2e3 e6e7 h5h6 e7f7 e3f4 f5h7 f4g4 h7b1 g4h3 b1f5 h3g3 f5b1 g3g4 b1h7 d4g1 h7b1 g1e3 f7g6 e3f4 g6f7 g4g3 b1d3 g3f2 d3b1 f2e1 b1f5 e1d2 f5b1 f4e3 f7g6 d2e2 g6f7 e3f4 b1h7 e2e3 h7b1 e3d2 b1g6 f4e3 g6b1 e3d4 b1f5 d2e2 f7e6 e2e3 e6f7 e3d2 f5b1 d2e2 b1h7 e2f2 h7d3 f2g2 d3b1 g2g3 b1g6 g3h4 g6f5 d4e3 f5b1 h4h5 b1f5 h5h4 f7g6 h4g3 g6f7 e3c1 f7g6 g3f2 f5d7
+Warning; PV continues after fifty-move rule - move g5h6 from base-1211
+Info; info depth 19 seldepth 22 score cp 9 nodes 11526 nps 2881500 hashfull 2 time 4 pv d2e3 f5e6 e3d4 e6g8 f4e3 g8h7 e3c1 g6f7 d4e3 f7g6 e3d3 g6h5 d3e2 h5g6 c1f4 g6f5 e2e3 h7g6 f4b8 f5g5 e3d4 g5h6
+Position; fen r1b1k2r/ppppnppp/2nb1q2/4p3/8/PP4P1/1BPPPPBP/RN1QK1NR w KQkq - 1 6
+Moves; b1c3 f6g6 e2e3 d6c5 g1e2 d7d6 d2d4 c5b6 d1d2 c8f5 e1c1 e8c8 c3a4 e5d4 e3d4 d6d5 h2h4 c8b8 d1e1 g6f6 a4b6 a7b6 d2g5 f6d6 g5f4 d6d7 f4d2 h8e8 e2c3 f7f6 c1b1 c6a5 b1a2 a5c6 b2c1 f5e6 a2b2 e7f5 c3b5 f5d6 b5d6 d7d6 d2c3 e6f5 c1f4 d6d7 e1c1 e8e6 g2f1 d8g8 f4d2 c6a7 f2f3 h7h5 a3a4 g8e8 a4a5 e6c6 c3b4 b6b5 h1h2 c6e6 d2f4 d7e7 c2c3 b8c8 b4c5 e7c5 d4c5 e6e1 h2d2 e1c1 b2c1 e8e1 d2d1 e1d1 c1d1 c8d8 b3b4 c7c6 f1e2 a7c8 g3g4 f5e6 g4h5 c8e7 f4d6 e7f5 d6f8 f5g3 f8g7 g3h5 g7h6 h5g3 h6f4 g3e2 d1e2 d8e7 f4d6 e7f7 e2e3 f7g6 e3f4 g6f7 d6e5 e6h3 h4h5 f7e6 e5d4 h3f5 d4e3 f5b1 f4g4 e6f7 e3f4 f7g7 g4h4 g7h7 h4g3 h7g7 f4c1 b1h7 g3f4 h7b1 c1e3 g7f7 e3d4 b1a2 d4e5 a2b1 e5b8 b1h7 b8c7 f7e6 f4g4 h7f5 g4h4 e6f7 c7b8 f7g7 b8f4 f5c8 h4g3 g7f7 f4b8 c8f5 g3f4 f5d3 b8e5 d3b1 e5d4 f7g7 d4e3 g7f7 e3g1 f7e6 g1d4 e6f7 f4e3 b1f5 e3f2 f5e6 f2g3 e6f5 g3f4 f7e6 d4e3 f5b1 e3g1 e6e7 f4g4 e7e6 g1f2 e6e7 f2d4 e7f7 g4g3 b1c2 d4g1 c2b1 g1e3 b1f5 g3h2 f7g7 e3d4 g7f7 h2g2 f7e6 g2g1 f5h7 g1f2 h7f5 f2e3 e6e7 h5h6 e7f7 e3f4 f5h7 f4g4 h7b1 g4h3 b1f5 h3g3 f5b1 g3g4 b1h7 d4g1 h7b1 g1e3 f7g6 e3f4 g6f7 g4g3 b1d3 g3f2 d3b1 f2e1 b1f5 e1d2 f5b1 f4e3 f7g6 d2e2 g6f7 e3f4 b1h7 e2e3 h7b1 e3d2 b1g6 f4e3 g6b1 e3d4 b1f5 d2e2 f7e6 e2e3 e6f7 e3d2 f5b1 d2e2 b1h7 e2f2 h7d3 f2g2 d3b1 g2g3 b1g6 g3h4 g6f5 d4e3 f5b1 h4h5 b1f5 h5h4 f7g6 h4g3 g6f7 e3c1 f7g6 g3f2 f5d7 c1f4 d7e6 f2e3 e6f5 e3d2 f5b1 d2e2 b1a2 e2e1 a2b1 e1d2 b1f5
+Finished game 37 (net-wide-main vs base-1211): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 34 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 18 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 29 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 39 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: 30.74 +/- 59.33, nElo: 61.42 +/- 116.78
+LOS: 84.87 %, DrawRatio: 47.06 %, PairsRatio: 2.00
+Games: 34, Wins: 11, Losses: 8, Draws: 15, Points: 18.5 (54.41 %)
+Ptnml(0-2): [0, 3, 8, 6, 0], WL/DD Ratio: 1.67
+--------------------------------------------------
+Finished game 12 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 35 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 33 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: 26.11 +/- 56.10, nElo: 50.74 +/- 107.67
+LOS: 82.22 %, DrawRatio: 45.00 %, PairsRatio: 1.75
+Games: 40, Wins: 12, Losses: 9, Draws: 19, Points: 21.5 (53.75 %)
+Ptnml(0-2): [0, 4, 9, 7, 0], WL/DD Ratio: 1.25
+--------------------------------------------------
+Finished match
+Total Time: 01:07:11 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/wide300/2026-12-16_02-22.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: net-wide-main (bench 910983) vs base-1211 (bench 948275), tc 40/300, bounds [0, 5]
+Games: 40, Wins: 12, Losses: 9, Draws: 19, Points: 21.5 (53.75 %)
+Elo: 26.11 +/- 56.10, nElo: 50.74 +/- 107.67
+Duration: 1.1 hours. Full log: sprt\results\2026-12-16_02-22_net-wide-main_vs_base-1211.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
