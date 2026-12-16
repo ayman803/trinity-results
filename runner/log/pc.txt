@@ -606,3 +606,4 @@
 2026-12-15 18:26 DONE 2026-12-15-22 after 6 min (approved commit ed94153a8e)
 2026-12-15 18:27 STARTED 2026-12-15-51: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit ed94153a8e)
 2026-12-15 22:58 DONE 2026-12-15-51 after 271 min (approved commit ed94153a8e)
+2026-12-15 22:59 STARTED 2026-12-15-31: scripts/sprt.ps1 -Dev net-wide-main -Base base-1211 -Rounds 20 -TC 40/300 -Hash 256 -TestId wide300 -NoUpdate (approved commit ed94153a8e)
