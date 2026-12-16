@@ -1,0 +1,81 @@
+Finished game 19 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 23 of 40 (net-wide-main vs base-1211)
+Finished game 16 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 24 of 40 (base-1211 vs net-wide-main)
+Finished game 20 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 25 of 40 (net-wide-main vs base-1211)
+Finished game 8 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 26 of 40 (base-1211 vs net-wide-main)
+Finished game 18 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 27 of 40 (net-wide-main vs base-1211)
+Finished game 15 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 28 of 40 (base-1211 vs net-wide-main)
+Finished game 13 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 29 of 40 (net-wide-main vs base-1211)
+Finished game 21 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 30 of 40 (base-1211 vs net-wide-main)
+Finished game 14 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 31 of 40 (net-wide-main vs base-1211)
+Finished game 7 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 32 of 40 (base-1211 vs net-wide-main)
+Finished game 25 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 33 of 40 (net-wide-main vs base-1211)
+Finished game 11 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 34 of 40 (base-1211 vs net-wide-main)
+Finished game 26 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Started game 35 of 40 (net-wide-main vs base-1211)
+Finished game 4 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 36 of 40 (base-1211 vs net-wide-main)
+Finished game 29 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 37 of 40 (net-wide-main vs base-1211)
+Finished game 27 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 38 of 40 (base-1211 vs net-wide-main)
+Finished game 17 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 39 of 40 (net-wide-main vs base-1211)
+Finished game 22 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 40 of 40 (base-1211 vs net-wide-main)
+Finished game 30 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 34 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Finished game 33 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 39 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 28 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 35 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Finished game 38 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 40 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: -32.67 +/- 63.06, nElo: -63.43 +/- 120.38
+LOS: 15.08 %, DrawRatio: 43.75 %, PairsRatio: 0.50
+Games: 32, Wins: 5, Losses: 8, Draws: 19, Points: 14.5 (45.31 %)
+Ptnml(0-2): [0, 6, 7, 3, 0], WL/DD Ratio: 0.40
+--------------------------------------------------
+Finished game 32 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 23 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 24 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 31 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 36 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 37 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: -17.39 +/- 53.86, nElo: -35.10 +/- 107.67
+LOS: 26.15 %, DrawRatio: 50.00 %, PairsRatio: 0.67
+Games: 40, Wins: 6, Losses: 8, Draws: 26, Points: 19.0 (47.50 %)
+Ptnml(0-2): [0, 6, 10, 4, 0], WL/DD Ratio: 0.25
+--------------------------------------------------
+Finished match
+Total Time: 01:20:04 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/wide300/2026-12-16_04-44.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: net-wide-main (bench 910983) vs base-1211 (bench 948275), tc 40/300, bounds [0, 5]
+Games: 40, Wins: 6, Losses: 8, Draws: 26, Points: 19.0 (47.50 %)
+Elo: -17.39 +/- 53.86, nElo: -35.10 +/- 107.67
+Duration: 1.3 hours. Full log: sprt\results\2026-12-16_04-44_net-wide-main_vs_base-1211.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
