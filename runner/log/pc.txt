@@ -611,3 +611,4 @@
 2026-12-16 00:12 STARTED 2026-12-15-32: scripts/sprt.ps1 -Dev net-wide-main -Base base-1211 -Rounds 20 -TC 40/300 -Hash 256 -TestId wide300 -NoUpdate (approved commit ed94153a8e)
 2026-12-16 01:10 DONE 2026-12-15-32 after 58 min (approved commit ed94153a8e)
 2026-12-16 01:11 STARTED 2026-12-15-33: scripts/sprt.ps1 -Dev net-wide-main -Base base-1211 -Rounds 20 -TC 40/300 -Hash 256 -TestId wide300 -NoUpdate (approved commit ed94153a8e)
+2026-12-16 02:21 DONE 2026-12-15-33 after 70 min (approved commit ed94153a8e)
