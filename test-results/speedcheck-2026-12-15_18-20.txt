@@ -1,0 +1,5 @@
+SPEED CHECK of 'net-wide-main' (bench 910983) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+net-wide-main, AVX2 file (x86-64-v3): 1,409,429 nps (1,289,550 to 1,455,070), 100% of the AVX2 file; median depth 24, hash used 164 per mille
+net-wide-main, older processors (x86-64-v2): 872,947 nps (689,310 to 928,069), 62% of the AVX2 file; median depth 22, hash used 94 per mille
+net-wide-main, this PC's own build: 1,405,098 nps (1,215,171 to 1,490,888), 100% of the AVX2 file; median depth 24, hash used 164 per mille
