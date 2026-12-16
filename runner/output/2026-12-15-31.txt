@@ -1,0 +1,84 @@
+Position; fen rnbqkb1r/ppp3pp/4p3/5p2/3P1P2/2nB1N2/PPP3PP/R1BQK2R w KQkq - 0 9
+Moves; b2c3 f8d6 e1g1 b8c6 f1e1 e8g8 d1e2 h7h6 c1d2 b7b6 a1d1 d8f6 a2a4 c8d7 d3b5 a8e8 g1h1 e8a8 h2h3 f6f7 h1h2 g8h7 g2g3 h7h8 d1a1 f7h5 a4a5 a7a6 b5a4 b6b5 a4b3 d7c8 c3c4 b5c4 b3c4 c8b7 e1f1 c6e7 c4e6 b7e4 e6c4 c7c5 c4d3 f8e8 f3e5 h5e2 d3e2 h8g8 e2c4 g8h7 e5f7 e7c8 d2e3 c5d4 e3d4 e4c2 f1c1 c2e4 f7d6 c8d6 c4e2 d6b5 d4e5 a8d8 c1d1 e4c2 d1d8 e8d8 h2g1 d8d2 e2f3 b5d6 e5d6 d2d6 f3e2 c2e4 g1f2 d6c6 a1a3 e4d5 e2d3 h7g6 g3g4 d5e4 d3e4 f5e4 f2e3 c6c5 e3e4 g6f7 e4d4 c5b5 a3a4 f7g6 d4c4 g6f6 a4a3 g7g6 a3a4 f6e6 a4a1 e6f6 a1a2 f6g7 c4d4 h6h5 a2a3 g7f6 d4c4 f6g7 a3a2 g7f7 a2a4 f7e6 a4a3 e6f6 c4c3 b5d5 c3c4 d5b5 a3a1 f6f7 a1a2 f7g7 a2a4 g7f7 a4a1 f7g7 c4c3 g7f6 a1a4 f6e6 a4a2 e6f6 a2a3 b5d5 a3a4 d5b5 a4a2 f6e6 a2a1 e6f6 a1a4 f6e6 a4a2 e6f6 a2a1 f6e6
+Finished game 8 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by insufficient mating material}
+Started game 24 of 40 (base-1211 vs net-wide-main)
+Finished game 2 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 25 of 40 (net-wide-main vs base-1211)
+Finished game 9 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 26 of 40 (base-1211 vs net-wide-main)
+Finished game 20 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 27 of 40 (net-wide-main vs base-1211)
+Finished game 17 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 28 of 40 (base-1211 vs net-wide-main)
+Finished game 19 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 29 of 40 (net-wide-main vs base-1211)
+Finished game 23 (net-wide-main vs base-1211): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 30 of 40 (base-1211 vs net-wide-main)
+Finished game 11 (net-wide-main vs base-1211): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 31 of 40 (net-wide-main vs base-1211)
+Finished game 24 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 32 of 40 (base-1211 vs net-wide-main)
+Finished game 18 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 33 of 40 (net-wide-main vs base-1211)
+Finished game 27 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 34 of 40 (base-1211 vs net-wide-main)
+Finished game 22 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 35 of 40 (net-wide-main vs base-1211)
+Finished game 29 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 36 of 40 (base-1211 vs net-wide-main)
+Finished game 34 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 37 of 40 (net-wide-main vs base-1211)
+Finished game 28 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 38 of 40 (base-1211 vs net-wide-main)
+Finished game 6 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 39 of 40 (net-wide-main vs base-1211)
+Finished game 26 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Started game 40 of 40 (base-1211 vs net-wide-main)
+Finished game 21 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 30 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 15 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 35 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 32 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Finished game 25 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 33 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 31 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 39 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Finished game 40 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: 51.47 +/- 63.95, nElo: 96.51 +/- 116.78
+LOS: 94.74 %, DrawRatio: 35.29 %, PairsRatio: 2.67
+Games: 34, Wins: 11, Losses: 6, Draws: 17, Points: 19.5 (57.35 %)
+Ptnml(0-2): [0, 3, 6, 8, 0], WL/DD Ratio: 1.00
+--------------------------------------------------
+Finished game 16 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 36 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 38 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 37 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: 43.66 +/- 54.46, nElo: 87.97 +/- 107.67
+LOS: 94.53 %, DrawRatio: 45.00 %, PairsRatio: 2.67
+Games: 40, Wins: 11, Losses: 6, Draws: 23, Points: 22.5 (56.25 %)
+Ptnml(0-2): [0, 3, 9, 8, 0], WL/DD Ratio: 0.50
+--------------------------------------------------
+Finished match
+Total Time: 01:12:33 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/wide300/2026-12-15_22-59.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: net-wide-main (bench 910983) vs base-1211 (bench 948275), tc 40/300, bounds [0, 5]
+Games: 40, Wins: 11, Losses: 6, Draws: 23, Points: 22.5 (56.25 %)
+Elo: 43.66 +/- 54.46, nElo: 87.97 +/- 107.67
+Duration: 1.2 hours. Full log: sprt\results\2026-12-15_22-59_net-wide-main_vs_base-1211.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD 40865c5)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-base-1211)
+    Finished `release` profile [optimized] target(s) in 4.29s
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
