@@ -1,0 +1,10 @@
+Games: 40, Wins: 6, Losses: 8, Draws: 26, Points: 19.0 (47.50 %)
+Ptnml(0-2): [0, 6, 10, 4, 0], WL/DD Ratio: 0.25
+tc=40/300
+dev_bench=910983
+base_bench=948275
+time_losses=0
+illegal_moves=0
+crashes=0
+machine=Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+bounds=0 5
