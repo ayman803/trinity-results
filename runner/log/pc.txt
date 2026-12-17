@@ -624,3 +624,4 @@
 2026-12-16 18:18 STARTED 2026-12-15-38: scripts/sprt.ps1 -Dev net-wide-main -Base base-1211 -Rounds 20 -TC 40/300 -Hash 256 -TestId wide300 -NoUpdate (approved commit ed94153a8e)
 2026-12-16 19:31 FAILED (exit code 1) 2026-12-15-38 after 73 min (approved commit ed94153a8e)
 2026-12-16 19:32 STARTED 2026-12-15-39: scripts/sprt.ps1 -Dev net-wide-main -Base base-1211 -Rounds 20 -TC 40/300 -Hash 256 -TestId wide300 -NoUpdate (approved commit ed94153a8e)
+2026-12-16 20:58 DONE 2026-12-15-39 after 87 min (approved commit ed94153a8e)
