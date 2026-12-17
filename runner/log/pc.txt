@@ -632,3 +632,4 @@
 2026-12-17 01:13 STARTED 2026-12-15-53: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 2 -Hash 256 -Threads 4 -OppThreads 4 -NoUpdate (approved commit ed94153a8e)
 2026-12-17 04:04 DONE 2026-12-15-53 after 171 min (approved commit ed94153a8e)
 2026-12-17 04:05 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 21:00)
+2026-12-17 07:32 STARTED 2026-12-17-01: scripts/calibrate.ps1 -Ref main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit ed94153a8e)
