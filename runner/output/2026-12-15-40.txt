@@ -1,0 +1,81 @@
+Warning; PV continues after threefold repetition - move c5e6 from base-1211
+Info; info depth 1 seldepth 6 score cp 101 nodes 14 nps 14000 hashfull 0 time 1 pv a1b2 h1h2 b2b1 c5e6 f5e6 e7e6
+Position; fen r1bqk1nr/ppppnpbp/4p1p1/8/2PP3P/4PN2/PP3PP1/RNBQKB1R w KQkq - 1 6
+Moves; h4h5 g6h5 b1c3 g8f6 e3e4 d7d6 d1e2 e6e5 d4e5 d6e5 f3e5 c8e6 e5f3 e7g6 f3g5 d8d6 c1d2 e6g4 f2f3 d6g3 e1d1 g4d7 d1c2 h5h4 e2e3 f6h5 a1d1 g3e5 d2c1 d7c6 c3d5 e8g8 c2b1 c6a4 d1e1 f8e8 e3a3 e5g3 f1d3 c7c6 d5e3 g3g5 a3a4 g7e5 e3f5 e5f4 a4c2 e8e5 c1f4 g5f4 e1d1 h5g3 h1e1 g3f5 e4f5 e5e1 d1e1 g6e5 e1e4 f4g3 c2e2 f7f6 d3c2 h4h3 g2h3 g3g1 e2e1 g1e1 e4e1 g8f8 f3f4 e5c4 e1e6 f8f7 c2d1 a8d8 d1h5 f7g8 e6e7 c4d6 h5g4 a7a5 e7c7 d8b8 b1c2 b8d8 a2a3 g8h8 c2c1 d8b8 c7e7 h8g8 e7e6 d6e8 e6e7 e8d6 c1b1 b8d8 e7c7 g8h8 b1c2 d8g8 c7e7 g8d8 c2b1 h8g8 e7c7 g8h8 g4e2 d8e8 e2d3 e8d8 d3c2 h7h5 b1a1 h5h4 a1b1 h8g8 b1a2 g8h8 a3a4 h8g8 c2b3 g8f8 b3e6 f8e8 c7h7 d6e4 h7h4 d8d4 h4h8 e8e7 h8h7 e7d8 b2b3 b7b5 a4b5 c6b5 h3h4 d4d2 a2a1 e4c3 b3b4 a5b4 h4h5 d2d1 a1b2 c3a4 b2c2 d1h1 h5h6 h1h2 c2c1 a4c5 h7h8 d8e7 h6h7 h2h1 c1b2 h1h2 b2b1 h2h1 b1c2 h1h2 c2b1 h2h1 b1a2 h1h2 a2a1 h2h1
+Finished game 17 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 27 of 40 (net-wide-main vs base-1211)
+Finished game 10 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 28 of 40 (base-1211 vs net-wide-main)
+Finished game 19 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Started game 29 of 40 (net-wide-main vs base-1211)
+Finished game 15 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 30 of 40 (base-1211 vs net-wide-main)
+Finished game 22 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 31 of 40 (net-wide-main vs base-1211)
+Finished game 23 (net-wide-main vs base-1211): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 32 of 40 (base-1211 vs net-wide-main)
+Finished game 20 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Started game 33 of 40 (net-wide-main vs base-1211)
+Finished game 24 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 34 of 40 (base-1211 vs net-wide-main)
+Finished game 30 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Started game 35 of 40 (net-wide-main vs base-1211)
+Finished game 26 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Started game 36 of 40 (base-1211 vs net-wide-main)
+Finished game 21 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Started game 37 of 40 (net-wide-main vs base-1211)
+Finished game 29 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 38 of 40 (base-1211 vs net-wide-main)
+Finished game 1 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Started game 39 of 40 (net-wide-main vs base-1211)
+Finished game 16 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Started game 40 of 40 (base-1211 vs net-wide-main)
+Finished game 18 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 34 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Warning; PV continues after threefold repetition - move e6g4 from net-wide-main
+Info; info depth 11 seldepth 14 score cp -171 nodes 8190 nps 1023750 hashfull 3 time 8 pv c5g5 h2h5 g5e5 h5h8 e5g5 h8h7 g5c5 h7h3 c5e5 h3h4 e5g5 h4h7 e6g4
+Position; fen r1bqk1nr/p1ppppbp/1pn3p1/8/P2PP3/2N2N2/1PP2PPP/R1BQKB1R b KQkq - 0 5
+Moves; c8b7 h2h4 h7h5 f1c4 g8h6 d4d5 c6e5 f3e5 g7e5 c1g5 h6g4 d1d2 e5g7 e1c1 a7a6 f2f3 g4e5 c4e2 d7d6 g5e3 d8d7 f3f4 e5g4 e3d4 e7e5 d5e6 f7e6 e2g4 h5g4 d4g7 d7g7 d2e2 g4g3 e2g4 g7f7 g4g3 e8c8 g3e3 f7g7 g2g3 c8b8 e3d4 g7d4 d1d4 d8e8 h1f1 e6e5 d4d1 e5f4 f1f4 g6g5 h4g5 h8g8 c3d5 g8g5 d5f6 e8e7 g3g4 b7c8 c1d2 e7g7 d1g1 c8e6 d2e3 b8b7 g1g2 g5a5 b2b3 a5c5 e3d2 c5g5 g2g3 g7g6 d2d3 g6g7 d3e2 g5c5 e2d2 c5g5 d2e3 g5c5 g3g2 b7c6 e3d2 c5g5 d2d3 g5e5 g2g1 e5g5 g1g3 c6b7 d3d4 g5c5 g3g2 b7c6 d4e3 c6b7 e3d3 c5g5 g2g1 b7c6 d3d2 c6b7 g1g3 b7c6 d2e3 g5c5 f4f2 g7g6 e3d2 c6b7 g3g2 b6b5 a4b5 a6b5 f2f4 g6h6 f4f3 h6g6 f3f2 b5b4 f2f4 b7c6 g2h2 c6b7 h2h4 c5g5 h4h7 g5c5 h7h2
+Finished game 35 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Finished game 32 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+Finished game 27 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Finished game 31 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 33 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+Finished game 38 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Finished game 25 (net-wide-main vs base-1211): 0-1 {Black wins by adjudication}
+Finished game 37 (net-wide-main vs base-1211): 1/2-1/2 {Draw by adjudication}
+Finished game 40 (base-1211 vs net-wide-main): 1-0 {White wins by adjudication}
+Finished game 36 (base-1211 vs net-wide-main): 0-1 {Black wins by adjudication}
+Finished game 39 (net-wide-main vs base-1211): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: 9.15 +/- 54.07, nElo: 18.84 +/- 110.47
+LOS: 63.09 %, DrawRatio: 52.63 %, PairsRatio: 1.25
+Games: 38, Wins: 12, Losses: 11, Draws: 15, Points: 19.5 (51.32 %)
+Ptnml(0-2): [0, 4, 10, 5, 0], WL/DD Ratio: 2.33
+--------------------------------------------------
+Finished game 28 (base-1211 vs net-wide-main): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of net-wide-main vs base-1211 (40/300, 1t, 256MB, UHO_Lichess_4852_v1.epd):
+Elo: 17.39 +/- 53.86, nElo: 35.10 +/- 107.67
+LOS: 73.85 %, DrawRatio: 50.00 %, PairsRatio: 1.50
+Games: 40, Wins: 13, Losses: 11, Draws: 16, Points: 21.0 (52.50 %)
+Ptnml(0-2): [0, 4, 10, 6, 0], WL/DD Ratio: 2.33
+--------------------------------------------------
+Finished match
+Total Time: 01:08:11 (hours:minutes:seconds)
+
+Saved in trinity-results: sprt/wide300/2026-12-16_20-59.txt
+
+==================================================================
+SPRT RESULT: UNFINISHED (stopped before the statistics were conclusive)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time)
+Test: net-wide-main (bench 910983) vs base-1211 (bench 948275), tc 40/300, bounds [0, 5]
+Games: 40, Wins: 13, Losses: 11, Draws: 16, Points: 21.0 (52.50 %)
+Elo: 17.39 +/- 53.86, nElo: 35.10 +/- 107.67
+Duration: 1.1 hours. Full log: sprt\results\2026-12-16_20-59_net-wide-main_vs_base-1211.log
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-RESULT.txt)
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
