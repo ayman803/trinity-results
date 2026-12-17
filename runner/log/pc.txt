@@ -619,3 +619,4 @@
 2026-12-16 04:44 STARTED 2026-12-15-36: scripts/sprt.ps1 -Dev net-wide-main -Base base-1211 -Rounds 20 -TC 40/300 -Hash 256 -TestId wide300 -NoUpdate (approved commit ed94153a8e)
 2026-12-16 06:05 DONE 2026-12-15-36 after 81 min (approved commit ed94153a8e)
 2026-12-16 06:05 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 21:00)
+2026-12-16 17:13 STARTED 2026-12-15-37: scripts/sprt.ps1 -Dev net-wide-main -Base base-1211 -Rounds 20 -TC 40/300 -Hash 256 -TestId wide300 -NoUpdate (approved commit ed94153a8e)
