@@ -636,3 +636,4 @@
 2026-12-17 11:56 DONE 2026-12-17-01 after 264 min (approved commit ed94153a8e)
 2026-12-17 11:57 STARTED 2026-12-17-02: scripts/calibrate.ps1 -Ref net-wide-main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit ed94153a8e)
 2026-12-17 15:45 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-12-17-02 after 228 min (approved commit ed94153a8e)
+2026-12-17 16:52 STARTED 2026-12-17-02: scripts/calibrate.ps1 -Ref net-wide-main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 9498fa2e6e)
