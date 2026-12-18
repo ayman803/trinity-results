@@ -1,80 +1,82 @@
-Position; startpos
-Moves; d2d4 g8f6 g1f3 c7c5 e2e3 c5d4 e3d4 g7g6 f1d3 f8g7 e1g1 e8g8 c2c3 d7d6 c1g5 b8c6 b1d2 h7h6 g5f6 g7f6 f1e1 f6g7 d4d5 c6e5 d3f1 e5f3 d2f3 c8d7 d1d2 a7a6 a2a4 f8e8 a4a5 a8c8 f3d4 c8c5 d4b3 c5c7 g2g3 h6h5 h2h4 d7c8 a1a4 g8h7 a4b4 g7h6 d2d1 h7g8 d1d4 c8g4 b3d2 d8c8 d2e4 c7c5 e1a1 c5c7 b4b6 c8f5 a1a4 f5f3 a4b4 g4c8 f1g2 f3f5 g1h2 h6g7 d4d2 e8f8 d2e3 f5d7 e3f3 d7e8 f3d1 g7h6 d1b3 e8d8 b3a4 c8d7 a4c2 d7c8 c2b3 h6c1 b4c4 c1h6 b3a4 c8f5 a4b3 f5c8 c4b4 h6c1 b3a4 d8e8 a4c2 c1h6 c2e2 e8d8 e2f1 f8e8 f1a1 e8f8 a1a2 g8h7 a2b3 h7g8 b3d1 d8e8 d1d4 h6g7 d4d2 e8d7 e4g5 g7h6 d2e1 d7d8 g5e4 g8h7 e1e2 h7g8 e2f1 f8e8 f1a1 e8f8 a1a2 g8h7 a2a4 c8d7 a4b3 d7c8 b3a4 c8d7 a4d1 d7c8 d1d4 h6g7 d4e3 g7h6 f2f4 h7g8 c3c4 h6g7 c4c5 d8d7 b4c4 d6c5 b2b3 f8d8 e4c5 d7f5 c5d3 c7c4 b3c4 d8f8 c4c5 g7c3 d3b4 c3f6 d5d6 c8e6 b6b7 e7d6 c5c6 f8c8 c6c7 g8g7 b4c6 g7h7 e3e2 f5c5 e2a6 e6d5 a6b5 c5b5 b7b5 d5c6 g2c6 c8c7 c6e4 h7g7 a5a6 f6d4 h2g2 c7e7 e4d5 d4a7 b5b7 e7b7 a6b7 g7f8 g2f3 f8e8 f3e2 e8e7 e2f1 e7f6 f1g2 f6e7 g2f3 e7e8 f3e2 e8e7 e2d3 f7f5 d3d2 e7f6 d2e1 a7b8 e1f2 b8a7 f2g2 f6e7 g2f1 a7b8 f1e2 e7e8 e2f2 e8e7 f2e3 e7e8 e3d3 b8a7 d5g8 e8e7 g8b3 e7e8 d3d2 e8e7 b3d5 e7f6 d2e2 f6e7 d5b3 e7f8 e2f3 f8g7 b3c4 g7f6 c4d5 f6e7 f3g2 e7f8 g2h3 f8e7 d5a2 e7e8 a2g8 e8e7 g8d5 e7e8 h3h2 e8e7 d5c6 e7f7 h2g2 f7f8 g2f1 f8e7 f1e1 e7d8 c6d5 d8e7 e1e2 e7e8 e2d3 e8e7 d3c2 e7f8 c2d2 f8e7 d2e2 e7e8 d5b3 e8f8 b3a2 f8e8 e2d1 a7b8 a2d5 e8e7 d1e2 e7e8 d5c6 e8e7 e2d3 b8a7 c6b5 d6d5 b5c6 d5d4 c6d5 e7f6 d5c4 f6e7 c4g8 e7f8 g8a2 f8e7 a2b3 e7e8 d3d2 e8e7 b3a2 e7f6 a2c4 f6e7 d2e1 e7f6 e1e2 f6e7 c4a2 e7f6 a2b3 f6e7 e2d2 e7f6 d2d3 f6e7 d3c2 e7f6 b3d5 f6g7 c2d2 g7f6 d2e2 f6g7 e2f3 g7f6 d5c4 a7b8 c4b3 f6e7 f3g2 e7f6 g2f3 f6e7 f3e2 b8a7 e2d2 e7f6 b3d5 f6e7 d5c4 e7f6 d2d3 f6e7 c4g8 e7f8 g8b3 f8e7 d3e2 e7f6 e2f1 a7b8 f1e1 f6e7 b3a2 e7f6 e1e2 b8a7 a2g8 f6e7 g8c4 e7f6
-Finished game 15 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
-Finished game 21 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
-Finished game 23 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
-Finished game 28 (Bread vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 10 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 22 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 12 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 23 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 4 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 24 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 5 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 25 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 20 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 26 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 3 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 27 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 8 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 28 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 19 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 29 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 6 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 30 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 16 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 31 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 15 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Started game 32 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 21 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 18 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Finished game 14 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 27 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 30 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 29 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 26 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 32 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 31 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 22 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 23 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 28 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 25 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 24 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
 --------------------------------------------------
-Results of Trinity vs Bread (40/300, 1t, 256MB, 8moves_v3.pgn):
-Elo: 21.74 +/- 41.57, nElo: 63.43 +/- 120.38
-LOS: 84.92 %, DrawRatio: 75.00 %, PairsRatio: 3.00
-Games: 32, Wins: 4, Losses: 2, Draws: 26, Points: 17.0 (53.12 %)
-Ptnml(0-2): [0, 1, 12, 3, 0], WL/DD Ratio: 0.09
+Results of Trinity vs Hobbes (40/300, 1t, 256MB, 8moves_v3.pgn):
+Elo: -65.92 +/- 42.95, nElo: -190.30 +/- 120.38
+LOS: 0.10 %, DrawRatio: 62.50 %, PairsRatio: 0.00
+Games: 32, Wins: 0, Losses: 6, Draws: 26, Points: 13.0 (40.62 %)
+Ptnml(0-2): [0, 6, 10, 0, 0], WL/DD Ratio: 0.00
 --------------------------------------------------
 Finished match
-Total Time: 01:02:33 (hours:minutes:seconds)
+Total Time: 00:36:54 (hours:minutes:seconds)
 
+Saved in trinity-results: test-results/calibration-2026-12-17_16-52-net-wide-main.txt, games/calibration-2026-12-17_16-52-net-wide-main-losses.pgn
 
-==> Trinity vs Prune 4.0.1 (CCRL 3543)
-Indexing opening suite...
-Started game 1 of 32 (Trinity vs Prune)
-Started game 2 of 32 (Prune vs Trinity)
-Started game 3 of 32 (Trinity vs Prune)
-Started game 4 of 32 (Prune vs Trinity)
-Started game 5 of 32 (Trinity vs Prune)
-Started game 6 of 32 (Prune vs Trinity)
-Started game 7 of 32 (Trinity vs Prune)
-Started game 8 of 32 (Prune vs Trinity)
-Started game 9 of 32 (Trinity vs Prune)
-Started game 10 of 32 (Prune vs Trinity)
-Started game 11 of 32 (Trinity vs Prune)
-Started game 12 of 32 (Prune vs Trinity)
-Started game 13 of 32 (Trinity vs Prune)
-Started game 14 of 32 (Prune vs Trinity)
-Finished game 4 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 15 of 32 (Trinity vs Prune)
-Warning; PV continues after threefold repetition - move d5e6 from Trinity
-Info; info depth 23 seldepth 26 score cp 74 nodes 73645 nps 1115833 hashfull 1 time 66 pv g2f1 g4e6 f1e2 e6g4 e2b5 g4e6 b5a4 e6f5 a4e8 d6e7 e8b5 e7d6 b5c4 f5e6 c4a6 e6d7 a6b7 d7g4 b7d5 g4e6 d5f3 e6c8 f3d5 c8e6 d5e6
-Position; startpos
-Moves; d2d4 g8f6 c2c4 e7e6 g1f3 d7d5 b1c3 f8b4 c1g5 b8d7 c4d5 e6d5 d1c2 c7c5 d4c5 d7c5 a2a3 b4c3 c2c3 c5e4 g5f6 d8f6 c3f6 e4f6 e2e3 e8e7 f3d4 c8e6 f1e2 h8c8 h2h4 h7h5 f2f3 f6e8 e1f2 e8d6 a1c1 e7f6 e2d3 g7g6 h1e1 a7a6 b2b3 f6e5 e1d1 e6d7 g2g3 d7f5 d3f1 a6a5 f2e1 f5e6 f1d3 e6f5 d3e2 f5d7 e1d2 d6f5 d4f5 d7f5 c1c8 a8c8 d1c1 c8c1 d2c1 d5d4 c1d2 d4e3 d2e3 f5e6 b3b4 a5b4 a3b4 e6f5 e2c4 f5e6 c4f1 e6d7 f3f4 e5d6 e3d4 d7e6 f1g2 b7b6 g2e4 e6f5 e4d5 f5e6 d5g2 e6g4
-Finished game 3 (Trinity vs Prune): 1/2-1/2 {Draw by adjudication}
-Started game 16 of 32 (Prune vs Trinity)
-Finished game 7 (Trinity vs Prune): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 17 of 32 (Trinity vs Prune)
-Finished game 10 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 18 of 32 (Prune vs Trinity)
-Finished game 6 (Prune vs Trinity): 1-0 {White wins by adjudication}
-Started game 19 of 32 (Trinity vs Prune)
-Finished game 8 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 20 of 32 (Prune vs Trinity)
-Finished game 11 (Trinity vs Prune): 1-0 {White wins by adjudication}
-Started game 21 of 32 (Trinity vs Prune)
-Finished game 5 (Trinity vs Prune): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 22 of 32 (Prune vs Trinity)
-Finished game 2 (Prune vs Trinity): 1/2-1/2 {Draw by insufficient mating material}
-Started game 23 of 32 (Trinity vs Prune)
-Finished game 1 (Trinity vs Prune): 1/2-1/2 {Draw by adjudication}
-Started game 24 of 32 (Prune vs Trinity)
-Finished game 16 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 25 of 32 (Trinity vs Prune)
-Finished game 13 (Trinity vs Prune): 0-1 {Black wins by adjudication}
-Started game 26 of 32 (Prune vs Trinity)
-Finished game 15 (Trinity vs Prune): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 27 of 32 (Trinity vs Prune)
-Finished game 9 (Trinity vs Prune): 1/2-1/2 {Draw by adjudication}
-Started game 28 of 32 (Prune vs Trinity)
-Finished game 12 (Prune vs Trinity): 1-0 {White wins by adjudication}
-Started game 29 of 32 (Trinity vs Prune)
-Finished game 18 (Prune vs Trinity): 1/2-1/2 {Draw by adjudication}
-Started game 30 of 32 (Prune vs Trinity)
-Finished game 24 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 31 of 32 (Trinity vs Prune)
-Finished game 17 (Trinity vs Prune): 1/2-1/2 {Draw by 3-fold repetition}
-Started game 32 of 32 (Prune vs Trinity)
-Finished game 14 (Prune vs Trinity): 1/2-1/2 {Draw by adjudication}
-Finished game 26 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
-Finished game 29 (Trinity vs Prune): 1/2-1/2 {Draw by 3-fold repetition}
-Finished game 22 (Prune vs Trinity): 1/2-1/2 {Draw by adjudication}
-Finished game 23 (Trinity vs Prune): 1-0 {White wins by adjudication}
-Game 31 stalled / disconnected and no recover option set for engine, stopping tournament.
-Finished game 31 (Trinity vs Prune): 0-1 {White disconnects}
+==================================================================
+CALIBRATION RESULT for 'net-wide-main' (bench 910983)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time), tc 40/300, 1 thread each
+vs akimbo 1.0.0 (CCRL 3474): Elo difference +100 +/- 57 -> Trinity about 3574
+   Games: 32, Wins: 11, Losses: 2, Draws: 19, Points: 20.5 (64.06 %)
+vs Patricia 5.1 (CCRL 3488): Elo difference +100 +/- 74 -> Trinity about 3588
+   Games: 32, Wins: 10, Losses: 1, Draws: 21, Points: 20.5 (64.06 %)
+vs Bread 4.0.0 (CCRL 3522): Elo difference +33 +/- 34 -> Trinity about 3555
+   Games: 32, Wins: 4, Losses: 1, Draws: 27, Points: 17.5 (54.69 %)
+vs Prune 4.0.1 (CCRL 3543): Elo difference +22 +/- 52 -> Trinity about 3565
+   Games: 32, Wins: 4, Losses: 2, Draws: 26, Points: 17.0 (53.12 %)
+vs Hobbes 4.0 (CCRL 3612): Elo difference -66 +/- 43 -> Trinity about 3546
+   Games: 32, Wins: 0, Losses: 6, Draws: 26, Points: 13.0 (40.62 %)
+ESTIMATED CCRL RATING (1 CPU): about 3560 (statistical +/- 21; real uncertainty about +/- 50-100)
+Top-100 line: 3455 (#100 on the CCRL 40/15 list of 9 October 2026). Difference: +105 Elo
+Duration: 3.6 hours. Logs: sprt\results\2026-12-17_16-52_calibration_*
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-CALIBRATION.txt)
+(Normal sleep settings are active again.)
+warning: in the working copy of 'games/calibration-2026-12-17_16-52-net-wide-main-losses.pgn', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
