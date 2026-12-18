@@ -1,0 +1,24 @@
+CALIBRATION RESULT for 'main-t4v4' (bench 948275)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (2 games at a time), tc 40/300, Trinity on 4 thread(s), opponents on 4 thread(s), hash 256 MB a thread
+vs akimbo 1.0.0 (CCRL 3474): Elo difference 0 +/- 0 -> Trinity about 3474
+   Games: 4, Wins: 0, Losses: 0, Draws: 4, Points: 2.0 (50.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: akimbo has no SyzygyPath option
+vs Patricia 5.1 (CCRL 3488): Elo difference +191 +/- 0 -> Trinity about 3679
+   Games: 4, Wins: 2, Losses: 0, Draws: 2, Points: 3.0 (75.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+vs Bread 4.0.0 (CCRL 3522): Elo difference +89 +/- 136 -> Trinity about 3611
+   Games: 4, Wins: 1, Losses: 0, Draws: 3, Points: 2.5 (62.50 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+vs Prune 4.0.1 (CCRL 3543): Elo difference 0 +/- 0 -> Trinity about 3543
+   Games: 4, Wins: 0, Losses: 0, Draws: 4, Points: 2.0 (50.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+vs Hobbes 4.0 (CCRL 3612): Elo difference 0 +/- 0 -> Trinity about 3612
+   Games: 4, Wins: 0, Losses: 0, Draws: 4, Points: 2.0 (50.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: Hobbes has no SyzygyPath option
+RATING AGAINST THIS POOL (Trinity on 4 thread(s), opponents on 4): about 3611 (statistical +/- 136). Not a CCRL figure: compare it with a 1-thread run of the same night.
+Duration: 2.8 hours. Logs: sprt\results\2026-12-18_10-35_calibration_*
