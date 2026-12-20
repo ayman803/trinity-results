@@ -1,0 +1,82 @@
+Position; startpos
+Moves; d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 e7c5 e3e4 b8c6 b1c3 e6e5 f1d1 c6d4 f3d4 e5d4 h2h3 d8e8 c3d5 f6d5 c4d5 e8e7 e2b5 c8e6 b5b7 e7f6 b7c7 e6d5 c7c5 d5e4 d1d4 f8c8 c5d6 f6d6 d4d6 c8d8 d6d8 a8d8 c1e3 a7a6 a1c1 f7f6 b2b3 h7h5 g1h2 g8h7 c1c4 e4b1 c4a4 d8d6 a4a5 h7g6 a5a4 d6e6 h2g3 e6c6 a4a5 b1d3 g3f3 c6e6 a5c5 d3e4 f3g3 e6c6 c5a5 e4d3 g3f3 c6e6 b3b4 e6e5 a5e5 f6e5 g2g3 g6f6 h3h4 f6e6 a2a3 e6d5 e3b6 d5c6 f3e3 d3f5 b6c5 g7g6 e3d2 a6a5 a3a4 f5d7 d2c3 c6d5 c3b3 a5b4 c5e3 d5c6 b3b4 d7h3 e3d2 c6d5 d2h6 h3f5 b4b3 f5d7 h6e3 d7c8 e3g5 c8d7 b3a3 d7c8 a3b4 c8f5 b4c3 f5d7 c3b3 d7c8 b3b4 c8b7 g5e3 b7c8 e3d2 c8b7 d2e1 b7c8 b4b3 c8d7 e1b4 d7c8 b3a3 c8f5 b4e7 f5c8 a3b4 c8h3 e7g5 h3c8 b4b3 c8b7 g5e3 b7a6 b3b4 a6c8 e3d2 c8b7 b4c3 b7c6 c3b3 c6d7 d2g5 d7g4 b3b4 g4h3 g5h6 h3c8 h6e3 c8h3 e3a7 h3c8 a7c5 c8b7 c5e7 b7c8 b4c3 c8d7 c3b3 d7g4 e7f8 g4d1 b3b4 d1g4 b4b3 g4d1 b3a3 d1e2 a3b4 e2g4 a4a5 g4e2 f8c5 e2a6 c5e3 a6d3 e3g5 d3a6 b4c3 d5e4 g5d2 a6e2 d2g5
+Finished game 4 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Warning; Bestmove does not match beginning of last PV - move b5a6 from Hobbes
+Info; info depth 39 seldepth 63 score cp -2 wdl 3 993 4 nodes 28072704 time 3437 nps 8167000 hashfull 844 pv b5c4 d2b4 c4b5 b4c5 b5c4 c5a7 c4a6 e1d1 a6f1 d1d2 f1c4 d2c3 c4a6 c3b4 e4d5 f2f3 a6e2 a7f2 d5d6 f2e3 d6d5 e3b6 e2a6 g3g4
+Position; startpos
+Moves; d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 e7c5 e3e4 b8c6 b1c3 e6e5 f1d1 c6d4 f3d4 e5d4 h2h3 d8e8 c3d5 f6d5 c4d5 e8e7 e2b5 c8e6 b5b7 e7f6 b7c7 e6d5 c7c5 d5e4 d1d4 f8c8 c5d6 f6d6 d4d6 c8d8 d6d8 a8d8 c1e3 a7a6 a1c1 f7f6 b2b3 h7h5 g1h2 g8h7 c1c4 e4b1 c4a4 d8d6 a4a5 h7g6 a5a4 d6e6 h2g3 e6c6 a4a5 b1d3 g3f3 c6e6 a5c5 d3e4 f3g3 e6c6 c5a5 e4d3 g3f3 c6e6 b3b4 e6e5 a5e5 f6e5 g2g3 g6f6 h3h4 f6e6 a2a3 e6d5 e3b6 d5c6 f3e3 d3f5 b6c5 g7g6 e3d2 a6a5 a3a4 f5d7 d2c3 c6d5 c3b3 a5b4 c5e3 d5c6 b3b4 d7h3 e3d2 c6d5 d2h6 h3f5 b4b3 f5d7 h6e3 d7c8 e3g5 c8d7 b3a3 d7c8 a3b4 c8f5 b4c3 f5d7 c3b3 d7c8 b3b4 c8b7 g5e3 b7c8 e3d2 c8b7 d2e1 b7c8 b4b3 c8d7 e1b4 d7c8 b3a3 c8f5 b4e7 f5c8 a3b4 c8h3 e7g5 h3c8 b4b3 c8b7 g5e3 b7a6 b3b4 a6c8 e3d2 c8b7 b4c3 b7c6 c3b3 c6d7 d2g5 d7g4 b3b4 g4h3 g5h6 h3c8 h6e3 c8h3 e3a7 h3c8 a7c5 c8b7 c5e7 b7c8 b4c3 c8d7 c3b3 d7g4 e7f8 g4d1 b3b4 d1g4 b4b3 g4d1 b3a3 d1e2 a3b4 e2g4 a4a5 g4e2 f8c5 e2a6 c5e3 a6d3 e3g5 d3a6 b4c3 d5e4 g5d2 a6e2 d2g5 e2f1 g5e3 f1e2 e3b6 e2f1 b6c7 e4d5 c3b4 f1e2 b4b3 e2d3 b3b4 d3e2 c7d8 e2a6 d8b6 a6e2 b4c3 d5e4 b6e3 e2a6 c3d2 a6c4 d2e1 c4b5 e3d2
+Warning; Bestmove does not match beginning of last PV - move b5a6 from Hobbes
+Info; info depth 41 seldepth 62 score cp -2 wdl 3 993 4 nodes 30942877 time 3719 nps 8320000 hashfull 842 pv e4f3 g5d8 f3e4 e1d2 b5f1 d8c7 f1a6 d2c3 e4d5 c7b6 d5e4 b6a7 a6f1 a7c5 e4d5 c5f8 f1a6 c3d2 d5e4 d2c2 a6b5 c2c3 b5a6 f8c5
+Position; startpos
+Moves; d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 e7c5 e3e4 b8c6 b1c3 e6e5 f1d1 c6d4 f3d4 e5d4 h2h3 d8e8 c3d5 f6d5 c4d5 e8e7 e2b5 c8e6 b5b7 e7f6 b7c7 e6d5 c7c5 d5e4 d1d4 f8c8 c5d6 f6d6 d4d6 c8d8 d6d8 a8d8 c1e3 a7a6 a1c1 f7f6 b2b3 h7h5 g1h2 g8h7 c1c4 e4b1 c4a4 d8d6 a4a5 h7g6 a5a4 d6e6 h2g3 e6c6 a4a5 b1d3 g3f3 c6e6 a5c5 d3e4 f3g3 e6c6 c5a5 e4d3 g3f3 c6e6 b3b4 e6e5 a5e5 f6e5 g2g3 g6f6 h3h4 f6e6 a2a3 e6d5 e3b6 d5c6 f3e3 d3f5 b6c5 g7g6 e3d2 a6a5 a3a4 f5d7 d2c3 c6d5 c3b3 a5b4 c5e3 d5c6 b3b4 d7h3 e3d2 c6d5 d2h6 h3f5 b4b3 f5d7 h6e3 d7c8 e3g5 c8d7 b3a3 d7c8 a3b4 c8f5 b4c3 f5d7 c3b3 d7c8 b3b4 c8b7 g5e3 b7c8 e3d2 c8b7 d2e1 b7c8 b4b3 c8d7 e1b4 d7c8 b3a3 c8f5 b4e7 f5c8 a3b4 c8h3 e7g5 h3c8 b4b3 c8b7 g5e3 b7a6 b3b4 a6c8 e3d2 c8b7 b4c3 b7c6 c3b3 c6d7 d2g5 d7g4 b3b4 g4h3 g5h6 h3c8 h6e3 c8h3 e3a7 h3c8 a7c5 c8b7 c5e7 b7c8 b4c3 c8d7 c3b3 d7g4 e7f8 g4d1 b3b4 d1g4 b4b3 g4d1 b3a3 d1e2 a3b4 e2g4 a4a5 g4e2 f8c5 e2a6 c5e3 a6d3 e3g5 d3a6 b4c3 d5e4 g5d2 a6e2 d2g5 e2f1 g5e3 f1e2 e3b6 e2f1 b6c7 e4d5 c3b4 f1e2 b4b3 e2d3 b3b4 d3e2 c7d8 e2a6 d8b6 a6e2 b4c3 d5e4 b6e3 e2a6 c3d2 a6c4 d2e1 c4b5 e3d2 b5a6 d2c3 a6b5 c3b4 e4d4 b4d2 d4e4 d2g5
+Warning; Bestmove does not match beginning of last PV - move a6c4 from Hobbes
+Info; info depth 46 seldepth 73 score cp -2 wdl 3 993 4 nodes 68515709 time 8598 nps 7968000 hashfull 848 pv a6d3 d2b4 d3a6 e1d2 a6f1 b4c5 f1b5 d2c3 e4d5 c5e3 b5c4 e3g5 c4a6 g5c1 a6b5 f2f3 b5e2 c3b4 e2d3 g3g4 d3a6 c1d2 a6f1 d2e3
+Position; startpos
+Moves; d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 e7c5 e3e4 b8c6 b1c3 e6e5 f1d1 c6d4 f3d4 e5d4 h2h3 d8e8 c3d5 f6d5 c4d5 e8e7 e2b5 c8e6 b5b7 e7f6 b7c7 e6d5 c7c5 d5e4 d1d4 f8c8 c5d6 f6d6 d4d6 c8d8 d6d8 a8d8 c1e3 a7a6 a1c1 f7f6 b2b3 h7h5 g1h2 g8h7 c1c4 e4b1 c4a4 d8d6 a4a5 h7g6 a5a4 d6e6 h2g3 e6c6 a4a5 b1d3 g3f3 c6e6 a5c5 d3e4 f3g3 e6c6 c5a5 e4d3 g3f3 c6e6 b3b4 e6e5 a5e5 f6e5 g2g3 g6f6 h3h4 f6e6 a2a3 e6d5 e3b6 d5c6 f3e3 d3f5 b6c5 g7g6 e3d2 a6a5 a3a4 f5d7 d2c3 c6d5 c3b3 a5b4 c5e3 d5c6 b3b4 d7h3 e3d2 c6d5 d2h6 h3f5 b4b3 f5d7 h6e3 d7c8 e3g5 c8d7 b3a3 d7c8 a3b4 c8f5 b4c3 f5d7 c3b3 d7c8 b3b4 c8b7 g5e3 b7c8 e3d2 c8b7 d2e1 b7c8 b4b3 c8d7 e1b4 d7c8 b3a3 c8f5 b4e7 f5c8 a3b4 c8h3 e7g5 h3c8 b4b3 c8b7 g5e3 b7a6 b3b4 a6c8 e3d2 c8b7 b4c3 b7c6 c3b3 c6d7 d2g5 d7g4 b3b4 g4h3 g5h6 h3c8 h6e3 c8h3 e3a7 h3c8 a7c5 c8b7 c5e7 b7c8 b4c3 c8d7 c3b3 d7g4 e7f8 g4d1 b3b4 d1g4 b4b3 g4d1 b3a3 d1e2 a3b4 e2g4 a4a5 g4e2 f8c5 e2a6 c5e3 a6d3 e3g5 d3a6 b4c3 d5e4 g5d2 a6e2 d2g5 e2f1 g5e3 f1e2 e3b6 e2f1 b6c7 e4d5 c3b4 f1e2 b4b3 e2d3 b3b4 d3e2 c7d8 e2a6 d8b6 a6e2 b4c3 d5e4 b6e3 e2a6 c3d2 a6c4 d2e1 c4b5 e3d2 b5a6 d2c3 a6b5 c3b4 e4d4 b4d2 d4e4 d2g5 b5a6 g5d2
+Warning; Bestmove does not match beginning of last PV - move a6d3 from Hobbes
+Info; info depth 40 seldepth 56 score cp -3 wdl 3 993 4 nodes 15670325 time 1946 nps 8052000 hashfull 846 pv a6b7 e1e2 b7a6 e2d2 a6c4 a1b2 c4f1 d2c3 f1e2 b2a3 e2f1 a3f8 f1a6 f8c5 e4d5 c5b6 a6f1 f2f3 f1e2 c3b4 d5c6 b6e3 c6d5 e3d2
+Position; startpos
+Moves; d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 e7c5 e3e4 b8c6 b1c3 e6e5 f1d1 c6d4 f3d4 e5d4 h2h3 d8e8 c3d5 f6d5 c4d5 e8e7 e2b5 c8e6 b5b7 e7f6 b7c7 e6d5 c7c5 d5e4 d1d4 f8c8 c5d6 f6d6 d4d6 c8d8 d6d8 a8d8 c1e3 a7a6 a1c1 f7f6 b2b3 h7h5 g1h2 g8h7 c1c4 e4b1 c4a4 d8d6 a4a5 h7g6 a5a4 d6e6 h2g3 e6c6 a4a5 b1d3 g3f3 c6e6 a5c5 d3e4 f3g3 e6c6 c5a5 e4d3 g3f3 c6e6 b3b4 e6e5 a5e5 f6e5 g2g3 g6f6 h3h4 f6e6 a2a3 e6d5 e3b6 d5c6 f3e3 d3f5 b6c5 g7g6 e3d2 a6a5 a3a4 f5d7 d2c3 c6d5 c3b3 a5b4 c5e3 d5c6 b3b4 d7h3 e3d2 c6d5 d2h6 h3f5 b4b3 f5d7 h6e3 d7c8 e3g5 c8d7 b3a3 d7c8 a3b4 c8f5 b4c3 f5d7 c3b3 d7c8 b3b4 c8b7 g5e3 b7c8 e3d2 c8b7 d2e1 b7c8 b4b3 c8d7 e1b4 d7c8 b3a3 c8f5 b4e7 f5c8 a3b4 c8h3 e7g5 h3c8 b4b3 c8b7 g5e3 b7a6 b3b4 a6c8 e3d2 c8b7 b4c3 b7c6 c3b3 c6d7 d2g5 d7g4 b3b4 g4h3 g5h6 h3c8 h6e3 c8h3 e3a7 h3c8 a7c5 c8b7 c5e7 b7c8 b4c3 c8d7 c3b3 d7g4 e7f8 g4d1 b3b4 d1g4 b4b3 g4d1 b3a3 d1e2 a3b4 e2g4 a4a5 g4e2 f8c5 e2a6 c5e3 a6d3 e3g5 d3a6 b4c3 d5e4 g5d2 a6e2 d2g5 e2f1 g5e3 f1e2 e3b6 e2f1 b6c7 e4d5 c3b4 f1e2 b4b3 e2d3 b3b4 d3e2 c7d8 e2a6 d8b6 a6e2 b4c3 d5e4 b6e3 e2a6 c3d2 a6c4 d2e1 c4b5 e3d2 b5a6 d2c3 a6b5 c3b4 e4d4 b4d2 d4e4 d2g5 b5a6 g5d2 a6c4 d2c3 c4b5 c3b4 e4f3 b4d2 b5a6 d2c3 f3e4 c3a1
+Warning; Bestmove does not match beginning of last PV - move e2a6 from Hobbes
+Info; info depth 47 seldepth 80 score cp -2 wdl 3 993 4 nodes 139810100 time 16541 nps 8452000 hashfull 840 pv e2f1 b6e3 f1c4 b3a4 c4a6 e3c1 d5c4 c1b2 c4d5 a4a3 a6d3 b2c1 d5c5 c1d2 d3e2 d2e3 c5d5 e3h6 e2a6 a3b4 d5c6 h6c1 a6e2 f2f3
+Position; startpos
+Moves; d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 e7c5 e3e4 b8c6 b1c3 e6e5 f1d1 c6d4 f3d4 e5d4 h2h3 d8e8 c3d5 f6d5 c4d5 e8e7 e2b5 c8e6 b5b7 e7f6 b7c7 e6d5 c7c5 d5e4 d1d4 f8c8 c5d6 f6d6 d4d6 c8d8 d6d8 a8d8 c1e3 a7a6 a1c1 f7f6 b2b3 h7h5 g1h2 g8h7 c1c4 e4b1 c4a4 d8d6 a4a5 h7g6 a5a4 d6e6 h2g3 e6c6 a4a5 b1d3 g3f3 c6e6 a5c5 d3e4 f3g3 e6c6 c5a5 e4d3 g3f3 c6e6 b3b4 e6e5 a5e5 f6e5 g2g3 g6f6 h3h4 f6e6 a2a3 e6d5 e3b6 d5c6 f3e3 d3f5 b6c5 g7g6 e3d2 a6a5 a3a4 f5d7 d2c3 c6d5 c3b3 a5b4 c5e3 d5c6 b3b4 d7h3 e3d2 c6d5 d2h6 h3f5 b4b3 f5d7 h6e3 d7c8 e3g5 c8d7 b3a3 d7c8 a3b4 c8f5 b4c3 f5d7 c3b3 d7c8 b3b4 c8b7 g5e3 b7c8 e3d2 c8b7 d2e1 b7c8 b4b3 c8d7 e1b4 d7c8 b3a3 c8f5 b4e7 f5c8 a3b4 c8h3 e7g5 h3c8 b4b3 c8b7 g5e3 b7a6 b3b4 a6c8 e3d2 c8b7 b4c3 b7c6 c3b3 c6d7 d2g5 d7g4 b3b4 g4h3 g5h6 h3c8 h6e3 c8h3 e3a7 h3c8 a7c5 c8b7 c5e7 b7c8 b4c3 c8d7 c3b3 d7g4 e7f8 g4d1 b3b4 d1g4 b4b3 g4d1 b3a3 d1e2 a3b4 e2g4 a4a5 g4e2 f8c5 e2a6 c5e3 a6d3 e3g5 d3a6 b4c3 d5e4 g5d2 a6e2 d2g5 e2f1 g5e3 f1e2 e3b6 e2f1 b6c7 e4d5 c3b4 f1e2 b4b3 e2d3 b3b4 d3e2 c7d8 e2a6 d8b6 a6e2 b4c3 d5e4 b6e3 e2a6 c3d2 a6c4 d2e1 c4b5 e3d2 b5a6 d2c3 a6b5 c3b4 e4d4 b4d2 d4e4 d2g5 b5a6 g5d2 a6c4 d2c3 c4b5 c3b4 e4f3 b4d2 b5a6 d2c3 f3e4 c3a1 a6d3 e1d2 d3f1 a1b2 f1a6 d2c3 e4d5 b2c1 a6f1 c1e3 f1b5 c3b4 b5a6 e3b6 a6e2 b4b3
+Warning; Bestmove does not match beginning of last PV - move d3f1 from Hobbes
+Info; info depth 43 seldepth 81 score cp -2 wdl 3 993 4 nodes 286272876 time 32938 nps 8691000 hashfull 847 pv d3a6 c7d8 d5e4 d8f6 a6f1 f6g7 e4d5 c3b4 d5d6 g7f8 d6d5 f8h6 d5d6 h6g5 d6c6 f2f3 f1e2 g3g4 e2f3 g4h5 g6h5 g5f6 f3e2 f6e5
+Position; startpos
+Moves; d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 e7c5 e3e4 b8c6 b1c3 e6e5 f1d1 c6d4 f3d4 e5d4 h2h3 d8e8 c3d5 f6d5 c4d5 e8e7 e2b5 c8e6 b5b7 e7f6 b7c7 e6d5 c7c5 d5e4 d1d4 f8c8 c5d6 f6d6 d4d6 c8d8 d6d8 a8d8 c1e3 a7a6 a1c1 f7f6 b2b3 h7h5 g1h2 g8h7 c1c4 e4b1 c4a4 d8d6 a4a5 h7g6 a5a4 d6e6 h2g3 e6c6 a4a5 b1d3 g3f3 c6e6 a5c5 d3e4 f3g3 e6c6 c5a5 e4d3 g3f3 c6e6 b3b4 e6e5 a5e5 f6e5 g2g3 g6f6 h3h4 f6e6 a2a3 e6d5 e3b6 d5c6 f3e3 d3f5 b6c5 g7g6 e3d2 a6a5 a3a4 f5d7 d2c3 c6d5 c3b3 a5b4 c5e3 d5c6 b3b4 d7h3 e3d2 c6d5 d2h6 h3f5 b4b3 f5d7 h6e3 d7c8 e3g5 c8d7 b3a3 d7c8 a3b4 c8f5 b4c3 f5d7 c3b3 d7c8 b3b4 c8b7 g5e3 b7c8 e3d2 c8b7 d2e1 b7c8 b4b3 c8d7 e1b4 d7c8 b3a3 c8f5 b4e7 f5c8 a3b4 c8h3 e7g5 h3c8 b4b3 c8b7 g5e3 b7a6 b3b4 a6c8 e3d2 c8b7 b4c3 b7c6 c3b3 c6d7 d2g5 d7g4 b3b4 g4h3 g5h6 h3c8 h6e3 c8h3 e3a7 h3c8 a7c5 c8b7 c5e7 b7c8 b4c3 c8d7 c3b3 d7g4 e7f8 g4d1 b3b4 d1g4 b4b3 g4d1 b3a3 d1e2 a3b4 e2g4 a4a5 g4e2 f8c5 e2a6 c5e3 a6d3 e3g5 d3a6 b4c3 d5e4 g5d2 a6e2 d2g5 e2f1 g5e3 f1e2 e3b6 e2f1 b6c7 e4d5 c3b4 f1e2 b4b3 e2d3 b3b4 d3e2 c7d8 e2a6 d8b6 a6e2 b4c3 d5e4 b6e3 e2a6 c3d2 a6c4 d2e1 c4b5 e3d2 b5a6 d2c3 a6b5 c3b4 e4d4 b4d2 d4e4 d2g5 b5a6 g5d2 a6c4 d2c3 c4b5 c3b4 e4f3 b4d2 b5a6 d2c3 f3e4 c3a1 a6d3 e1d2 d3f1 a1b2 f1a6 d2c3 e4d5 b2c1 a6f1 c1e3 f1b5 c3b4 b5a6 e3b6 a6e2 b4b3 e2a6 b6c7 a6d3 b3c3
+Finished game 3 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of Trinity vs Hobbes (40/300, 4t, 1024MB, 8moves_v3.pgn):
+Elo: -88.74 +/- 136.27, nElo: -245.67 +/- 340.48
+LOS: 7.86 %, DrawRatio: 50.00 %, PairsRatio: 0.00
+Games: 4, Wins: 0, Losses: 1, Draws: 3, Points: 1.5 (37.50 %)
+Ptnml(0-2): [0, 1, 1, 0, 0], WL/DD Ratio: 0.00
+--------------------------------------------------
+Finished match
+Total Time: 00:45:32 (hours:minutes:seconds)
+
+Saved in trinity-results: test-results/calibration-2026-12-20_00-27-main-t4v4.txt, games/calibration-2026-12-20_00-27-main-t4v4-losses.pgn
+
+==================================================================
+CALIBRATION RESULT for 'main-t4v4' (bench 948275)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (2 games at a time), tc 40/300, Trinity on 4 thread(s), opponents on 4 thread(s), hash 256 MB a thread
+Processor use: Trinity kept 4.0 cores busy when started alone with Threads=4
+vs akimbo 1.0.0 (CCRL 3474): Elo difference 0 +/- 0 -> Trinity about 3474
+   Games: 4, Wins: 0, Losses: 0, Draws: 4, Points: 2.0 (50.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: akimbo has no SyzygyPath option
+   Processor use: akimbo kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.8 cores busy over 1402 seconds of thought; akimbo kept 4.0 cores busy over 1880 seconds of thought
+vs Patricia 5.1 (CCRL 3488): Elo difference +89 +/- 136 -> Trinity about 3577
+   Games: 4, Wins: 1, Losses: 0, Draws: 3, Points: 2.5 (62.50 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+   Processor use: Patricia kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.9 cores busy over 1146 seconds of thought; Patricia kept 4.0 cores busy over 1340 seconds of thought
+vs Bread 4.0.0 (CCRL 3522): Elo difference +89 +/- 136 -> Trinity about 3611
+   Games: 4, Wins: 1, Losses: 0, Draws: 3, Points: 2.5 (62.50 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+   Processor use: Bread kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.7 cores busy over 1646 seconds of thought; Bread kept 2.6 cores busy over 1481 seconds of thought
+vs Prune 4.0.1 (CCRL 3543): Elo difference 0 +/- 0 -> Trinity about 3543
+   Games: 4, Wins: 0, Losses: 0, Draws: 4, Points: 2.0 (50.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+   Processor use: Prune kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.8 cores busy over 1655 seconds of thought; Prune kept 4.0 cores busy over 1628 seconds of thought
+vs Hobbes 4.0 (CCRL 3612): Elo difference -89 +/- 136 -> Trinity about 3523
+   Games: 4, Wins: 0, Losses: 1, Draws: 3, Points: 1.5 (37.50 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: Hobbes has no SyzygyPath option
+   Processor use: Hobbes kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.8 cores busy over 2444 seconds of thought; Hobbes kept 4.0 cores busy over 2453 seconds of thought
+RATING AGAINST THIS POOL (Trinity on 4 thread(s), opponents on 4): about 3570 (statistical +/- 79). Not a CCRL figure: compare it with a 1-thread run of the same night.
+Duration: 2.7 hours. Logs: sprt\results\2026-12-20_00-27_calibration_*
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-CALIBRATION.txt)
+(Normal sleep settings are active again.)
+warning: in the working copy of 'games/calibration-2026-12-20_00-27-main-t4v4-losses.pgn', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
