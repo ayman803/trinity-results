@@ -669,3 +669,4 @@
 2026-12-20 21:59 DONE 2026-12-20-01 after 272 min (approved commit 72b0a47d6d)
 2026-12-20 21:59 STARTED 2026-12-20-02: scripts/calibrate.ps1 -Ref net-wide-main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 72b0a47d6d)
 2026-12-21 02:46 DONE 2026-12-20-02 after 287 min (approved commit 72b0a47d6d)
+2026-12-21 02:47 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 21:00)
