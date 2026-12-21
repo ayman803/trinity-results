@@ -1,0 +1,85 @@
+Warning; Bestmove does not match beginning of last PV - move a7a5 from Hobbes
+Info; info depth 31 seldepth 63 score cp 0 wdl 50 900 50 nodes 63184813 time 30336 nps 2082000 hashfull 398 pv h7h6 d1c2 c5d4 c3d4 f6e5 f4e5 c6d4 e2d4 d7e5 c2b3 e5f3 d4f3 b6d6 c1d2 a7a5 d2c3 a5a4 b3b5 e6e5 c3e5 d6b4 b5b4 e7b4 e1f2
+Position; startpos
+Moves; e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7 f2f4 c7c5 c2c3 b8c6 d2f3 d8b6 g1e2 f8e7 h2h4 f7f6 h1h3 e8g8 h4h5
+Finished game 1 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Started game 3 of 4 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 2 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 4 of 4 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Warning; Bestmove does not match beginning of last PV - move e1d3 from Hobbes
+Info; info depth 35 seldepth 62 score cp 10 wdl 20 972 8 nodes 57416930 time 19489 nps 2946000 hashfull 712 pv d4c5 c8c5 e1c2 g6c2 c1c2 e8e7 g1c1 g7g5 g2g3 c5a5 c2d2 b6b5 d2d4 h8a8 a4b5 a5b5 d4a4 a8c8 b3b4 b5b7 g3f2 b7c7 b4b5 c7c3
+Position; startpos
+Moves; e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1d2 e7e6 d2b3 b8d7 c1e3 a8c8 g1f3 g8e7 h2h3 f5g6 g2g4 d8c7 c2c3 h7h5 h1g1 h5g4 h3g4 d7b6 b3c5 b6c4 e3c1 b7b6 c5d3 c6c5 b2b3 c4a5 d3f4 g6e4 f1b5 e7c6 c1e3 c5d4 f3d4 h8h2 f2f3 a7a6 b5a6 c6d4 e3d4 a5c6 a6b5 e4c2 d1c1 f8e7 f4g2 c2d3 b5c6 c7c6 c1f4 h2h3 e1f2 d3e4 g2e1 e4g6 a2a4 e7c5 f2g2 c5d4 f4d4 h3h8 a1c1 c6c5
+Warning; Bestmove does not match beginning of last PV - move d1d6 from Hobbes
+Info; info depth 30 seldepth 68 score cp 12 wdl 20 973 7 nodes 18600828 time 5642 nps 3296000 hashfull 746 pv g5f4 b4b2 d1d6 c4c3 f4e3 c3c2 d6b6 b2a2 f2e4 g6e4 e3e4 a2d5 e4d5 e6d5 b6b2 e8e7 b2c2 c8c2 c1c2 h8a8 c2a2 a8a5 f3f4 e7e6
+Position; startpos
+Moves; e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1d2 e7e6 d2b3 b8d7 c1e3 a8c8 g1f3 g8e7 h2h3 f5g6 g2g4 d8c7 c2c3 h7h5 h1g1 h5g4 h3g4 d7b6 b3c5 b6c4 e3c1 b7b6 c5d3 c6c5 b2b3 c4a5 d3f4 g6e4 f1b5 e7c6 c1e3 c5d4 f3d4 h8h2 f2f3 a7a6 b5a6 c6d4 e3d4 a5c6 a6b5 e4c2 d1c1 f8e7 f4g2 c2d3 b5c6 c7c6 c1f4 h2h3 e1f2 d3e4 g2e1 e4g6 a2a4 e7c5 f2g2 c5d4 f4d4 h3h8 a1c1 c6c5 e1d3 c5a3 d3f2 a3b3 c3c4 b3b4 g1d1 e8e7 d4e3 d5c4 e3g5 e7e8
+Warning; Bestmove does not match beginning of last PV - move a4a5 from Hobbes
+Info; info depth 39 seldepth 102 score cp 13 wdl 13 983 4 nodes 214577483 time 59339 nps 3616000 hashfull 816 pv f4e5 e8d7 a4a5 h6h8 f3f4 g6d3 f4f5 h8d8 e5g7 d7d6 a5b6 c6b6 g7c3 d3e4 g2f2 b6b1 c3d4 d6e7 f5f6 e7e8 d4a4 d8d7 c1c2 e4c2
+Position; startpos
+Moves; e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1d2 e7e6 d2b3 b8d7 c1e3 a8c8 g1f3 g8e7 h2h3 f5g6 g2g4 d8c7 c2c3 h7h5 h1g1 h5g4 h3g4 d7b6 b3c5 b6c4 e3c1 b7b6 c5d3 c6c5 b2b3 c4a5 d3f4 g6e4 f1b5 e7c6 c1e3 c5d4 f3d4 h8h2 f2f3 a7a6 b5a6 c6d4 e3d4 a5c6 a6b5 e4c2 d1c1 f8e7 f4g2 c2d3 b5c6 c7c6 c1f4 h2h3 e1f2 d3e4 g2e1 e4g6 a2a4 e7c5 f2g2 c5d4 f4d4 h3h8 a1c1 c6c5 e1d3 c5a3 d3f2 a3b3 c3c4 b3b4 g1d1 e8e7 d4e3 d5c4 e3g5 e7e8 d1d6 b4c5 f2d1 h8h6 g5f4 c5a5 d1b2 c4c3 b2c4 a5b4 d6c6 c8c6 c4d6 b4d6 e5d6 c3c2
+Warning; Bestmove does not match beginning of last PV - move f4e5 from Hobbes
+Info; info depth 41 seldepth 77 score cp 11 wdl 11 985 4 nodes 170752064 time 42409 nps 4026000 hashfull 810 pv f4d4 e8d7 d4g7 h6h7 g7a1 c6d6 a1a5 d6d5 a5a4 d7e7 a4b4 e7e8 c1e1 d5d8 f3f4 h7g7 e1h1 g7h7 h1a1 f7f5 b4e1 e8f8 e1c3 h7d7
+Position; startpos
+Moves; e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1d2 e7e6 d2b3 b8d7 c1e3 a8c8 g1f3 g8e7 h2h3 f5g6 g2g4 d8c7 c2c3 h7h5 h1g1 h5g4 h3g4 d7b6 b3c5 b6c4 e3c1 b7b6 c5d3 c6c5 b2b3 c4a5 d3f4 g6e4 f1b5 e7c6 c1e3 c5d4 f3d4 h8h2 f2f3 a7a6 b5a6 c6d4 e3d4 a5c6 a6b5 e4c2 d1c1 f8e7 f4g2 c2d3 b5c6 c7c6 c1f4 h2h3 e1f2 d3e4 g2e1 e4g6 a2a4 e7c5 f2g2 c5d4 f4d4 h3h8 a1c1 c6c5 e1d3 c5a3 d3f2 a3b3 c3c4 b3b4 g1d1 e8e7 d4e3 d5c4 e3g5 e7e8 d1d6 b4c5 f2d1 h8h6 g5f4 c5a5 d1b2 c4c3 b2c4 a5b4 d6c6 c8c6 c4d6 b4d6 e5d6 c3c2 a4a5 b6a5
+Finished game 3 (Trinity vs Hobbes): 0-1 {Black wins by adjudication}
+Finished game 4 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of Trinity vs Hobbes (40/300, 4t, 1024MB, 8moves_v3.pgn):
+Elo: -190.85 +/- 0.00, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 4, Wins: 0, Losses: 2, Draws: 2, Points: 1.0 (25.00 %)
+Ptnml(0-2): [0, 2, 0, 0, 0], WL/DD Ratio: -nan
+--------------------------------------------------
+Finished match
+Total Time: 00:30:26 (hours:minutes:seconds)
+
+Saved in trinity-results: test-results/calibration-2026-12-21_12-09-main-t4v4.txt, games/calibration-2026-12-21_12-09-main-t4v4-losses.pgn
+
+==================================================================
+CALIBRATION RESULT for 'main-t4v4' (bench 948275)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (2 games at a time), tc 40/300, Trinity on 4 thread(s), opponents on 4 thread(s), hash 256 MB a thread
+Processor use: Trinity kept 4.0 cores busy when started alone with Threads=4
+vs akimbo 1.0.0 (CCRL 3474): Elo difference +89 +/- 136 -> Trinity about 3563
+   Games: 4, Wins: 1, Losses: 0, Draws: 3, Points: 2.5 (62.50 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: akimbo has no SyzygyPath option
+   Processor use: akimbo kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.5 cores busy over 1366 seconds of thought; akimbo kept 4.0 cores busy over 1634 seconds of thought
+vs Patricia 5.1 (CCRL 3488): Elo difference +191 +/- 0 -> Trinity about 3679
+   Games: 4, Wins: 2, Losses: 0, Draws: 2, Points: 3.0 (75.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+   Processor use: Patricia kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 4.0 cores busy over 1182 seconds of thought; Patricia kept 4.0 cores busy over 1698 seconds of thought
+vs Bread 4.0.0 (CCRL 3522): Elo difference 0 +/- 0 -> Trinity about 3522
+   Games: 4, Wins: 0, Losses: 0, Draws: 4, Points: 2.0 (50.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+   Processor use: Bread kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.7 cores busy over 1757 seconds of thought; Bread kept 2.7 cores busy over 1607 seconds of thought
+vs Prune 4.0.1 (CCRL 3543): Elo difference +89 +/- 136 -> Trinity about 3632
+   Games: 4, Wins: 1, Losses: 0, Draws: 3, Points: 2.5 (62.50 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: no engine lacked an option it was given
+   Processor use: Prune kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 4.0 cores busy over 914 seconds of thought; Prune kept 4.0 cores busy over 910 seconds of thought
+vs Hobbes 4.0 (CCRL 3612): Elo difference -191 +/- 0 -> Trinity about 3421
+   Games: 4, Wins: 0, Losses: 2, Draws: 2, Points: 1.0 (25.00 %)
+   Crashes or hangs (either side): 0; illegal moves: 0
+   Match program: Hobbes has no SyzygyPath option
+   Processor use: Hobbes kept 4.0 cores busy when started alone with Threads=4
+   Processor use in the match: Trinity kept 3.8 cores busy over 1689 seconds of thought; Hobbes kept 4.0 cores busy over 1823 seconds of thought
+RATING AGAINST THIS POOL (Trinity on 4 thread(s), opponents on 4): about 3597 (statistical +/- 96). Not a CCRL figure: compare it with a 1-thread run of the same night.
+Duration: 2.2 hours. Logs: sprt\results\2026-12-21_12-09_calibration_*
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-CALIBRATION.txt)
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD f1e6e09)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-main)
+    Finished `release` profile [optimized] target(s) in 7.10s
+warning: in the working copy of 'games/calibration-2026-12-21_12-09-main-t4v4-losses.pgn', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
