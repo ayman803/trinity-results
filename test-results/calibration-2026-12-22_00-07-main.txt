@@ -1,0 +1,15 @@
+CALIBRATION RESULT for 'main' (bench 948275)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time), tc 40/300, 1 thread each
+vs akimbo 1.0.0 (CCRL 3474): Elo difference +124 +/- 45 -> Trinity about 3599
+   Games: 32, Wins: 11, Losses: 0, Draws: 21, Points: 21.5 (67.19 %)
+vs Patricia 5.1 (CCRL 3488): Elo difference +77 +/- 64 -> Trinity about 3565
+   Games: 32, Wins: 9, Losses: 2, Draws: 21, Points: 19.5 (60.94 %)
+vs Bread 4.0.0 (CCRL 3522): Elo difference 0 +/- 43 -> Trinity about 3522
+   Games: 32, Wins: 2, Losses: 2, Draws: 28, Points: 16.0 (50.00 %)
+vs Prune 4.0.1 (CCRL 3543): Elo difference -11 +/- 48 -> Trinity about 3532
+   Games: 32, Wins: 2, Losses: 3, Draws: 27, Points: 15.5 (48.44 %)
+vs Hobbes 4.0 (CCRL 3612): Elo difference -100 +/- 46 -> Trinity about 3512
+   Games: 32, Wins: 0, Losses: 9, Draws: 23, Points: 11.5 (35.94 %)
+ESTIMATED CCRL RATING (1 CPU): about 3544 (statistical +/- 21; real uncertainty about +/- 50-100)
+Top-100 line: 3455 (#100 on the CCRL 40/15 list of 9 October 2026). Difference: +89 Elo
+Duration: 4.1 hours. Logs: sprt\results\2026-12-22_00-07_calibration_*
