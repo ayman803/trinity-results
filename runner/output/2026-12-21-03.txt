@@ -1,0 +1,80 @@
+Started game 22 of 32 (Bread vs Trinity)
+Finished game 9 (Trinity vs Bread): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 23 of 32 (Trinity vs Bread)
+Finished game 11 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
+Started game 24 of 32 (Bread vs Trinity)
+Finished game 8 (Bread vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 25 of 32 (Trinity vs Bread)
+Finished game 13 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
+Started game 26 of 32 (Bread vs Trinity)
+Finished game 16 (Bread vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 27 of 32 (Trinity vs Bread)
+Finished game 12 (Bread vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 28 of 32 (Bread vs Trinity)
+Finished game 5 (Trinity vs Bread): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 29 of 32 (Trinity vs Bread)
+Warning; Bestmove does not match beginning of last PV - move d8e8 from Bread
+Info; info depth 18 seldepth 35 score cp 18 nodes 4763648 nps 706039 tbhits 0 time 6747 hashfull 738 pv d8d7 b2b4 c8d8 c2e2 e6f7 e2f3 c7b8 f3e2 b8c7 e2f3 c7b8 f3e2 b8c7
+Position; startpos
+Moves; c2c4 g8f6 b1c3 e7e5 g1f3 b8c6 a2a3 g7g6 g2g3 f8g7 f1g2 e8g8 e1g1 d7d6 h2h3 c6d4 d2d3 d4f3 e2f3 c7c6 f3f4 c8e6 f1e1 d8d7 g1h2 h7h6 f4e5 d6e5 c1e3 f8d8 d1b3 d7c7 a1d1 f6h5 b3c2 f7f5 e3c1 a8c8 c3a4 b7b6 h2g1
+Finished game 15 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
+Started game 30 of 32 (Bread vs Trinity)
+Finished game 20 (Bread vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 31 of 32 (Trinity vs Bread)
+Finished game 28 (Bread vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 32 of 32 (Bread vs Trinity)
+Finished game 24 (Bread vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Warning; Bestmove does not match beginning of last PV - move a1b1 from Bread
+Info; info depth 18 seldepth 36 score cp 114 nodes 5351424 nps 795632 tbhits 0 time 6726 hashfull 589 pv a1e1 h5g6 c2d1 e7d6 d2g5 a8c8 f3h4 d6e7 g5d2 g6h5 d3e2 f6d5 e2h5 d5c3 d2c3 e7h4 g2g3 h4e7 h5g4
+Position; startpos
+Moves; d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 f2f3 d7d5 a2a3 b4e7 e2e4 d5e4 f3e4 e6e5 d4d5 e7c5 g1f3 c8g4 c1g5 b8d7 d1c2 c5e7 g5d2 c7c6 f1d3 e8g8 e1g1 a7a5 g1h1 g4h5
+Warning; Bestmove does not match beginning of last PV - move b7b6 from Bread
+Info; info depth 19 seldepth 37 score cp -56 nodes 4988928 nps 746845 tbhits 0 time 6680 hashfull 620 pv f8b8 a4c5 d7c5 h1e1 b7b5 c4b5 c5d3 d1d3 b8b5 b1a2 a8b8 b2b3 b5a5 c2b2
+Position; startpos
+Moves; d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 f2f3 d7d5 a2a3 b4e7 e2e4 d5e4 f3e4 e6e5 d4d5 e7c5 g1f3 c8g4 h2h3 g4h5 c1g5 h7h6 g5h4 b8d7 d1c2 e8g8 e1c1 h5g6 c1b1 a7a6 f1d3 d8e7 c3a4
+Finished game 18 (Bread vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 23 (Trinity vs Bread): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 17 (Trinity vs Bread): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 19 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
+Finished game 29 (Trinity vs Bread): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 21 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
+Finished game 25 (Trinity vs Bread): 1-0 {White wins by adjudication}
+Finished game 22 (Bread vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 31 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
+Finished game 27 (Trinity vs Bread): 1/2-1/2 {Draw by adjudication}
+Finished game 32 (Bread vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 26 (Bread vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 30 (Bread vs Trinity): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of Trinity vs Bread (40/300, 1t, 256MB, 8moves_v3.pgn):
+Elo: 32.67 +/- 33.63, nElo: 118.02 +/- 120.38
+LOS: 97.27 %, DrawRatio: 81.25 %, PairsRatio: inf
+Games: 32, Wins: 3, Losses: 0, Draws: 29, Points: 17.5 (54.69 %)
+Ptnml(0-2): [0, 0, 13, 3, 0], WL/DD Ratio: 0.00
+--------------------------------------------------
+Finished match
+Total Time: 00:49:45 (hours:minutes:seconds)
+
+
+==> Trinity vs Prune 4.0.1 (CCRL 3543)
+Indexing opening suite...
+Started game 1 of 32 (Trinity vs Prune)
+Started game 2 of 32 (Prune vs Trinity)
+Started game 3 of 32 (Trinity vs Prune)
+Started game 4 of 32 (Prune vs Trinity)
+Started game 5 of 32 (Trinity vs Prune)
+Started game 6 of 32 (Prune vs Trinity)
+Started game 7 of 32 (Trinity vs Prune)
+Started game 8 of 32 (Prune vs Trinity)
+Started game 9 of 32 (Trinity vs Prune)
+Started game 10 of 32 (Prune vs Trinity)
+Started game 11 of 32 (Trinity vs Prune)
+Started game 12 of 32 (Prune vs Trinity)
+Started game 13 of 32 (Trinity vs Prune)
+Started game 14 of 32 (Prune vs Trinity)
+Finished game 8 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 15 of 32 (Trinity vs Prune)
+Finished game 14 (Prune vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 16 of 32 (Prune vs Trinity)
+Game 4 stalled / disconnected and no recover option set for engine, stopping tournament.
+Finished game 4 (Prune vs Trinity): 0-1 {White disconnects}
