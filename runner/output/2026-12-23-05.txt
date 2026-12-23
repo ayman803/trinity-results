@@ -1,0 +1,29 @@
+Free disk space on C:\: 96 GB
+WARNING: less than 120 GB free. Training data needs 32 GB per billion positions plus about 52 GB while it is shuffled (the 4-billion big network: about 180 GB).
+Free some space (for example empty the Recycle Bin, or delete old files in Downloads) before long runs.
+
+==> Building origin/net-wide-bundle (34f3279ae7, for x86-64-v3)
+HEAD is now at 34f3279 net-wide-main: today's engine with the 2048-neuron network of 4 December (the slow-clock test Ayman approved on 15 December)
+
+==> Building origin/net-wide-bundle (34f3279ae7, for x86-64-v2)
+HEAD is now at 34f3279 net-wide-main: today's engine with the 2048-neuron network of 4 December (the slow-clock test Ayman approved on 15 December)
+
+==> Building origin/net-wide-bundle (34f3279ae7)
+HEAD is now at 34f3279 net-wide-main: today's engine with the 2048-neuron network of 4 December (the slow-clock test Ayman approved on 15 December)
+(Sleep is blocked while this runs; normal sleep resumes automatically when finished.)
+
+==> Speed check: 3 builds, 12 positions, 8 s each, Hash 256 MB (about 5 minutes)
+Position 1 of 12 done.
+Position 2 of 12 done.
+Position 3 of 12 done.
+Position 4 of 12 done.
+Position 5 of 12 done.
+Preparing worktree (detached HEAD 34f3279)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-net-wide-bundle)
+    Finished `release` profile [optimized] target(s) in 7.64s
+Preparing worktree (detached HEAD 34f3279)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-net-wide-bundle)
+    Finished `release` profile [optimized] target(s) in 5.14s
+Preparing worktree (detached HEAD 34f3279)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-net-wide-bundle)
+    Finished `release` profile [optimized] target(s) in 5.07s
