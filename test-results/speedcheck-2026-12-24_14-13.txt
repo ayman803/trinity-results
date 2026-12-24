@@ -1,0 +1,6 @@
+SPEED CHECK of 'x-wide-shared' (bench 944902) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+UNDER LOAD: 14 engines busy at once of 20 processor threads (the timed one and 13 copies of this PC's own build searching the same position, Hash 256 MB each)
+x-wide-shared, AVX2 file (x86-64-v3): 701,827 nps (645,136 to 778,432), 100% of the AVX2 file; median depth 22, hash used 81 per mille
+x-wide-shared, older processors (x86-64-v2): 459,329 nps (434,786 to 508,239), 65% of the AVX2 file; median depth 20, hash used 52 per mille
+x-wide-shared, this PC's own build: 779,826 nps (724,287 to 864,661), 111% of the AVX2 file; median depth 22, hash used 84 per mille
