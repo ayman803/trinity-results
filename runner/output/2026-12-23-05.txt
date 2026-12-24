@@ -1,15 +1,9 @@
-Free disk space on C:\: 96 GB
+Free disk space on C:\: 95 GB
 WARNING: less than 120 GB free. Training data needs 32 GB per billion positions plus about 52 GB while it is shuffled (the 4-billion big network: about 180 GB).
 Free some space (for example empty the Recycle Bin, or delete old files in Downloads) before long runs.
-
-==> Building origin/net-wide-bundle (34f3279ae7, for x86-64-v3)
-HEAD is now at 34f3279 net-wide-main: today's engine with the 2048-neuron network of 4 December (the slow-clock test Ayman approved on 15 December)
-
-==> Building origin/net-wide-bundle (34f3279ae7, for x86-64-v2)
-HEAD is now at 34f3279 net-wide-main: today's engine with the 2048-neuron network of 4 December (the slow-clock test Ayman approved on 15 December)
-
-==> Building origin/net-wide-bundle (34f3279ae7)
-HEAD is now at 34f3279 net-wide-main: today's engine with the 2048-neuron network of 4 December (the slow-clock test Ayman approved on 15 December)
+Using cached build of origin/net-wide-bundle (34f3279ae7).
+Using cached build of origin/net-wide-bundle (34f3279ae7).
+Using cached build of origin/net-wide-bundle (34f3279ae7).
 (Sleep is blocked while this runs; normal sleep resumes automatically when finished.)
 
 ==> Speed check: 3 builds, 12 positions, 8 s each, Hash 256 MB (about 5 minutes)
@@ -18,12 +12,22 @@ Position 2 of 12 done.
 Position 3 of 12 done.
 Position 4 of 12 done.
 Position 5 of 12 done.
-Preparing worktree (detached HEAD 34f3279)
-   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-net-wide-bundle)
-    Finished `release` profile [optimized] target(s) in 7.64s
-Preparing worktree (detached HEAD 34f3279)
-   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-net-wide-bundle)
-    Finished `release` profile [optimized] target(s) in 5.14s
-Preparing worktree (detached HEAD 34f3279)
-   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-net-wide-bundle)
-    Finished `release` profile [optimized] target(s) in 5.07s
+Position 6 of 12 done.
+Position 7 of 12 done.
+Position 8 of 12 done.
+Position 9 of 12 done.
+Position 10 of 12 done.
+Position 11 of 12 done.
+Position 12 of 12 done.
+Saved in trinity-results: test-results/speedcheck-2026-12-23_17-13.txt
+
+==================================================================
+SPEED CHECK of 'net-wide-bundle' (bench 944902) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+net-wide-bundle, AVX2 file (x86-64-v3): 1,402,185 nps (1,311,033 to 1,459,123), 100% of the AVX2 file; median depth 24, hash used 146 per mille
+net-wide-bundle, older processors (x86-64-v2): 872,154 nps (829,626 to 928,963), 62% of the AVX2 file; median depth 23, hash used 106 per mille
+net-wide-bundle, this PC's own build: 1,415,780 nps (1,308,411 to 1,515,930), 101% of the AVX2 file; median depth 24, hash used 146 per mille
+==================================================================
+Copy the lines above and paste them to Claude (also saved in sprt\results\LATEST-SPEEDCHECK.txt).
+(Normal sleep settings are active again.)
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
