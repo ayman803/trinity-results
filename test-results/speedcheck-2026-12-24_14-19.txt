@@ -1,0 +1,6 @@
+SPEED CHECK of 'shared-net' (bench 945755) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+Alone: no other engine was searching beside the timed one
+shared-net, AVX2 file (x86-64-v3): 2,194,276 nps (2,106,520 to 2,322,923), 100% of the AVX2 file; median depth 26, hash used 248 per mille
+shared-net, older processors (x86-64-v2): 1,490,978 nps (1,407,457 to 1,561,548), 68% of the AVX2 file; median depth 24, hash used 180 per mille
+shared-net, this PC's own build: 2,200,564 nps (2,082,237 to 2,334,674), 100% of the AVX2 file; median depth 26, hash used 248 per mille
