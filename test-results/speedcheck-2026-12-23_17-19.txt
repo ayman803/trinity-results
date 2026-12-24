@@ -1,0 +1,5 @@
+SPEED CHECK of 'x-wide-onebyte' (bench 927573) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+x-wide-onebyte, AVX2 file (x86-64-v3): 1,614,223 nps (1,542,261 to 1,738,873), 100% of the AVX2 file; median depth 24, hash used 178 per mille
+x-wide-onebyte, older processors (x86-64-v2): 946,850 nps (927,133 to 1,038,017), 59% of the AVX2 file; median depth 22, hash used 100 per mille
+x-wide-onebyte, this PC's own build: 1,605,500 nps (1,551,941 to 1,732,067), 99% of the AVX2 file; median depth 24, hash used 178 per mille
