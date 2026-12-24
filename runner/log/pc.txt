@@ -751,3 +751,4 @@
 2026-12-24 14:07 DONE 2026-12-24-31 after 6 min (approved commit 054691bac2)
 2026-12-24 14:07 STARTED 2026-12-24-32: scripts/speedcheck.ps1 -Ref x-wide-shared -Copies 14 -NoUpdate (approved commit 054691bac2)
 2026-12-24 14:13 DONE 2026-12-24-32 after 6 min (approved commit 054691bac2)
+2026-12-24 14:14 STARTED 2026-12-24-33: scripts/speedcheck.ps1 -Ref shared-net -NoUpdate (approved commit 054691bac2)
