@@ -704,3 +704,4 @@
 2026-12-23 17:26 STARTED 2026-12-23-08: tools/net/kb16.ps1 -Hidden 2048 -KingBuckets 8 -Branch net-wide-clip -Tag wideclip -L0Clip 0.249 -DryRun (approved commit a5d697a4df)
 2026-12-23 17:26 FAILED (exit code 1) 2026-12-23-08 after 1 min (approved commit a5d697a4df)
 2026-12-23 17:27 STARTED 2026-12-23-01: scripts/calibrate.ps1 -Ref net-wide-main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit a5d697a4df)
+2026-12-23 21:46 DONE 2026-12-23-01 after 259 min (approved commit a5d697a4df)
