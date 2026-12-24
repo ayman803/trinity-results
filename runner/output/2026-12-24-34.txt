@@ -1,0 +1,51 @@
+Free disk space on C:\: 94 GB
+WARNING: less than 120 GB free. Training data needs 32 GB per billion positions plus about 52 GB while it is shuffled (the 4-billion big network: about 180 GB).
+Free some space (for example empty the Recycle Bin, or delete old files in Downloads) before long runs.
+
+==> Building origin/main (f42a38ca18, for x86-64-v3)
+HEAD is now at f42a38c shared-net: +19% on the PC with 14 at once, +2.7% on GitHub; the game test's forecast logged before it starts
+
+==> Building origin/main (f42a38ca18, for x86-64-v2)
+HEAD is now at f42a38c shared-net: +19% on the PC with 14 at once, +2.7% on GitHub; the game test's forecast logged before it starts
+
+==> Building origin/main (f42a38ca18)
+HEAD is now at f42a38c shared-net: +19% on the PC with 14 at once, +2.7% on GitHub; the game test's forecast logged before it starts
+(Sleep is blocked while this runs; normal sleep resumes automatically when finished.)
+
+==> Speed check: 3 builds, 12 positions, 8 s each, Hash 256 MB (about 5 minutes)
+
+==> Load: 13 copies of this PC's own build search beside the timed engine (14 busy at once of 20 processor threads)
+Position 1 of 12 done.
+Position 2 of 12 done.
+Position 3 of 12 done.
+Position 4 of 12 done.
+Position 5 of 12 done.
+Position 6 of 12 done.
+Position 7 of 12 done.
+Position 8 of 12 done.
+Position 9 of 12 done.
+Position 10 of 12 done.
+Position 11 of 12 done.
+Position 12 of 12 done.
+Saved in trinity-results: test-results/speedcheck-2026-12-24_14-25.txt
+
+==================================================================
+SPEED CHECK of 'main' (bench 945755) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+UNDER LOAD: 14 engines busy at once of 20 processor threads (the timed one and 13 copies of this PC's own build searching the same position, Hash 256 MB each)
+main, AVX2 file (x86-64-v3): 997,432 nps (939,163 to 1,126,218), 100% of the AVX2 file; median depth 23, hash used 119 per mille
+main, older processors (x86-64-v2): 692,359 nps (643,462 to 801,902), 69% of the AVX2 file; median depth 21, hash used 70 per mille
+main, this PC's own build: 1,089,215 nps (923,271 to 1,208,364), 109% of the AVX2 file; median depth 23, hash used 132 per mille
+==================================================================
+Copy the lines above and paste them to Claude (also saved in sprt\results\LATEST-SPEEDCHECK.txt).
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD f42a38c)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-main)
+    Finished `release` profile [optimized] target(s) in 4.37s
+Preparing worktree (detached HEAD f42a38c)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-main)
+    Finished `release` profile [optimized] target(s) in 4.37s
+Preparing worktree (detached HEAD f42a38c)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-main)
+    Finished `release` profile [optimized] target(s) in 4.41s
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
