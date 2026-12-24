@@ -1,0 +1,44 @@
+Free disk space on C:\: 95 GB
+WARNING: less than 120 GB free. Training data needs 32 GB per billion positions plus about 52 GB while it is shuffled (the 4-billion big network: about 180 GB).
+Free some space (for example empty the Recycle Bin, or delete old files in Downloads) before long runs.
+
+==> Building origin/base-1223 (1109af7ee1, for x86-64-v3)
+HEAD is now at 1109af7 Merge shelf-bundle (SPRT #205 passed, +3.18 +/- 2.18 after 27000 games at 8+0.08, bounds [0, 5]; 0 crashes, 0 illegal moves)
+
+==> Building origin/base-1223 (1109af7ee1, for x86-64-v2)
+HEAD is now at 1109af7 Merge shelf-bundle (SPRT #205 passed, +3.18 +/- 2.18 after 27000 games at 8+0.08, bounds [0, 5]; 0 crashes, 0 illegal moves)
+Using cached build of origin/base-1223 (1109af7ee1).
+(Sleep is blocked while this runs; normal sleep resumes automatically when finished.)
+
+==> Speed check: 3 builds, 12 positions, 8 s each, Hash 256 MB (about 5 minutes)
+Position 1 of 12 done.
+Position 2 of 12 done.
+Position 3 of 12 done.
+Position 4 of 12 done.
+Position 5 of 12 done.
+Position 6 of 12 done.
+Position 7 of 12 done.
+Position 8 of 12 done.
+Position 9 of 12 done.
+Position 10 of 12 done.
+Position 11 of 12 done.
+Position 12 of 12 done.
+Saved in trinity-results: test-results/speedcheck-2026-12-24_12-24.txt
+
+==================================================================
+SPEED CHECK of 'base-1223' (bench 945755) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+Alone: no other engine was searching beside the timed one
+base-1223, AVX2 file (x86-64-v3): 2,150,921 nps (2,064,354 to 2,267,537), 100% of the AVX2 file; median depth 26, hash used 248 per mille
+base-1223, older processors (x86-64-v2): 1,446,958 nps (1,402,300 to 1,549,708), 67% of the AVX2 file; median depth 24, hash used 180 per mille
+base-1223, this PC's own build: 2,154,212 nps (2,019,737 to 2,270,551), 100% of the AVX2 file; median depth 26, hash used 248 per mille
+==================================================================
+Copy the lines above and paste them to Claude (also saved in sprt\results\LATEST-SPEEDCHECK.txt).
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD 1109af7)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-base-1223)
+    Finished `release` profile [optimized] target(s) in 4.90s
+Preparing worktree (detached HEAD 1109af7)
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-base-1223)
+    Finished `release` profile [optimized] target(s) in 4.64s
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
