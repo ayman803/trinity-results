@@ -1,0 +1,29 @@
+HELLO from trinity-runner on <pc> at 2026-12-24 09:18
+Working folder: C:\TrinityRunner\repo
+Free disk: 94 GB
+git : git version 2.56.0.windows.1
+cargo : cargo 1.99.1 (5f94df478 2026-08-27)
+rustc : rustc 1.99.1 (58cf8f9c3 2026-10-13)
+GPU: GPU 0: NVIDIA GeForce RTX 3080 (UUID: GPU-<id>)
+CUDA_PATH: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4
+GPU driver: NVIDIA-SMI 621.47 KMD Version: 621.47 CUDA UMD Version: 13.5
+GPU driver, Windows' own record: version 32.0.16.2147, dated 2026-11-27
+toolkit setting CUDA_PATH: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4
+toolkit setting CUDA_PATH_V13_4: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4
+Search path: 13 folders, 5 naming CUDA or NVIDIA (in the order Windows looks):
+  C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64
+  C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin
+  C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\
+  C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR
+  C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common
+on the search path, nvrtc64*.dll: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64\nvrtc64_130_0.dll (file version 6.14.11.9000, dated 2026-09-01)
+on the search path, nvcc.exe: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\nvcc.exe (file version 6.14.11.9000, dated 2026-09-01)
+Windows Update history: not readable by this account (Access is denied. (Exception from HRESULT: 0x80070005 (E_ACCESSDENIED)))
+WRITE CHECK: C:\Trinity is read-only for this account (good)
+WRITE CHECK: C:\Trinity\sprt is read-only for this account (good)
+WRITE CHECK: C:\Trinity\sprt\opponents is read-only for this account (good)
+WRITE CHECK: C:\Trinity\sprt\results is read-only for this account (good)
+WRITE CHECK: C:\Trinity\data is read-only for this account (good)
+link data : readable
+link checkpoints : readable
+link syzygy : readable
