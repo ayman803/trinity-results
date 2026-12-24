@@ -1,0 +1,6 @@
+SPEED CHECK of 'net-wide-bundle' (bench 944902) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+Alone: no other engine was searching beside the timed one
+net-wide-bundle, AVX2 file (x86-64-v3): 1,403,142 nps (1,340,332 to 1,495,915), 100% of the AVX2 file; median depth 24, hash used 146 per mille
+net-wide-bundle, older processors (x86-64-v2): 892,110 nps (851,528 to 960,370), 64% of the AVX2 file; median depth 23, hash used 104 per mille
+net-wide-bundle, this PC's own build: 1,421,298 nps (1,283,805 to 1,481,800), 101% of the AVX2 file; median depth 24, hash used 146 per mille
