@@ -1,0 +1,5 @@
+SPEED CHECK of 'wide-speed' (bench 944902) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+wide-speed, AVX2 file (x86-64-v3): 1,458,970 nps (1,366,963 to 1,513,769), 100% of the AVX2 file; median depth 24, hash used 146 per mille
+wide-speed, older processors (x86-64-v2): 897,222 nps (862,266 to 953,790), 61% of the AVX2 file; median depth 23, hash used 108 per mille
+wide-speed, this PC's own build: 1,440,390 nps (1,362,928 to 1,517,363), 99% of the AVX2 file; median depth 24, hash used 146 per mille
