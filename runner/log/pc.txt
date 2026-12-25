@@ -759,3 +759,4 @@
 2026-12-24 14:31 DONE 2026-12-24-35 after 5 min (approved commit 054691bac2)
 2026-12-24 14:32 SLEEP (nothing queued can start now; wake timer set for 21:00)
 2026-12-24 15:56 STARTED 2026-12-24-04: scripts/calibrate.ps1 -Ref base-1222 -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 054691bac2)
+2026-12-24 20:22 DONE 2026-12-24-04 after 266 min (approved commit 054691bac2)
