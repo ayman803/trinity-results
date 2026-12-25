@@ -774,3 +774,4 @@
 2026-12-25 05:43 PAUSED (part done before the deadline; continues later) 2026-12-24-27 after 106 min (approved commit 054691bac2)
 2026-12-25 05:44 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 07:30)
 2026-12-25 06:04 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 07:30)
+2026-12-25 14:04 STARTED 2026-12-24-27: tools/net/kb16.ps1 -Hidden 2048 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Branch net-wide-clip2 -Tag wideclip -Wdl 0.25 -L0Clip 0.249 -SaveEvery 10 -Resume -Minutes 390 (approved commit 054691bac2)
