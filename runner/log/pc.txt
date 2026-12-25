@@ -763,3 +763,4 @@
 2026-12-24 20:23 STARTED 2026-12-24-05: scripts/calibrate.ps1 -Ref net-wide-main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 054691bac2)
 2026-12-25 00:38 DONE 2026-12-24-05 after 255 min (approved commit 054691bac2)
 2026-12-25 00:38 STARTED 2026-12-25-01: scripts/calibrate.ps1 -Ref base-1224b -SameOpenings -NoUpdate (approved commit 054691bac2)
+2026-12-25 03:38 DONE 2026-12-25-01 after 180 min (approved commit 054691bac2)
