@@ -780,3 +780,4 @@
 2026-12-25 16:48 PAUSED (part done before the deadline; continues later) 2026-12-24-27 after 127 min (approved commit 054691bac2)
 2026-12-25 16:49 SLEEP (nothing queued can start now; wake timer set for 21:00)
 2026-12-25 18:21 STARTED 2026-12-25-03: scripts/calibrate.ps1 -Ref net-wide-main -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 054691bac2)
+2026-12-25 22:19 DONE 2026-12-25-03 after 237 min (approved commit 054691bac2)
