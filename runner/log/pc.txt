@@ -783,3 +783,4 @@
 2026-12-25 22:19 DONE 2026-12-25-03 after 237 min (approved commit 054691bac2)
 2026-12-25 22:19 STARTED 2026-12-25-04: scripts/calibrate.ps1 -Ref base-1222 -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit 054691bac2)
 2026-12-26 02:50 DONE 2026-12-25-04 after 271 min (approved commit 054691bac2)
+2026-12-26 02:50 STARTED 2026-12-24-27: tools/net/kb16.ps1 -Hidden 2048 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Branch net-wide-clip2 -Tag wideclip -Wdl 0.25 -L0Clip 0.249 -SaveEvery 10 -Resume -Minutes 219 (approved commit 054691bac2)
