@@ -1,0 +1,16 @@
+Free disk space on C:\: 87 GB
+WARNING: less than 120 GB free. Training data needs 32 GB per billion positions plus about 52 GB while it is shuffled (the 4-billion big network: about 180 GB).
+Free some space (for example empty the Recycle Bin, or delete old files in Downloads) before long runs.
+Graphics driver check: driver 621.47 supports CUDA 13.5, the trainer needs 13.4 (good).
+
+==> DRY RUN: train 1 superbatch with 16 king buckets, save, load it in the engine; nothing is published
+
+==> Measuring what a score is worth in the Leela data (no training)
+MEASURE big-1.data: 4096000 positions read, K 311.1, mean size of the score 184.7, player whose turn it is won 24.7% drew 49.4% lost 25.9%
+MEASURE big-2.data: 4096000 positions read, K 309.3, mean size of the score 181.9, player whose turn it is won 24.3% drew 50.1% lost 25.5%
+MEASURE big-3.data: 4096000 positions read, K 309.4, mean size of the score 183.6, player whose turn it is won 24.6% drew 49.6% lost 25.8%
+MEASURE big-4.data: 4096000 positions read, K 309.4, mean size of the score 182.8, player whose turn it is won 24.5% drew 49.8% lost 25.7%
+Saved in trinity-results: nets/scores-20261226-1655.txt
+MEASURED: nothing was trained.
+warning: in the working copy of 'nets/scores-20261226-1655.txt', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
