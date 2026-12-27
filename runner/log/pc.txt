@@ -793,3 +793,4 @@
 2026-12-26 15:47 PAUSED (part done before the deadline; continues later) 2026-12-24-27 after 224 min (approved commit 054691bac2)
 2026-12-26 15:47 STARTED 2026-12-24-27: tools/net/kb16.ps1 -Hidden 2048 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Branch net-wide-clip2 -Tag wideclip -Wdl 0.25 -L0Clip 0.249 -SaveEvery 10 -Resume -Minutes 287 (approved commit 054691bac2)
 2026-12-26 16:39 PAUSED (keyboard or mouse used; continues from its last checkpoint later) 2026-12-24-27 after 52 min (approved commit 054691bac2)
+2026-12-26 16:55 STARTED 2026-12-26-03: tools/net/kb16.ps1 -MeasureOnly -DryRun (approved commit c8fa585451)
