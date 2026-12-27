@@ -796,3 +796,4 @@
 2026-12-26 16:55 STARTED 2026-12-26-03: tools/net/kb16.ps1 -MeasureOnly -DryRun (approved commit c8fa585451)
 2026-12-26 16:55 DONE 2026-12-26-03 after 1 min (approved commit c8fa585451)
 2026-12-26 16:56 STARTED 2026-12-26-01: scripts/calibrate.ps1 -Ref base-1222 -TC 40/300 -Rounds 16 -Hash 256 -NoUpdate (approved commit c8fa585451)
+2026-12-26 21:03 DONE 2026-12-26-01 after 247 min (approved commit c8fa585451)
