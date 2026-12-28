@@ -809,3 +809,4 @@
 2026-12-27 16:43 DONE 2026-12-27-05 after 1 min (approved commit 0040decd01)
 2026-12-27 16:43 STARTED 2026-12-27-06: tools/net/kb16.ps1 -MakeRoom -DryRun (approved commit 0040decd01)
 2026-12-27 16:44 DONE 2026-12-27-06 after 1 min (approved commit 0040decd01)
+2026-12-27 16:44 STARTED 2026-12-27-07: scripts/calibrate.ps1 -Ref base-1226b -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
