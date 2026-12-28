@@ -825,3 +825,4 @@
 2026-12-28 10:06 DONE 2026-12-28-12 after 6 min (approved commit 0040decd01)
 2026-12-28 10:06 STARTED 2026-12-28-13: scripts/speedcheck.ps1 -Ref wideclip-fast -NoUpdate (approved commit 0040decd01)
 2026-12-28 10:09 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-12-28-13 after 3 min (approved commit 0040decd01)
+2026-12-28 10:15 STARTED 2026-12-28-01: scripts/calibrate.ps1 -Ref base-1222-shared -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
