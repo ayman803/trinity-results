@@ -1,0 +1,6 @@
+SPEED CHECK of 'wideclip-fast' (bench 929819) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+UNDER LOAD: 14 engines busy at once of 20 processor threads (the timed one and 13 copies of this PC's own build searching the same position, Hash 256 MB each)
+wideclip-fast, AVX2 file (x86-64-v3): 814,868 nps (647,818 to 890,988), 100% of the AVX2 file; median depth 22, hash used 92 per mille
+wideclip-fast, older processors (x86-64-v2): 462,144 nps (413,614 to 552,052), 57% of the AVX2 file; median depth 20, hash used 50 per mille
+wideclip-fast, this PC's own build: 820,294 nps (747,583 to 964,069), 101% of the AVX2 file; median depth 22, hash used 94 per mille
