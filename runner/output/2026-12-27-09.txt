@@ -1,0 +1,28 @@
+Free disk space on C:\: 92 GB
+WARNING: less than 120 GB free. Training data needs 32 GB per billion positions plus about 52 GB while it is shuffled (the 4-billion big network: about 180 GB).
+Free some space (for example empty the Recycle Bin, or delete old files in Downloads) before long runs.
+Graphics driver check: driver 621.47 supports CUDA 13.5, the trainer needs 13.4 (good).
+
+==> Making room in sprt\coder2 (no training)
+Deleting rescored\big-1.data (29.8 GB)
+Deleting rescored\big-2.data (29.8 GB)
+Deleting rescored\big-3.data (29.8 GB)
+Deleting rescored\big-4.data (19.29 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-47 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-50 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-143 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-150 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-250 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-256 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-350 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-405 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-450 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-550 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-595 (0.23 GB)
+Deleting checkpoints\trinity-20261224-1307-wideclip-650 (0.23 GB)
+freed: 111 GB in 16 items; kept steps of the one-byte run: 100, 200, 300, 400, 500, 600, 700, 750, 800, 810
+Free disk space on C:\: 204 GB
+Saved in trinity-results: nets/room-20261228-0138.txt
+ROOM: nothing was trained.
+warning: in the working copy of 'nets/room-20261228-0138.txt', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
