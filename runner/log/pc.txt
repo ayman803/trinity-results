@@ -813,3 +813,4 @@
 2026-12-27 21:00 DONE 2026-12-27-07 after 256 min (approved commit 0040decd01)
 2026-12-27 21:01 STARTED 2026-12-27-08: scripts/calibrate.ps1 -Ref base-1222-shared -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
 2026-12-28 01:37 DONE 2026-12-27-08 after 276 min (approved commit 0040decd01)
+2026-12-28 01:38 STARTED 2026-12-27-09: tools/net/kb16.ps1 -MakeRoom -Superbatches 1 (approved commit 0040decd01)
