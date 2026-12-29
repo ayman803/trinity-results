@@ -1,0 +1,82 @@
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 14 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 24 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 2 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 25 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 4 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Started game 26 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 13 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Started game 27 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 3 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 28 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 28 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 29 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 22 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Started game 30 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 17 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 31 of 32 (Trinity vs Hobbes)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 15 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 32 of 32 (Hobbes vs Trinity)
+Warning; Hobbes doesn't have option SyzygyPath
+Finished game 18 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 19 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 20 (Hobbes vs Trinity): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 23 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 26 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Finished game 25 (Trinity vs Hobbes): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 16 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Finished game 24 (Hobbes vs Trinity): 1/2-1/2 {Draw by adjudication}
+Finished game 29 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 27 (Trinity vs Hobbes): 1/2-1/2 {Draw by adjudication}
+Finished game 32 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Finished game 31 (Trinity vs Hobbes): 0-1 {Black wins by adjudication}
+Finished game 30 (Hobbes vs Trinity): 1-0 {White wins by adjudication}
+Finished game 21 (Trinity vs Hobbes): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Trinity vs Hobbes (40/300, 1t, 256MB, 8moves_v3.pgn):
+Elo: -88.74 +/- 56.18, nElo: -200.59 +/- 120.38
+LOS: 0.05 %, DrawRatio: 56.25 %, PairsRatio: 0.00
+Games: 32, Wins: 1, Losses: 9, Draws: 22, Points: 12.0 (37.50 %)
+Ptnml(0-2): [1, 6, 9, 0, 0], WL/DD Ratio: 0.12
+--------------------------------------------------
+Finished match
+Total Time: 00:43:00 (hours:minutes:seconds)
+
+Saved in trinity-results: games/calibration-2026-12-28_14-46-base-1226b-losses.pgn, test-results/calibration-2026-12-28_14-46-base-1226b.txt
+
+==================================================================
+CALIBRATION RESULT for 'base-1226b' (bench 783984)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time), tc 40/300, 1 thread each
+Openings: number 20261228 (every run with this number plays the same openings in the same order against each opponent)
+vs akimbo 1.0.0 (CCRL 3474): Elo difference +137 +/- 76 -> Trinity about 3611
+   Games: 32, Wins: 12, Losses: 0, Draws: 20, Points: 22.0 (68.75 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DD WD WW WW DD DW WD DD DD DD WD WD WW WD DD
+vs Patricia 5.1 (CCRL 3488): Elo difference +100 +/- 46 -> Trinity about 3588
+   Games: 32, Wins: 9, Losses: 0, Draws: 23, Points: 20.5 (64.06 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DW DD DD WD DD WD DW DD WD DW DD DD WD WD DW DD
+vs Bread 4.0.0 (CCRL 3522): Elo difference +55 +/- 60 -> Trinity about 3577
+   Games: 32, Wins: 7, Losses: 2, Draws: 23, Points: 18.5 (57.81 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DD WD DW DD DD DL DD WD DD DD DD WD WL DD WW
+vs Prune 4.0.1 (CCRL 3543): Elo difference +11 +/- 21 -> Trinity about 3554
+   Games: 32, Wins: 2, Losses: 1, Draws: 29, Points: 16.5 (51.56 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DD DD DD DD DD DD WD DD DD DD DD DD DD WL DD
+vs Hobbes 4.0 (CCRL 3612): Elo difference -89 +/- 56 -> Trinity about 3523
+   Games: 32, Wins: 1, Losses: 9, Draws: 22, Points: 12.0 (37.50 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DL DD DD WL DD DL DL DD DD LD DD DL DD DL LL
+ESTIMATED CCRL RATING (1 CPU): about 3560 (statistical +/- 17; real uncertainty about +/- 50-100)
+Top-100 line: 3455 (#100 on the CCRL 40/15 list of 9 October 2026). Difference: +105 Elo
+Duration: 4 hours. Logs: sprt\results\2026-12-28_14-46_calibration_*
+==================================================================
+Copy the lines above and paste them to Claude.
+(They are also saved in sprt\results\LATEST-CALIBRATION.txt)
+(Normal sleep settings are active again.)
+warning: in the working copy of 'games/calibration-2026-12-28_14-46-base-1226b-losses.pgn', LF will be replaced by CRLF the next time Git touches it
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
