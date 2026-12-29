@@ -829,3 +829,4 @@
 2026-12-28 14:45 DONE 2026-12-28-01 after 270 min (approved commit 0040decd01)
 2026-12-28 14:46 STARTED 2026-12-28-02: scripts/calibrate.ps1 -Ref base-1226b -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
 2026-12-28 18:44 DONE 2026-12-28-02 after 239 min (approved commit 0040decd01)
+2026-12-28 18:45 STARTED 2026-12-28-03: scripts/calibrate.ps1 -Ref base-1223 -SameOpenings -NoUpdate (approved commit 0040decd01)
