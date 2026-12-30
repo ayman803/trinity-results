@@ -1,0 +1,21 @@
+CALIBRATION RESULT for 'base-1222-shared' (bench 948275)
+Machine: Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz (14 games at a time), tc 40/300, 1 thread each
+Openings: number 20261229 (every run with this number plays the same openings in the same order against each opponent)
+vs akimbo 1.0.0 (CCRL 3474): Elo difference +112 +/- 57 -> Trinity about 3586
+   Games: 32, Wins: 10, Losses: 0, Draws: 22, Points: 21.0 (65.62 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD WD WD WD DD DW WD WW DW DD DD DD DD WD WD DD
+vs Patricia 5.1 (CCRL 3488): Elo difference +44 +/- 38 -> Trinity about 3532
+   Games: 32, Wins: 4, Losses: 0, Draws: 28, Points: 18.0 (56.25 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DD DD DD DD DD WD WD DD DD DW DD WD DD DD DD
+vs Bread 4.0.0 (CCRL 3522): Elo difference +44 +/- 38 -> Trinity about 3566
+   Games: 32, Wins: 4, Losses: 0, Draws: 28, Points: 18.0 (56.25 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DW DD DD WD DD DD DD DD DD WD DD DD WD DD DD
+vs Prune 4.0.1 (CCRL 3543): Elo difference -22 +/- 42 -> Trinity about 3521
+   Games: 32, Wins: 1, Losses: 3, Draws: 28, Points: 15.0 (46.88 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DL DD WD DD DD DL DD DD DD DD DD DD DD DL DD
+vs Hobbes 4.0 (CCRL 3612): Elo difference -77 +/- 55 -> Trinity about 3535
+   Games: 32, Wins: 0, Losses: 7, Draws: 25, Points: 12.5 (39.06 %)
+   By round (Trinity as White, then as Black; W win, D draw, L loss): DD DD LD DL LD DD DD DD LL DD DD DL DL DD DD DD
+ESTIMATED CCRL RATING (1 CPU): about 3545 (statistical +/- 20; real uncertainty about +/- 50-100)
+Top-100 line: 3455 (#100 on the CCRL 40/15 list of 9 October 2026). Difference: +90 Elo
+Duration: 4.5 hours. Logs: sprt\results\2026-12-29_22-03_calibration_*
