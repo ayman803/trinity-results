@@ -835,3 +835,4 @@
 2026-12-29 06:08 SLEEP (the night's work is done; no queued job fits before 06:55)
 2026-12-29 07:55 RUNNER UP (runner.ps1 of commit 473f01d; installed from commit 4afecb560d)
 2026-12-29 16:26 SLEEP (nothing queued can start now; wake timer set for 19:00)
+2026-12-29 17:19 STARTED 2026-12-29-11: scripts/calibrate.ps1 -Ref base-1226b -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
