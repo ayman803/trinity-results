@@ -853,3 +853,4 @@
 2026-12-30 21:23 STARTED 2026-12-30-12: scripts/calibrate.ps1 -Ref base-1226b -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
 2026-12-31 01:52 DONE 2026-12-30-12 after 270 min (approved commit 0040decd01)
 2026-12-31 01:53 SLEEP (resting after a long job; 2026-12-30-21 starts after it; wake timer set for 02:22)
+2026-12-31 02:23 STARTED 2026-12-30-21: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Wdl 0.25 -Tag turn0 -OwnData -OwnPercent 52 -Resume -StopAt 1 -Minutes 246 (approved commit 0040decd01)
