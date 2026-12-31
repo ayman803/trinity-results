@@ -1,0 +1,26 @@
+Free disk space on C:\: 51 GB
+WARNING: less than 120 GB free. Training data needs 32 GB per billion positions plus about 52 GB while it is shuffled (the 4-billion big network: about 180 GB).
+Free some space (for example empty the Recycle Bin, or delete old files in Downloads) before long runs.
+Graphics driver check: driver 621.47 supports CUDA 13.5, the trainer needs 13.4 (good).
+MEASURE big-1.data: 4096000 positions read, K 311.1, mean size of the score 184.7, player whose turn it is won 24.7% drew 49.4% lost 25.9%
+MEASURE big-2.data: 4096000 positions read, K 309.3, mean size of the score 181.9, player whose turn it is won 24.3% drew 50.1% lost 25.5%
+MEASURE big-3.data: 4096000 positions read, K 309.4, mean size of the score 183.6, player whose turn it is won 24.6% drew 49.6% lost 25.8%
+MEASURE big-4.data: 4096000 positions read, K 309.4, mean size of the score 182.8, player whose turn it is won 24.5% drew 49.8% lost 25.7%
+MEASURE turn0-big-1.data: 4096000 positions read, K 632.7, mean size of the score 412.5, player whose turn it is won 30.0% drew 40.9% lost 29.1%
+MEASURE turn0-big-2.data: 4096000 positions read, K 633.1, mean size of the score 412.1, player whose turn it is won 29.9% drew 40.9% lost 29.1%
+MEASURE turn0-big-3.data: 4096000 positions read, K 634.7, mean size of the score 412.2, player whose turn it is won 29.9% drew 40.9% lost 29.1%
+MEASURE turn0-big-4.data: 4096000 positions read, K 632.4, mean size of the score 412.3, player whose turn it is won 29.9% drew 40.9% lost 29.2%
+SCORES: K 310 in the Leela data (its parts differ by 0.6%), 633 in her own; her scores are multiplied by 52%
+turn0-big-1.data: 1280165344 bytes, fingerprint 93f096b32cdd8cd5
+turn0-big-2.data: 9601169536 bytes, fingerprint cdeb218dae21fbf5
+turn0-big-3.data: 9601202720 bytes, fingerprint fee28f2b72bf7e7a
+turn0-big-4.data: 5120647936 bytes, fingerprint 91aead27c9005e3d
+(Sleep is blocked while this runs; normal sleep resumes automatically when finished.)
+
+==> Building the trainer of branch net-kb16-resume (the first build takes a few minutes)
+
+==> Resuming trinity-20261230-0817-turn0: superbatch 900 of 900 done
+Nothing to train: superbatch 900 is done (this part ends at 1).
+Nothing to do: trinity-20261230-0817-turn0 is already at superbatch 900 (this part ends at 1).
+(Normal sleep settings are active again.)
+    Finished `release` profile [optimized] target(s) in 1.64s
