@@ -856,3 +856,4 @@
 2026-12-31 02:23 STARTED 2026-12-30-21: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Wdl 0.25 -Tag turn0 -OwnData -OwnPercent 52 -Resume -StopAt 1 -Minutes 246 (approved commit 0040decd01)
 2026-12-31 02:24 DONE 2026-12-30-21 after 1 min (approved commit 0040decd01)
 2026-12-31 02:25 SLEEP (the night's work is done; no queued job fits before 06:55)
+2026-12-31 06:01 SLEEP (the night's work is done; no queued job fits before 06:55)
