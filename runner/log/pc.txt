@@ -858,3 +858,4 @@
 2026-12-31 02:25 SLEEP (the night's work is done; no queued job fits before 06:55)
 2026-12-31 06:01 SLEEP (the night's work is done; no queued job fits before 06:55)
 2026-12-31 07:48 STARTED 2026-12-31-11: scripts/calibrate.ps1 -Ref base-1226b -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
+2026-12-31 12:19 DONE 2026-12-31-11 after 271 min (approved commit 0040decd01)
