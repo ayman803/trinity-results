@@ -873,3 +873,4 @@
 2027-01-01 06:01 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 19:00)
 2027-01-01 08:31 STARTED 2026-12-31-31: scripts/calibrate.ps1 -Ref base-1226b -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 0040decd01)
 2027-01-01 08:33 DISTURBED (keyboard or mouse used; stopped, not counted, runs again later) 2026-12-31-31 after 2 min (approved commit 0040decd01)
+2027-01-01 08:37 RUNNER UP (runner.ps1 of commit 445fb0d; installed from commit 9ad574435a)
