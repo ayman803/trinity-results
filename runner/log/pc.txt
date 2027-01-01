@@ -876,3 +876,4 @@
 2027-01-01 08:37 RUNNER UP (runner.ps1 of commit 445fb0d; installed from commit 9ad574435a)
 2027-01-01 10:59 STARTED 2026-12-31-31: scripts/calibrate.ps1 -Ref base-1226b -TC 40/300 -Rounds 16 -Hash 256 -SameOpenings -NoUpdate (approved commit 1d99523de7)
 2027-01-01 15:04 DONE 2026-12-31-31 after 245 min (approved commit 1d99523de7)
+2027-01-01 15:05 SLEEP (resting after a long job; 2026-12-31-32 starts after it; wake timer set for 15:34)
