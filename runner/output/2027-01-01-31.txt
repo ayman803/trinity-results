@@ -1,0 +1,82 @@
+Free disk space on C:\: 182 GB
+
+==> Building origin/base-1226b (0c829e355c, for x86-64-v3)
+HEAD is now at 0c829e3 Merge after-look (SPRT #241 passed, +7.80 +/- 3.74 after 9,000 games; slow-clock reading #242 +2.32, above 0)
+
+==> Building origin/base-1226b (0c829e355c, for x86-64-v2)
+HEAD is now at 0c829e3 Merge after-look (SPRT #241 passed, +7.80 +/- 3.74 after 9,000 games; slow-clock reading #242 +2.32, above 0)
+Using cached build of origin/base-1226b (0c829e355c).
+(Sleep is blocked while this runs; normal sleep resumes automatically when finished.)
+
+==> Speed check: 3 builds, 12 positions, 8 s each, Hash 256 MB (about 5 minutes)
+
+==> Load: 13 copies of this PC's own build search beside the timed engine (14 busy at once of 20 processor threads)
+Position 1 of 12 done.
+Position 2 of 12 done.
+Position 3 of 12 done.
+Position 4 of 12 done.
+Position 5 of 12 done.
+Position 6 of 12 done.
+Position 7 of 12 done.
+Position 8 of 12 done.
+Position 9 of 12 done.
+Position 10 of 12 done.
+Position 11 of 12 done.
+Position 12 of 12 done.
+Saved in trinity-results: test-results/speedcheck-2027-01-01_22-31.txt
+
+==================================================================
+SPEED CHECK of 'base-1226b' (bench 783984) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+UNDER LOAD: 14 engines busy at once of 20 processor threads (the timed one and 13 copies of this PC's own build searching the same position, Hash 256 MB each)
+base-1226b, AVX2 file (x86-64-v3): 1,218,008 nps (1,147,937 to 1,482,156), 100% of the AVX2 file; median depth 24, hash used 126 per mille
+base-1226b, older processors (x86-64-v2): 850,026 nps (800,368 to 934,128), 70% of the AVX2 file; median depth 22, hash used 94 per mille
+base-1226b, this PC's own build: 1,362,856 nps (1,229,498 to 1,609,527), 112% of the AVX2 file; median depth 24, hash used 156 per mille
+==================================================================
+Copy the lines above and paste them to Claude (also saved in sprt\results\LATEST-SPEEDCHECK.txt).
+(Normal sleep settings are active again.)
+Preparing worktree (detached HEAD 0c829e3)
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling autocfg v1.5.1
+   Compiling once_cell v1.21.4
+   Compiling pin-project-lite v0.2.17
+   Compiling arrayvec v0.7.8
+   Compiling bitflags v2.13.2
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-base-1226b)
+   Compiling byteorder v1.5.0
+   Compiling rustc-hash v2.1.3
+   Compiling bulletformat v1.8.0
+   Compiling tracing-core v0.1.36
+   Compiling num-traits v0.2.19
+   Compiling syn v2.0.119
+   Compiling btoi v0.5.0
+   Compiling shakmaty v0.30.0
+   Compiling tracing-attributes v0.1.31
+   Compiling tracing v0.1.44
+   Compiling shakmaty-syzygy v0.28.0
+    Finished `release` profile [optimized] target(s) in 21.68s
+Preparing worktree (detached HEAD 0c829e3)
+   Compiling proc-macro2 v1.0.107
+   Compiling autocfg v1.5.1
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling once_cell v1.21.4
+   Compiling pin-project-lite v0.2.17
+   Compiling bitflags v2.13.2
+   Compiling arrayvec v0.7.8
+   Compiling rustc-hash v2.1.3
+   Compiling byteorder v1.5.0
+   Compiling trinity v1.2.0 (C:\TrinityRunner\repo\sprt\build-base-1226b)
+   Compiling bulletformat v1.8.0
+   Compiling tracing-core v0.1.36
+   Compiling num-traits v0.2.19
+   Compiling syn v2.0.119
+   Compiling btoi v0.5.0
+   Compiling shakmaty v0.30.0
+   Compiling tracing-attributes v0.1.31
+   Compiling tracing v0.1.44
+   Compiling shakmaty-syzygy v0.28.0
+    Finished `release` profile [optimized] target(s) in 18.02s
+fatal: unable to get credential storage lock in 1000 ms: Permission denied
