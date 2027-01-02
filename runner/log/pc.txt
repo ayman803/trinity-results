@@ -895,3 +895,4 @@
 2027-01-01 23:51 STARTED 2027-01-01-22: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Wdl 0.25 -Tag turn0x2 -OwnData -OwnPercent 52 -OwnCopies 2 -Resume -Minutes 398 (approved commit 1d99523de7)
 2027-01-02 05:26 PAUSED (part done before the deadline; continues later) 2027-01-01-22 after 335 min (approved commit 1d99523de7)
 2027-01-02 05:27 SLEEP (the night's work is done; no queued job fits before 06:55; wake timer set for 07:30)
+2027-01-02 07:30 STARTED 2027-01-02-31: scripts/speedcheck.ps1 -Ref x-ly-p8 -Copies 14 -NoUpdate (approved commit 1d99523de7)
