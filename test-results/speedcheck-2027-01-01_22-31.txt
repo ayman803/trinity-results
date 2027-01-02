@@ -1,0 +1,6 @@
+SPEED CHECK of 'base-1226b' (bench 783984) on Intel(R) Core(TM) i9-10900KF CPU @ 3.70GHz
+One thread, Hash 256 MB, 12 middlegame positions, 8 s each; median positions per second (the engine's own count)
+UNDER LOAD: 14 engines busy at once of 20 processor threads (the timed one and 13 copies of this PC's own build searching the same position, Hash 256 MB each)
+base-1226b, AVX2 file (x86-64-v3): 1,218,008 nps (1,147,937 to 1,482,156), 100% of the AVX2 file; median depth 24, hash used 126 per mille
+base-1226b, older processors (x86-64-v2): 850,026 nps (800,368 to 934,128), 70% of the AVX2 file; median depth 22, hash used 94 per mille
+base-1226b, this PC's own build: 1,362,856 nps (1,229,498 to 1,609,527), 112% of the AVX2 file; median depth 24, hash used 156 per mille
