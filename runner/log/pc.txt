@@ -891,3 +891,4 @@
 2027-01-01 22:46 STARTED 2027-01-01-34: scripts/speedcheck.ps1 -Ref x-ly-p8 -Copies 14 -NoUpdate (approved commit 1d99523de7)
 2027-01-01 22:52 DONE 2027-01-01-34 after 7 min (approved commit 1d99523de7)
 2027-01-01 22:53 STARTED 2027-01-01-21: tools/net/kb16.ps1 -KingBuckets 8 -Seed 20261019 -Superbatches 900 -Wdl 0.25 -Tag turn0x2 -OwnData -OwnPercent 52 -OwnCopies 2 -DryRun (approved commit 1d99523de7)
+2027-01-01 23:50 DONE 2027-01-01-21 after 58 min (approved commit 1d99523de7)
